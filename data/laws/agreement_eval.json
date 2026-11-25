@@ -1,0 +1,6056 @@
+{
+ "date": "2026-11-25 21:15",
+ "pool": 20,
+ "reranker": "BAAI/bge-reranker-v2-m3",
+ "gates_from_dev": {
+  "сейчас": 0.557,
+  "согласие, тройка": 0.557,
+  "согласие, 1-е место": 0.557,
+  "среднее двух оценок": 0.557
+ },
+ "chosen_on_dev": "сейчас",
+ "accepted_on_test": true,
+ "summary": {
+  "отладочные 50": {
+   "сейчас": {
+    "questions": 40,
+    "hit@1": 24,
+    "in_context": 32,
+    "confident_in_context": 16,
+    "outside": 10,
+    "outside_max_score": 0.1268,
+    "outside_passes_gate": 0
+   },
+   "согласие, тройка": {
+    "questions": 40,
+    "hit@1": 24,
+    "in_context": 32,
+    "confident_in_context": 14,
+    "outside": 10,
+    "outside_max_score": 0.0485,
+    "outside_passes_gate": 0
+   },
+   "согласие, 1-е место": {
+    "questions": 40,
+    "hit@1": 24,
+    "in_context": 32,
+    "confident_in_context": 12,
+    "outside": 10,
+    "outside_max_score": 0.0485,
+    "outside_passes_gate": 0
+   },
+   "среднее двух оценок": {
+    "questions": 40,
+    "hit@1": 24,
+    "in_context": 32,
+    "confident_in_context": 9,
+    "outside": 10,
+    "outside_max_score": 0.0634,
+    "outside_passes_gate": 0
+   }
+  },
+  "отладочные 59": {
+   "сейчас": {
+    "questions": 49,
+    "hit@1": 39,
+    "in_context": 48,
+    "confident_in_context": 46,
+    "outside": 10,
+    "outside_max_score": 0.5568,
+    "outside_passes_gate": 0
+   },
+   "согласие, тройка": {
+    "questions": 49,
+    "hit@1": 39,
+    "in_context": 48,
+    "confident_in_context": 45,
+    "outside": 10,
+    "outside_max_score": 0.5568,
+    "outside_passes_gate": 0
+   },
+   "согласие, 1-е место": {
+    "questions": 49,
+    "hit@1": 39,
+    "in_context": 48,
+    "confident_in_context": 34,
+    "outside": 10,
+    "outside_max_score": 0.5568,
+    "outside_passes_gate": 0
+   },
+   "среднее двух оценок": {
+    "questions": 49,
+    "hit@1": 39,
+    "in_context": 48,
+    "confident_in_context": 29,
+    "outside": 10,
+    "outside_max_score": 0.5568,
+    "outside_passes_gate": 0
+   }
+  },
+  "набор 100": {
+   "сейчас": {
+    "questions": 80,
+    "hit@1": 38,
+    "in_context": 57,
+    "confident_in_context": 29,
+    "outside": 20,
+    "outside_max_score": 0.3575,
+    "outside_passes_gate": 0
+   },
+   "согласие, тройка": {
+    "questions": 80,
+    "hit@1": 38,
+    "in_context": 57,
+    "confident_in_context": 23,
+    "outside": 20,
+    "outside_max_score": 0.3575,
+    "outside_passes_gate": 0
+   },
+   "согласие, 1-е место": {
+    "questions": 80,
+    "hit@1": 38,
+    "in_context": 57,
+    "confident_in_context": 20,
+    "outside": 20,
+    "outside_max_score": 0.3575,
+    "outside_passes_gate": 0
+   },
+   "среднее двух оценок": {
+    "questions": 80,
+    "hit@1": 38,
+    "in_context": 57,
+    "confident_in_context": 17,
+    "outside": 20,
+    "outside_max_score": 0.2702,
+    "outside_passes_gate": 0
+   }
+  },
+  "отладочные, вместе": {
+   "сейчас": {
+    "questions": 89,
+    "hit@1": 63,
+    "in_context": 80,
+    "confident_in_context": 62,
+    "outside": 20,
+    "outside_max_score": 0.5568,
+    "outside_passes_gate": 0
+   },
+   "согласие, тройка": {
+    "questions": 89,
+    "hit@1": 63,
+    "in_context": 80,
+    "confident_in_context": 59,
+    "outside": 20,
+    "outside_max_score": 0.5568,
+    "outside_passes_gate": 0
+   },
+   "согласие, 1-е место": {
+    "questions": 89,
+    "hit@1": 63,
+    "in_context": 80,
+    "confident_in_context": 46,
+    "outside": 20,
+    "outside_max_score": 0.5568,
+    "outside_passes_gate": 0
+   },
+   "среднее двух оценок": {
+    "questions": 89,
+    "hit@1": 63,
+    "in_context": 80,
+    "confident_in_context": 38,
+    "outside": 20,
+    "outside_max_score": 0.5568,
+    "outside_passes_gate": 0
+   }
+  }
+ },
+ "web_gate": {
+  "отладочные 50": {
+   "questions": 40,
+   "hit@1": 24,
+   "in_context": 32,
+   "confident_in_context": 15,
+   "outside": 10,
+   "outside_max_score": 0.1268,
+   "outside_passes_gate": 0
+  },
+  "отладочные 59": {
+   "questions": 49,
+   "hit@1": 39,
+   "in_context": 48,
+   "confident_in_context": 46,
+   "outside": 10,
+   "outside_max_score": 0.5568,
+   "outside_passes_gate": 0
+  },
+  "набор 100": {
+   "questions": 80,
+   "hit@1": 38,
+   "in_context": 57,
+   "confident_in_context": 25,
+   "outside": 20,
+   "outside_max_score": 0.3575,
+   "outside_passes_gate": 0
+  }
+ },
+ "per_question": {
+  "отладочные 50": [
+   {
+    "id": "iq01",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0009,
+    "variants": {
+     "сейчас": {
+      "rank": 5,
+      "in_context": false,
+      "top_score": 0.0991
+     },
+     "согласие, тройка": {
+      "rank": 5,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": 5,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 5,
+      "in_context": false,
+      "top_score": 0.05
+     }
+    }
+   },
+   {
+    "id": "iq02",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.7567,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9838
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9838
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9838
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8703
+     }
+    }
+   },
+   {
+    "id": "iq03",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0023,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.2714
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.2714
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.2714
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.1369
+     }
+    }
+   },
+   {
+    "id": "iq04",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.5516,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9599
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9599
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9599
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.7557
+     }
+    }
+   },
+   {
+    "id": "iq05",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0031,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5286
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5286
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.2658
+     }
+    }
+   },
+   {
+    "id": "iq06",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.7999,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8768
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8768
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8768
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8384
+     }
+    }
+   },
+   {
+    "id": "iq07",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0171,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.6757
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.6757
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.6757
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.3464
+     }
+    }
+   },
+   {
+    "id": "iq08",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0333,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.082
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.082
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.082
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0576
+     }
+    }
+   },
+   {
+    "id": "iq09",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.1205,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.8409
+     },
+     "согласие, тройка": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.4807
+     }
+    }
+   },
+   {
+    "id": "iq10",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0097,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.6857
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.6857
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.6857
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.3477
+     }
+    }
+   },
+   {
+    "id": "iq11",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.7426,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.7426
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.7426
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.7426
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.7426
+     }
+    }
+   },
+   {
+    "id": "iq12",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0023,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0991
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0507
+     }
+    }
+   },
+   {
+    "id": "iq13",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0245,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.02
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.02
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.02
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0223
+     }
+    }
+   },
+   {
+    "id": "iq14",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.3404,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.5949
+     },
+     "согласие, тройка": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.5949
+     },
+     "согласие, 1-е место": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.5949
+     },
+     "среднее двух оценок": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.4676
+     }
+    }
+   },
+   {
+    "id": "iq15",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.26,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9011
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9011
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5805
+     }
+    }
+   },
+   {
+    "id": "iq16",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0107,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.2399
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.2399
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.1253
+     }
+    }
+   },
+   {
+    "id": "iq17",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.8024,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.8123
+     },
+     "согласие, тройка": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.8123
+     },
+     "согласие, 1-е место": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.8123
+     },
+     "среднее двух оценок": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.8073
+     }
+    }
+   },
+   {
+    "id": "iq18",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.3661,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.3805
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.3805
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.3805
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.3733
+     }
+    }
+   },
+   {
+    "id": "iq19",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.0283,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0283
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0283
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0283
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0283
+     }
+    }
+   },
+   {
+    "id": "iq20",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0937,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.872
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.872
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.872
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.4828
+     }
+    }
+   },
+   {
+    "id": "iq21",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0005,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.914
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.4572
+     }
+    }
+   },
+   {
+    "id": "iq22",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0103,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5018
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5018
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5018
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.2561
+     }
+    }
+   },
+   {
+    "id": "iq23",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0019,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.3683
+     },
+     "согласие, тройка": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.3683
+     },
+     "согласие, 1-е место": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.1851
+     }
+    }
+   },
+   {
+    "id": "iq24",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0199,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.5193
+     },
+     "согласие, тройка": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.2696
+     }
+    }
+   },
+   {
+    "id": "iq25",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.0007,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": false,
+      "top_score": 0.0007
+     },
+     "согласие, тройка": {
+      "rank": 3,
+      "in_context": false,
+      "top_score": 0.0007
+     },
+     "согласие, 1-е место": {
+      "rank": 3,
+      "in_context": false,
+      "top_score": 0.0007
+     },
+     "среднее двух оценок": {
+      "rank": 3,
+      "in_context": false,
+      "top_score": 0.0007
+     }
+    }
+   },
+   {
+    "id": "iq26",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.0074,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0074
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0074
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0074
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0074
+     }
+    }
+   },
+   {
+    "id": "iq27",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0028,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0172
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0172
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.01
+     }
+    }
+   },
+   {
+    "id": "iq28",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0357,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.1067
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.1067
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0712
+     }
+    }
+   },
+   {
+    "id": "iq29",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.2695,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.8571
+     },
+     "согласие, тройка": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.8571
+     },
+     "согласие, 1-е место": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.5633
+     }
+    }
+   },
+   {
+    "id": "iq30",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.0018,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0018
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0018
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0018
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0018
+     }
+    }
+   },
+   {
+    "id": "iq31",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0065,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5242
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5242
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.2654
+     }
+    }
+   },
+   {
+    "id": "iq32",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.7848,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8834
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8834
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8834
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8341
+     }
+    }
+   },
+   {
+    "id": "iq33",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.3107,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.4388
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.4388
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.4388
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.3748
+     }
+    }
+   },
+   {
+    "id": "iq34",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.8706,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9652
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9652
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9652
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9179
+     }
+    }
+   },
+   {
+    "id": "iq35",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.0339,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0339
+     },
+     "согласие, тройка": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0339
+     },
+     "согласие, 1-е место": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0339
+     },
+     "среднее двух оценок": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0339
+     }
+    }
+   },
+   {
+    "id": "iq36",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0109,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.3854
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.3854
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.1981
+     }
+    }
+   },
+   {
+    "id": "iq37",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.2132,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.6583
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.6583
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.6583
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.4358
+     }
+    }
+   },
+   {
+    "id": "iq38",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.452,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.8872
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.8872
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.8872
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.6696
+     }
+    }
+   },
+   {
+    "id": "iq39",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.0669,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.0669
+     },
+     "согласие, тройка": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.0669
+     },
+     "согласие, 1-е место": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.0669
+     },
+     "среднее двух оценок": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.0669
+     }
+    }
+   },
+   {
+    "id": "iq40",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.0004,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0004
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0004
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0004
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0004
+     }
+    }
+   },
+   {
+    "id": "iq41",
+    "outside": true,
+    "dictionary": true,
+    "top_original_score": 0.0012,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0024
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0024
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0024
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0018
+     }
+    }
+   },
+   {
+    "id": "iq42",
+    "outside": true,
+    "dictionary": true,
+    "top_original_score": 0.0002,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.019
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0096
+     }
+    }
+   },
+   {
+    "id": "iq43",
+    "outside": true,
+    "dictionary": false,
+    "top_original_score": 0.0041,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0041
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0041
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0041
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0041
+     }
+    }
+   },
+   {
+    "id": "iq44",
+    "outside": true,
+    "dictionary": false,
+    "top_original_score": 0.0017,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0017
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0017
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0017
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0017
+     }
+    }
+   },
+   {
+    "id": "iq45",
+    "outside": true,
+    "dictionary": true,
+    "top_original_score": 0.0,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.1268
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0634
+     }
+    }
+   },
+   {
+    "id": "iq46",
+    "outside": true,
+    "dictionary": true,
+    "top_original_score": 0.0009,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0054
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0032
+     }
+    }
+   },
+   {
+    "id": "iq47",
+    "outside": true,
+    "dictionary": false,
+    "top_original_score": 0.0021,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0021
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0021
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0021
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0021
+     }
+    }
+   },
+   {
+    "id": "iq48",
+    "outside": true,
+    "dictionary": false,
+    "top_original_score": 0.0006,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0006
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0006
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0006
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0006
+     }
+    }
+   },
+   {
+    "id": "iq49",
+    "outside": true,
+    "dictionary": true,
+    "top_original_score": 0.0032,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0042
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0042
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0037
+     }
+    }
+   },
+   {
+    "id": "iq50",
+    "outside": true,
+    "dictionary": false,
+    "top_original_score": 0.0485,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0485
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0485
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0485
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0485
+     }
+    }
+   }
+  ],
+  "отладочные 59": [
+   {
+    "id": "lq01",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0057,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9849
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.4953
+     }
+    }
+   },
+   {
+    "id": "lq02",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0537,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9799
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9799
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9799
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5168
+     }
+    }
+   },
+   {
+    "id": "lq03",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0957,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9706
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9706
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9706
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5332
+     }
+    }
+   },
+   {
+    "id": "lq04",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.7633,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9838
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9838
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9838
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8736
+     }
+    }
+   },
+   {
+    "id": "lq05",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0729,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8796
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8796
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8796
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.4762
+     }
+    }
+   },
+   {
+    "id": "lq06",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.8026,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.7972
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.7972
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.7972
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.7999
+     }
+    }
+   },
+   {
+    "id": "lq07",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.9431,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9931
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9931
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9931
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9681
+     }
+    }
+   },
+   {
+    "id": "lq08",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.9854,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9977
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9977
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9977
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9916
+     }
+    }
+   },
+   {
+    "id": "lq09",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.5656,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.982
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.982
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.982
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.7738
+     }
+    }
+   },
+   {
+    "id": "lq10",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0333,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.343
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.343
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.343
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.1881
+     }
+    }
+   },
+   {
+    "id": "lq11",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.8914,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9334
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9334
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9334
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9124
+     }
+    }
+   },
+   {
+    "id": "lq12",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.3303,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": false,
+      "top_score": 0.6767
+     },
+     "согласие, тройка": {
+      "rank": 3,
+      "in_context": false,
+      "top_score": 0.6767
+     },
+     "согласие, 1-е место": {
+      "rank": 3,
+      "in_context": false,
+      "top_score": 0.6767
+     },
+     "среднее двух оценок": {
+      "rank": 3,
+      "in_context": false,
+      "top_score": 0.5035
+     }
+    }
+   },
+   {
+    "id": "lq13",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.8152,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9804
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9804
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9804
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8978
+     }
+    }
+   },
+   {
+    "id": "lq14",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0018,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.4701
+     },
+     "согласие, тройка": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.236
+     }
+    }
+   },
+   {
+    "id": "lq15",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0101,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.9433
+     },
+     "согласие, тройка": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.9433
+     },
+     "согласие, 1-е место": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.4767
+     }
+    }
+   },
+   {
+    "id": "lq16",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.5581,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9706
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9706
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9706
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.7644
+     }
+    }
+   },
+   {
+    "id": "lq17",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.4728,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9689
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9689
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9689
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.7208
+     }
+    }
+   },
+   {
+    "id": "lq18",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.6823,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9982
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9982
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9982
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8402
+     }
+    }
+   },
+   {
+    "id": "lq19",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.8252,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9665
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9665
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9665
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8959
+     }
+    }
+   },
+   {
+    "id": "lq20",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.1028,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.7783
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.7783
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.7783
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.4406
+     }
+    }
+   },
+   {
+    "id": "lq21",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.8493,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8493
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8493
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8493
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8493
+     }
+    }
+   },
+   {
+    "id": "lq22",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.9623,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.9916
+     },
+     "согласие, тройка": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.9916
+     },
+     "согласие, 1-е место": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.9916
+     },
+     "среднее двух оценок": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.977
+     }
+    }
+   },
+   {
+    "id": "lq23",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.9933,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9933
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9933
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9933
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9933
+     }
+    }
+   },
+   {
+    "id": "lq24",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.1146,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9706
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9706
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5426
+     }
+    }
+   },
+   {
+    "id": "lq25",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.9972,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9972
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9972
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9972
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9972
+     }
+    }
+   },
+   {
+    "id": "lq26",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0347,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.903
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.903
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.4688
+     }
+    }
+   },
+   {
+    "id": "lq27",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0504,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.9291
+     },
+     "согласие, тройка": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.9291
+     },
+     "согласие, 1-е место": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.4897
+     }
+    }
+   },
+   {
+    "id": "lq28",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0322,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9417
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9417
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9417
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.4869
+     }
+    }
+   },
+   {
+    "id": "lq29",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.5761,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8964
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8964
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8964
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.7363
+     }
+    }
+   },
+   {
+    "id": "lq30",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.1723,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9202
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9202
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9202
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5463
+     }
+    }
+   },
+   {
+    "id": "lq31",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.1253,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9894
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9894
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9894
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5574
+     }
+    }
+   },
+   {
+    "id": "lq32",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.5098,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9394
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9394
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.7246
+     }
+    }
+   },
+   {
+    "id": "lq33",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.1071,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.7633
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.7633
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.7633
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.4352
+     }
+    }
+   },
+   {
+    "id": "lq34",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.9768,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.994
+     },
+     "согласие, тройка": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.994
+     },
+     "согласие, 1-е место": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.994
+     },
+     "среднее двух оценок": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.9854
+     }
+    }
+   },
+   {
+    "id": "lq35",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.97,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.9497
+     },
+     "согласие, тройка": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.9497
+     },
+     "согласие, 1-е место": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.9497
+     },
+     "среднее двух оценок": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.9598
+     }
+    }
+   },
+   {
+    "id": "lq36",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.2894,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9404
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9404
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9404
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.6149
+     }
+    }
+   },
+   {
+    "id": "lq37",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.3372,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.6872
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.6872
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.6872
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5122
+     }
+    }
+   },
+   {
+    "id": "lq38",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0241,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8253
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8253
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.4247
+     }
+    }
+   },
+   {
+    "id": "lq39",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.6452,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.9664
+     },
+     "согласие, тройка": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.9664
+     },
+     "согласие, 1-е место": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.8058
+     }
+    }
+   },
+   {
+    "id": "lq40",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.778,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9868
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9868
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9868
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8824
+     }
+    }
+   },
+   {
+    "id": "lq41",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.069,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9329
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9329
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9329
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.501
+     }
+    }
+   },
+   {
+    "id": "lq42",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.9973,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9984
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9984
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9984
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9979
+     }
+    }
+   },
+   {
+    "id": "lq43",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.854,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9214
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9214
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8877
+     }
+    }
+   },
+   {
+    "id": "lq44",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.9464,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.9717
+     },
+     "согласие, тройка": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.9717
+     },
+     "согласие, 1-е место": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.9717
+     },
+     "среднее двух оценок": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.9591
+     }
+    }
+   },
+   {
+    "id": "lq45",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.8046,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9727
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9727
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8886
+     }
+    }
+   },
+   {
+    "id": "lq46",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.9172,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9804
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9804
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9804
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9488
+     }
+    }
+   },
+   {
+    "id": "lq47",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0013,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8052
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8052
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.4033
+     }
+    }
+   },
+   {
+    "id": "lq48",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0682,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8639
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8639
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.466
+     }
+    }
+   },
+   {
+    "id": "lq49",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.9516,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.9696
+     },
+     "согласие, тройка": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.9696
+     },
+     "согласие, 1-е место": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.9696
+     },
+     "среднее двух оценок": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.9606
+     }
+    }
+   },
+   {
+    "id": "lq50",
+    "outside": true,
+    "dictionary": false,
+    "top_original_score": 0.0034,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0034
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0034
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0034
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0034
+     }
+    }
+   },
+   {
+    "id": "lq51",
+    "outside": true,
+    "dictionary": false,
+    "top_original_score": 0.0249,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0249
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0249
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0249
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0249
+     }
+    }
+   },
+   {
+    "id": "lq52",
+    "outside": true,
+    "dictionary": false,
+    "top_original_score": 0.0036,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0036
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0036
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0036
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0036
+     }
+    }
+   },
+   {
+    "id": "lq53",
+    "outside": true,
+    "dictionary": false,
+    "top_original_score": 0.0315,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0315
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0315
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0315
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0315
+     }
+    }
+   },
+   {
+    "id": "lq54",
+    "outside": true,
+    "dictionary": false,
+    "top_original_score": 0.055,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.055
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.055
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.055
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.055
+     }
+    }
+   },
+   {
+    "id": "lq55",
+    "outside": true,
+    "dictionary": false,
+    "top_original_score": 0.0103,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0103
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0103
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0103
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0103
+     }
+    }
+   },
+   {
+    "id": "lq56",
+    "outside": true,
+    "dictionary": false,
+    "top_original_score": 0.0016,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0016
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0016
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0016
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0016
+     }
+    }
+   },
+   {
+    "id": "lq57",
+    "outside": true,
+    "dictionary": false,
+    "top_original_score": 0.5568,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.5568
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.5568
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.5568
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.5568
+     }
+    }
+   },
+   {
+    "id": "lq58",
+    "outside": true,
+    "dictionary": false,
+    "top_original_score": 0.244,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.244
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.244
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.244
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.244
+     }
+    }
+   },
+   {
+    "id": "lq59",
+    "outside": true,
+    "dictionary": false,
+    "top_original_score": 0.0005,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0005
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0005
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0005
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0005
+     }
+    }
+   }
+  ],
+  "набор 100": [
+   {
+    "id": "nq001",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0056,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.6316
+     },
+     "согласие, тройка": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.3186
+     }
+    }
+   },
+   {
+    "id": "nq002",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.1204,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.7659
+     },
+     "согласие, тройка": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.7659
+     },
+     "согласие, 1-е место": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.4432
+     }
+    }
+   },
+   {
+    "id": "nq003",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0009,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0488
+     },
+     "согласие, тройка": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0248
+     }
+    }
+   },
+   {
+    "id": "nq004",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.1649,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.4787
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.4787
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.4787
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.3218
+     }
+    }
+   },
+   {
+    "id": "nq005",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.0531,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0531
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0531
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0531
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0531
+     }
+    }
+   },
+   {
+    "id": "nq006",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.0017,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0017
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0017
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0017
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0017
+     }
+    }
+   },
+   {
+    "id": "nq007",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0048,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.4567
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.4567
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.4567
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.2308
+     }
+    }
+   },
+   {
+    "id": "nq008",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.8493,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9876
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9876
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9876
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9185
+     }
+    }
+   },
+   {
+    "id": "nq009",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0318,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5691
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5691
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5691
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.3004
+     }
+    }
+   },
+   {
+    "id": "nq010",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.1016,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.2471
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.2471
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.2471
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.1743
+     }
+    }
+   },
+   {
+    "id": "nq011",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.1509,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5311
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5311
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5311
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.341
+     }
+    }
+   },
+   {
+    "id": "nq012",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0115,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0443
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0443
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0443
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0279
+     }
+    }
+   },
+   {
+    "id": "nq013",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.018,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.018
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.018
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.018
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.018
+     }
+    }
+   },
+   {
+    "id": "nq014",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0005,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.9773
+     },
+     "согласие, тройка": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.4889
+     }
+    }
+   },
+   {
+    "id": "nq015",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0002,
+    "variants": {
+     "сейчас": {
+      "rank": 4,
+      "in_context": false,
+      "top_score": 0.7608
+     },
+     "согласие, тройка": {
+      "rank": 4,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": 4,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 4,
+      "in_context": false,
+      "top_score": 0.3805
+     }
+    }
+   },
+   {
+    "id": "nq016",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0156,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.2718
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.2718
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.1437
+     }
+    }
+   },
+   {
+    "id": "nq017",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.002,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.5382
+     },
+     "согласие, тройка": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.2701
+     }
+    }
+   },
+   {
+    "id": "nq018",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0199,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": false,
+      "top_score": 0.7687
+     },
+     "согласие, тройка": {
+      "rank": 3,
+      "in_context": false,
+      "top_score": 0.7687
+     },
+     "согласие, 1-е место": {
+      "rank": 3,
+      "in_context": false,
+      "top_score": 0.7687
+     },
+     "среднее двух оценок": {
+      "rank": 3,
+      "in_context": false,
+      "top_score": 0.3943
+     }
+    }
+   },
+   {
+    "id": "nq019",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0571,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.8826
+     },
+     "согласие, тройка": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.8826
+     },
+     "согласие, 1-е место": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.8826
+     },
+     "среднее двух оценок": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.4699
+     }
+    }
+   },
+   {
+    "id": "nq020",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0021,
+    "variants": {
+     "сейчас": {
+      "rank": 9,
+      "in_context": false,
+      "top_score": 0.195
+     },
+     "согласие, тройка": {
+      "rank": 9,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": 9,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 9,
+      "in_context": false,
+      "top_score": 0.0986
+     }
+    }
+   },
+   {
+    "id": "nq021",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0459,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.1067
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.1067
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.1067
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0763
+     }
+    }
+   },
+   {
+    "id": "nq022",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.2066,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.3121
+     },
+     "согласие, тройка": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.3121
+     },
+     "согласие, 1-е место": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.3121
+     },
+     "среднее двух оценок": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.2593
+     }
+    }
+   },
+   {
+    "id": "nq023",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0008,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9724
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.4866
+     }
+    }
+   },
+   {
+    "id": "nq024",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0102,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.964
+     },
+     "согласие, тройка": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.4871
+     }
+    }
+   },
+   {
+    "id": "nq025",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.6043,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.6043
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.6043
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.6043
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.6043
+     }
+    }
+   },
+   {
+    "id": "nq026",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.7549,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.645
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.645
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.645
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.7
+     }
+    }
+   },
+   {
+    "id": "nq027",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0981,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.2453
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.2453
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.1717
+     }
+    }
+   },
+   {
+    "id": "nq028",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.3218,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": false,
+      "top_score": 0.5045
+     },
+     "согласие, тройка": {
+      "rank": 3,
+      "in_context": false,
+      "top_score": 0.5045
+     },
+     "согласие, 1-е место": {
+      "rank": 3,
+      "in_context": false,
+      "top_score": 0.5045
+     },
+     "среднее двух оценок": {
+      "rank": 3,
+      "in_context": false,
+      "top_score": 0.4131
+     }
+    }
+   },
+   {
+    "id": "nq029",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.5827,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9264
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9264
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9264
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.7546
+     }
+    }
+   },
+   {
+    "id": "nq030",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.8105,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8105
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8105
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8105
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8105
+     }
+    }
+   },
+   {
+    "id": "nq031",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0242,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.042
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.042
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.042
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0331
+     }
+    }
+   },
+   {
+    "id": "nq032",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0077,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.1363
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.1363
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.1363
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.072
+     }
+    }
+   },
+   {
+    "id": "nq033",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0112,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5483
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5483
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5483
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.2798
+     }
+    }
+   },
+   {
+    "id": "nq034",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0008,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0027
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0027
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0018
+     }
+    }
+   },
+   {
+    "id": "nq035",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.3084,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.2739
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.2739
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.2739
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.2911
+     }
+    }
+   },
+   {
+    "id": "nq036",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0479
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0479
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.024
+     }
+    }
+   },
+   {
+    "id": "nq037",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0789,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5994
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5994
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5994
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.3392
+     }
+    }
+   },
+   {
+    "id": "nq038",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.5264,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.641
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.641
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.641
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5837
+     }
+    }
+   },
+   {
+    "id": "nq039",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.0389,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0389
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0389
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0389
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0389
+     }
+    }
+   },
+   {
+    "id": "nq040",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.74,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.916
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.916
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.828
+     }
+    }
+   },
+   {
+    "id": "nq041",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.8657,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8876
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8876
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8876
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8766
+     }
+    }
+   },
+   {
+    "id": "nq042",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0002,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.6642
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.3322
+     }
+    }
+   },
+   {
+    "id": "nq043",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.0071,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0071
+     },
+     "согласие, тройка": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0071
+     },
+     "согласие, 1-е место": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0071
+     },
+     "среднее двух оценок": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0071
+     }
+    }
+   },
+   {
+    "id": "nq044",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.6332,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.6332
+     },
+     "согласие, тройка": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.6332
+     },
+     "согласие, 1-е место": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.6332
+     },
+     "среднее двух оценок": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.6332
+     }
+    }
+   },
+   {
+    "id": "nq045",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.0374,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0374
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0374
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0374
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0374
+     }
+    }
+   },
+   {
+    "id": "nq046",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0137,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.3649
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.3649
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.1893
+     }
+    }
+   },
+   {
+    "id": "nq047",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.0071,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0071
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0071
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0071
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0071
+     }
+    }
+   },
+   {
+    "id": "nq048",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.9652,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9794
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9794
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9794
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9723
+     }
+    }
+   },
+   {
+    "id": "nq049",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.223,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.223
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.223
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.223
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.223
+     }
+    }
+   },
+   {
+    "id": "nq050",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0089,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0255
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0255
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0255
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0172
+     }
+    }
+   },
+   {
+    "id": "nq051",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.0072,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0072
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0072
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0072
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0072
+     }
+    }
+   },
+   {
+    "id": "nq052",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.7232,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.7324
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.7324
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.7324
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.7278
+     }
+    }
+   },
+   {
+    "id": "nq053",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0722,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.5981
+     },
+     "согласие, тройка": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.5981
+     },
+     "согласие, 1-е место": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.3352
+     }
+    }
+   },
+   {
+    "id": "nq054",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0186,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0383
+     },
+     "согласие, тройка": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0383
+     },
+     "согласие, 1-е место": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0383
+     },
+     "среднее двух оценок": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.0285
+     }
+    }
+   },
+   {
+    "id": "nq055",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.0028,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.0028
+     },
+     "согласие, тройка": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.0028
+     },
+     "согласие, 1-е место": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.0028
+     },
+     "среднее двух оценок": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.0028
+     }
+    }
+   },
+   {
+    "id": "nq056",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0002,
+    "variants": {
+     "сейчас": {
+      "rank": 9,
+      "in_context": false,
+      "top_score": 0.7087
+     },
+     "согласие, тройка": {
+      "rank": 9,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": 9,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 9,
+      "in_context": false,
+      "top_score": 0.3545
+     }
+    }
+   },
+   {
+    "id": "nq057",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0265,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0489
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0489
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0377
+     }
+    }
+   },
+   {
+    "id": "nq058",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.6362,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.8816
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.8816
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.8816
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.7589
+     }
+    }
+   },
+   {
+    "id": "nq059",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0025,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.3193
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.1609
+     }
+    }
+   },
+   {
+    "id": "nq060",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.4107,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.5498
+     },
+     "согласие, тройка": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.5498
+     },
+     "согласие, 1-е место": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.5498
+     },
+     "среднее двух оценок": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.4802
+     }
+    }
+   },
+   {
+    "id": "nq061",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0049,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0979
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0514
+     }
+    }
+   },
+   {
+    "id": "nq062",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.001,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.9247
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.9247
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.4629
+     }
+    }
+   },
+   {
+    "id": "nq063",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0035,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.696
+     },
+     "согласие, тройка": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.3497
+     }
+    }
+   },
+   {
+    "id": "nq064",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0069,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0297
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0297
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0297
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0183
+     }
+    }
+   },
+   {
+    "id": "nq065",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.0096,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0096
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0096
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0096
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0096
+     }
+    }
+   },
+   {
+    "id": "nq066",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.1418,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.3666
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.3666
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.3666
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.2542
+     }
+    }
+   },
+   {
+    "id": "nq067",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0759,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0969
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0969
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0969
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0864
+     }
+    }
+   },
+   {
+    "id": "nq068",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.5985,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5985
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5985
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5985
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.5985
+     }
+    }
+   },
+   {
+    "id": "nq069",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.2001,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.2001
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.2001
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.2001
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.2001
+     }
+    }
+   },
+   {
+    "id": "nq070",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.4418,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.623
+     },
+     "согласие, тройка": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.623
+     },
+     "согласие, 1-е место": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.623
+     },
+     "среднее двух оценок": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.5324
+     }
+    }
+   },
+   {
+    "id": "nq071",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0001,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.6955
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.3478
+     }
+    }
+   },
+   {
+    "id": "nq072",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.3198,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.7953
+     },
+     "согласие, тройка": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.7953
+     },
+     "согласие, 1-е место": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.7953
+     },
+     "среднее двух оценок": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.5575
+     }
+    }
+   },
+   {
+    "id": "nq073",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.9788,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.9788
+     },
+     "согласие, тройка": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.9788
+     },
+     "согласие, 1-е место": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.9788
+     },
+     "среднее двух оценок": {
+      "rank": 3,
+      "in_context": true,
+      "top_score": 0.9788
+     }
+    }
+   },
+   {
+    "id": "nq074",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0002,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.8952
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.4477
+     }
+    }
+   },
+   {
+    "id": "nq075",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.0003,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.7409
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.3706
+     }
+    }
+   },
+   {
+    "id": "nq076",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.9828,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9828
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9828
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9828
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9828
+     }
+    }
+   },
+   {
+    "id": "nq077",
+    "outside": false,
+    "dictionary": false,
+    "top_original_score": 0.1474,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.1474
+     },
+     "согласие, тройка": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.1474
+     },
+     "согласие, 1-е место": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.1474
+     },
+     "среднее двух оценок": {
+      "rank": 2,
+      "in_context": true,
+      "top_score": 0.1474
+     }
+    }
+   },
+   {
+    "id": "nq078",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.9248,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9362
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9362
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9362
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.9305
+     }
+    }
+   },
+   {
+    "id": "nq079",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.4994,
+    "variants": {
+     "сейчас": {
+      "rank": 4,
+      "in_context": false,
+      "top_score": 0.3594
+     },
+     "согласие, тройка": {
+      "rank": 4,
+      "in_context": false,
+      "top_score": 0.3594
+     },
+     "согласие, 1-е место": {
+      "rank": 4,
+      "in_context": false,
+      "top_score": 0.3594
+     },
+     "среднее двух оценок": {
+      "rank": 4,
+      "in_context": false,
+      "top_score": 0.4294
+     }
+    }
+   },
+   {
+    "id": "nq080",
+    "outside": false,
+    "dictionary": true,
+    "top_original_score": 0.8611,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8703
+     },
+     "согласие, тройка": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8703
+     },
+     "согласие, 1-е место": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8703
+     },
+     "среднее двух оценок": {
+      "rank": 1,
+      "in_context": true,
+      "top_score": 0.8657
+     }
+    }
+   },
+   {
+    "id": "nq081",
+    "outside": true,
+    "dictionary": false,
+    "top_original_score": 0.0021,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0021
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0021
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0021
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0021
+     }
+    }
+   },
+   {
+    "id": "nq082",
+    "outside": true,
+    "dictionary": true,
+    "top_original_score": 0.0002,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0012
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0007
+     }
+    }
+   },
+   {
+    "id": "nq083",
+    "outside": true,
+    "dictionary": false,
+    "top_original_score": 0.0024,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0024
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0024
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0024
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0024
+     }
+    }
+   },
+   {
+    "id": "nq084",
+    "outside": true,
+    "dictionary": true,
+    "top_original_score": 0.0069,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0093
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0093
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0093
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0081
+     }
+    }
+   },
+   {
+    "id": "nq085",
+    "outside": true,
+    "dictionary": false,
+    "top_original_score": 0.0247,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0247
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0247
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0247
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0247
+     }
+    }
+   },
+   {
+    "id": "nq086",
+    "outside": true,
+    "dictionary": false,
+    "top_original_score": 0.0002,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0002
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0002
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0002
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0002
+     }
+    }
+   },
+   {
+    "id": "nq087",
+    "outside": true,
+    "dictionary": true,
+    "top_original_score": 0.0008,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.1164
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0586
+     }
+    }
+   },
+   {
+    "id": "nq088",
+    "outside": true,
+    "dictionary": false,
+    "top_original_score": 0.0008,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0008
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0008
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0008
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0008
+     }
+    }
+   },
+   {
+    "id": "nq089",
+    "outside": true,
+    "dictionary": true,
+    "top_original_score": 0.0016,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0103
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.006
+     }
+    }
+   },
+   {
+    "id": "nq090",
+    "outside": true,
+    "dictionary": false,
+    "top_original_score": 0.0038,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0038
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0038
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0038
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0038
+     }
+    }
+   },
+   {
+    "id": "nq091",
+    "outside": true,
+    "dictionary": false,
+    "top_original_score": 0.0041,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0041
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0041
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0041
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0041
+     }
+    }
+   },
+   {
+    "id": "nq092",
+    "outside": true,
+    "dictionary": true,
+    "top_original_score": 0.001,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.3575
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.3575
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.3575
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.1793
+     }
+    }
+   },
+   {
+    "id": "nq093",
+    "outside": true,
+    "dictionary": true,
+    "top_original_score": 0.0,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.3286
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.3286
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.3286
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.1643
+     }
+    }
+   },
+   {
+    "id": "nq094",
+    "outside": true,
+    "dictionary": false,
+    "top_original_score": 0.2702,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.2702
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.2702
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.2702
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.2702
+     }
+    }
+   },
+   {
+    "id": "nq095",
+    "outside": true,
+    "dictionary": false,
+    "top_original_score": 0.003,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.003
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.003
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.003
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.003
+     }
+    }
+   },
+   {
+    "id": "nq096",
+    "outside": true,
+    "dictionary": true,
+    "top_original_score": 0.0003,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0045
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0024
+     }
+    }
+   },
+   {
+    "id": "nq097",
+    "outside": true,
+    "dictionary": false,
+    "top_original_score": 0.0029,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0029
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0029
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0029
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0029
+     }
+    }
+   },
+   {
+    "id": "nq098",
+    "outside": true,
+    "dictionary": false,
+    "top_original_score": 0.0029,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0029
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0029
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0029
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0029
+     }
+    }
+   },
+   {
+    "id": "nq099",
+    "outside": true,
+    "dictionary": true,
+    "top_original_score": 0.0015,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0136
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0076
+     }
+    }
+   },
+   {
+    "id": "nq100",
+    "outside": true,
+    "dictionary": false,
+    "top_original_score": 0.0003,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0003
+     },
+     "согласие, тройка": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0003
+     },
+     "согласие, 1-е место": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0003
+     },
+     "среднее двух оценок": {
+      "rank": null,
+      "in_context": false,
+      "top_score": 0.0003
+     }
+    }
+   }
+  ]
+ }
+}
