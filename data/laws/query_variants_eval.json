@@ -1,0 +1,7786 @@
+{
+ "date": "2026-11-25 21:11",
+ "pool": 20,
+ "reranker": "BAAI/bge-reranker-v2-m3",
+ "rrf_k": 20,
+ "gates_from_dev": {
+  "сейчас": 0.557,
+  "А1": 0.557,
+  "А2": 0.557,
+  "А3": 0.557,
+  "без словаря": 0.557
+ },
+ "chosen_on_dev": "сейчас",
+ "accepted_on_test": true,
+ "summary": {
+  "отладочные 50": {
+   "сейчас": {
+    "questions": 40,
+    "hit@1": 24,
+    "in_context": 32,
+    "confident_in_context": 16,
+    "outside": 10,
+    "outside_max_score": 0.1268,
+    "outside_passes_gate": 0,
+    "in_candidates": 34
+   },
+   "А1": {
+    "questions": 40,
+    "hit@1": 18,
+    "in_context": 28,
+    "confident_in_context": 6,
+    "outside": 10,
+    "outside_max_score": 0.0485,
+    "outside_passes_gate": 0,
+    "in_candidates": 35
+   },
+   "А2": {
+    "questions": 40,
+    "hit@1": 24,
+    "in_context": 31,
+    "confident_in_context": 16,
+    "outside": 10,
+    "outside_max_score": 0.0798,
+    "outside_passes_gate": 0,
+    "in_candidates": 35
+   },
+   "А3": {
+    "questions": 40,
+    "hit@1": 20,
+    "in_context": 31,
+    "confident_in_context": 6,
+    "outside": 10,
+    "outside_max_score": 0.0485,
+    "outside_passes_gate": 0,
+    "in_candidates": 34
+   },
+   "без словаря": {
+    "questions": 40,
+    "hit@1": 19,
+    "in_context": 27,
+    "confident_in_context": 5,
+    "outside": 10,
+    "outside_max_score": 0.0485,
+    "outside_passes_gate": 0,
+    "in_candidates": 31
+   }
+  },
+  "отладочные 59": {
+   "сейчас": {
+    "questions": 49,
+    "hit@1": 39,
+    "in_context": 48,
+    "confident_in_context": 46,
+    "outside": 10,
+    "outside_max_score": 0.5568,
+    "outside_passes_gate": 0,
+    "in_candidates": 49
+   },
+   "А1": {
+    "questions": 49,
+    "hit@1": 31,
+    "in_context": 44,
+    "confident_in_context": 24,
+    "outside": 10,
+    "outside_max_score": 0.5568,
+    "outside_passes_gate": 0,
+    "in_candidates": 49
+   },
+   "А2": {
+    "questions": 49,
+    "hit@1": 38,
+    "in_context": 47,
+    "confident_in_context": 45,
+    "outside": 10,
+    "outside_max_score": 0.5568,
+    "outside_passes_gate": 0,
+    "in_candidates": 49
+   },
+   "А3": {
+    "questions": 49,
+    "hit@1": 33,
+    "in_context": 46,
+    "confident_in_context": 25,
+    "outside": 10,
+    "outside_max_score": 0.5568,
+    "outside_passes_gate": 0,
+    "in_candidates": 49
+   },
+   "без словаря": {
+    "questions": 49,
+    "hit@1": 28,
+    "in_context": 39,
+    "confident_in_context": 24,
+    "outside": 10,
+    "outside_max_score": 0.5568,
+    "outside_passes_gate": 0,
+    "in_candidates": 45
+   }
+  },
+  "набор 100": {
+   "сейчас": {
+    "questions": 80,
+    "hit@1": 38,
+    "in_context": 57,
+    "confident_in_context": 29,
+    "outside": 20,
+    "outside_max_score": 0.3575,
+    "outside_passes_gate": 0,
+    "in_candidates": 63
+   },
+   "А1": {
+    "questions": 80,
+    "hit@1": 39,
+    "in_context": 58,
+    "confident_in_context": 15,
+    "outside": 20,
+    "outside_max_score": 0.2702,
+    "outside_passes_gate": 0,
+    "in_candidates": 65
+   },
+   "А2": {
+    "questions": 80,
+    "hit@1": 38,
+    "in_context": 56,
+    "confident_in_context": 29,
+    "outside": 20,
+    "outside_max_score": 0.3286,
+    "outside_passes_gate": 0,
+    "in_candidates": 65
+   },
+   "А3": {
+    "questions": 80,
+    "hit@1": 39,
+    "in_context": 59,
+    "confident_in_context": 15,
+    "outside": 20,
+    "outside_max_score": 0.2702,
+    "outside_passes_gate": 0,
+    "in_candidates": 63
+   },
+   "без словаря": {
+    "questions": 80,
+    "hit@1": 37,
+    "in_context": 56,
+    "confident_in_context": 15,
+    "outside": 20,
+    "outside_max_score": 0.2702,
+    "outside_passes_gate": 0,
+    "in_candidates": 61
+   }
+  },
+  "отладочные, вместе": {
+   "сейчас": {
+    "questions": 89,
+    "hit@1": 63,
+    "in_context": 80,
+    "confident_in_context": 62,
+    "outside": 20,
+    "outside_max_score": 0.5568,
+    "outside_passes_gate": 0,
+    "in_candidates": 83
+   },
+   "А1": {
+    "questions": 89,
+    "hit@1": 49,
+    "in_context": 72,
+    "confident_in_context": 30,
+    "outside": 20,
+    "outside_max_score": 0.5568,
+    "outside_passes_gate": 0,
+    "in_candidates": 84
+   },
+   "А2": {
+    "questions": 89,
+    "hit@1": 62,
+    "in_context": 78,
+    "confident_in_context": 61,
+    "outside": 20,
+    "outside_max_score": 0.5568,
+    "outside_passes_gate": 0,
+    "in_candidates": 84
+   },
+   "А3": {
+    "questions": 89,
+    "hit@1": 53,
+    "in_context": 77,
+    "confident_in_context": 31,
+    "outside": 20,
+    "outside_max_score": 0.5568,
+    "outside_passes_gate": 0,
+    "in_candidates": 83
+   },
+   "без словаря": {
+    "questions": 89,
+    "hit@1": 47,
+    "in_context": 66,
+    "confident_in_context": 29,
+    "outside": 20,
+    "outside_max_score": 0.5568,
+    "outside_passes_gate": 0,
+    "in_candidates": 76
+   }
+  }
+ },
+ "web_gate": {
+  "отладочные 50": {
+   "questions": 40,
+   "hit@1": 24,
+   "in_context": 32,
+   "confident_in_context": 15,
+   "outside": 10,
+   "outside_max_score": 0.1268,
+   "outside_passes_gate": 0
+  },
+  "отладочные 59": {
+   "questions": 49,
+   "hit@1": 39,
+   "in_context": 48,
+   "confident_in_context": 46,
+   "outside": 10,
+   "outside_max_score": 0.5568,
+   "outside_passes_gate": 0
+  },
+  "набор 100": {
+   "questions": 80,
+   "hit@1": 38,
+   "in_context": 57,
+   "confident_in_context": 25,
+   "outside": 20,
+   "outside_max_score": 0.3575,
+   "outside_passes_gate": 0
+  }
+ },
+ "per_question": {
+  "отладочные 50": [
+   {
+    "id": "iq01",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 5,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0991
+     },
+     "А1": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0127
+     },
+     "А2": {
+      "rank": 5,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0991
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0049
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0127
+     }
+    }
+   },
+   {
+    "id": "iq02",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9838
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7567
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9838
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7567
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7567
+     }
+    }
+   },
+   {
+    "id": "iq03",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2714
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0759
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2714
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0759
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0759
+     }
+    }
+   },
+   {
+    "id": "iq04",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9599
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5516
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9599
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5516
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5516
+     }
+    }
+   },
+   {
+    "id": "iq05",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5286
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0048
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5286
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0048
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0048
+     }
+    }
+   },
+   {
+    "id": "iq06",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8768
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7999
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8768
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7999
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7999
+     }
+    }
+   },
+   {
+    "id": "iq07",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6757
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0171
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6757
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0171
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0171
+     }
+    }
+   },
+   {
+    "id": "iq08",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.082
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0333
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.082
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0333
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0333
+     }
+    }
+   },
+   {
+    "id": "iq09",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8409
+     },
+     "А1": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1595
+     },
+     "А2": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8409
+     },
+     "А3": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1595
+     },
+     "без словаря": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1595
+     }
+    }
+   },
+   {
+    "id": "iq10",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6857
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0278
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6857
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0278
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0278
+     }
+    }
+   },
+   {
+    "id": "iq11",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7426
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7426
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7426
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7426
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7426
+     }
+    }
+   },
+   {
+    "id": "iq12",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0991
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0103
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0986
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0103
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0094
+     }
+    }
+   },
+   {
+    "id": "iq13",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.02
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0245
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.02
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0245
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0245
+     }
+    }
+   },
+   {
+    "id": "iq14",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5949
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3404
+     },
+     "А2": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5949
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3404
+     },
+     "без словаря": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3404
+     }
+    }
+   },
+   {
+    "id": "iq15",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9011
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3705
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9011
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3705
+     },
+     "без словаря": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3705
+     }
+    }
+   },
+   {
+    "id": "iq16",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2399
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0131
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2399
+     },
+     "А3": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0131
+     },
+     "без словаря": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0131
+     }
+    }
+   },
+   {
+    "id": "iq17",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8123
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8024
+     },
+     "А2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8123
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8024
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3936
+     }
+    }
+   },
+   {
+    "id": "iq18",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3805
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3661
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3805
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3661
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3661
+     }
+    }
+   },
+   {
+    "id": "iq19",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0283
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0283
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0283
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0283
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0283
+     }
+    }
+   },
+   {
+    "id": "iq20",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.872
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0937
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.872
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0937
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0937
+     }
+    }
+   },
+   {
+    "id": "iq21",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.914
+     },
+     "А1": {
+      "rank": 7,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.007
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.914
+     },
+     "А3": {
+      "rank": 9,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0073
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.007
+     }
+    }
+   },
+   {
+    "id": "iq22",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5018
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0103
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5018
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0103
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0022
+     }
+    }
+   },
+   {
+    "id": "iq23",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3683
+     },
+     "А1": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0093
+     },
+     "А2": {
+      "rank": 4,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.3683
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0155
+     },
+     "без словаря": {
+      "rank": 4,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0101
+     }
+    }
+   },
+   {
+    "id": "iq24",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5193
+     },
+     "А1": {
+      "rank": 5,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0914
+     },
+     "А2": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5193
+     },
+     "А3": {
+      "rank": 5,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0914
+     },
+     "без словаря": {
+      "rank": 4,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0914
+     }
+    }
+   },
+   {
+    "id": "iq25",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0007
+     },
+     "А1": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0007
+     },
+     "А2": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0007
+     },
+     "А3": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0007
+     },
+     "без словаря": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0007
+     }
+    }
+   },
+   {
+    "id": "iq26",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0074
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0074
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0074
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0074
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0074
+     }
+    }
+   },
+   {
+    "id": "iq27",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0172
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0047
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0172
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0047
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0047
+     }
+    }
+   },
+   {
+    "id": "iq28",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1067
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0541
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1067
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0541
+     },
+     "без словаря": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0541
+     }
+    }
+   },
+   {
+    "id": "iq29",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8571
+     },
+     "А1": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2918
+     },
+     "А2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8571
+     },
+     "А3": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2918
+     },
+     "без словаря": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2918
+     }
+    }
+   },
+   {
+    "id": "iq30",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0018
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0018
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0018
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0018
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0018
+     }
+    }
+   },
+   {
+    "id": "iq31",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5242
+     },
+     "А1": {
+      "rank": 4,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.1036
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5242
+     },
+     "А3": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1036
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.1036
+     }
+    }
+   },
+   {
+    "id": "iq32",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8834
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7848
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8834
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7848
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7848
+     }
+    }
+   },
+   {
+    "id": "iq33",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4388
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3107
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4388
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3107
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3107
+     }
+    }
+   },
+   {
+    "id": "iq34",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9652
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8706
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9652
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8706
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8706
+     }
+    }
+   },
+   {
+    "id": "iq35",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0339
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0339
+     },
+     "А2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0339
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0339
+     },
+     "без словаря": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0339
+     }
+    }
+   },
+   {
+    "id": "iq36",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3854
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0326
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3854
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0194
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0326
+     }
+    }
+   },
+   {
+    "id": "iq37",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6583
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2132
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6583
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2132
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2132
+     }
+    }
+   },
+   {
+    "id": "iq38",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.8872
+     },
+     "А1": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.5139
+     },
+     "А2": {
+      "rank": 4,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.8872
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.5139
+     },
+     "без словаря": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.5139
+     }
+    }
+   },
+   {
+    "id": "iq39",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0669
+     },
+     "А1": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0669
+     },
+     "А2": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0669
+     },
+     "А3": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0669
+     },
+     "без словаря": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0669
+     }
+    }
+   },
+   {
+    "id": "iq40",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0004
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0004
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0004
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0004
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0004
+     }
+    }
+   },
+   {
+    "id": "iq41",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0024
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0012
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0024
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0012
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0012
+     }
+    }
+   },
+   {
+    "id": "iq42",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.019
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0002
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.019
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0003
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0002
+     }
+    }
+   },
+   {
+    "id": "iq43",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0041
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0041
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0041
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0041
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0041
+     }
+    }
+   },
+   {
+    "id": "iq44",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0017
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0017
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0017
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0017
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0017
+     }
+    }
+   },
+   {
+    "id": "iq45",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.1268
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0001
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0798
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0001
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0001
+     }
+    }
+   },
+   {
+    "id": "iq46",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0054
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0023
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0054
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0023
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0023
+     }
+    }
+   },
+   {
+    "id": "iq47",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0021
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0021
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0021
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0021
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0021
+     }
+    }
+   },
+   {
+    "id": "iq48",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0006
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0006
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0006
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0006
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0006
+     }
+    }
+   },
+   {
+    "id": "iq49",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0042
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0049
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0042
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0049
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0049
+     }
+    }
+   },
+   {
+    "id": "iq50",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0485
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0485
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0485
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0485
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0485
+     }
+    }
+   }
+  ],
+  "отладочные 59": [
+   {
+    "id": "lq01",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9849
+     },
+     "А1": {
+      "rank": 6,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0496
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9849
+     },
+     "А3": {
+      "rank": 5,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0496
+     },
+     "без словаря": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0192
+     }
+    }
+   },
+   {
+    "id": "lq02",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9799
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0759
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9799
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0537
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0759
+     }
+    }
+   },
+   {
+    "id": "lq03",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9706
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1395
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9706
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1395
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1395
+     }
+    }
+   },
+   {
+    "id": "lq04",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9838
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7633
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9838
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7633
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7633
+     }
+    }
+   },
+   {
+    "id": "lq05",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8796
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0729
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8796
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0729
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0729
+     }
+    }
+   },
+   {
+    "id": "lq06",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7972
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8026
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7972
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8026
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8026
+     }
+    }
+   },
+   {
+    "id": "lq07",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9931
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9431
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9931
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9431
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9431
+     }
+    }
+   },
+   {
+    "id": "lq08",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9977
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9854
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9977
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9854
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9854
+     }
+    }
+   },
+   {
+    "id": "lq09",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.982
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5656
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.982
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5656
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5656
+     }
+    }
+   },
+   {
+    "id": "lq10",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.343
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0332
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.343
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0332
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0332
+     }
+    }
+   },
+   {
+    "id": "lq11",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9334
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8914
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9334
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8914
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8914
+     }
+    }
+   },
+   {
+    "id": "lq12",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.6767
+     },
+     "А1": {
+      "rank": 5,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.3303
+     },
+     "А2": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.6767
+     },
+     "А3": {
+      "rank": 6,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.3303
+     },
+     "без словаря": {
+      "rank": 5,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.3303
+     }
+    }
+   },
+   {
+    "id": "lq13",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9804
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8155
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9804
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8155
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8155
+     }
+    }
+   },
+   {
+    "id": "lq14",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4701
+     },
+     "А1": {
+      "rank": 4,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0045
+     },
+     "А2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4701
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0031
+     },
+     "без словаря": {
+      "rank": 4,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0045
+     }
+    }
+   },
+   {
+    "id": "lq15",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9433
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0387
+     },
+     "А2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9433
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0387
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0387
+     }
+    }
+   },
+   {
+    "id": "lq16",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9706
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5581
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9706
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5581
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5581
+     }
+    }
+   },
+   {
+    "id": "lq17",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9689
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4728
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9689
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4728
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.1546
+     }
+    }
+   },
+   {
+    "id": "lq18",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9982
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6823
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9982
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6823
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6823
+     }
+    }
+   },
+   {
+    "id": "lq19",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9665
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8252
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9665
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8252
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8252
+     }
+    }
+   },
+   {
+    "id": "lq20",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7783
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1028
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7783
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1028
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1028
+     }
+    }
+   },
+   {
+    "id": "lq21",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8493
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8493
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8493
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8493
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8493
+     }
+    }
+   },
+   {
+    "id": "lq22",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9916
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9623
+     },
+     "А2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9916
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9623
+     },
+     "без словаря": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9623
+     }
+    }
+   },
+   {
+    "id": "lq23",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9933
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9933
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9933
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9933
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9933
+     }
+    }
+   },
+   {
+    "id": "lq24",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9706
+     },
+     "А1": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1633
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9706
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1279
+     },
+     "без словаря": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1633
+     }
+    }
+   },
+   {
+    "id": "lq25",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9972
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9972
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9972
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9972
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9972
+     }
+    }
+   },
+   {
+    "id": "lq26",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.903
+     },
+     "А1": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0635
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.903
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0362
+     },
+     "без словаря": {
+      "rank": 4,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0635
+     }
+    }
+   },
+   {
+    "id": "lq27",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9291
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.076
+     },
+     "А2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9291
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.076
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0754
+     }
+    }
+   },
+   {
+    "id": "lq28",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9417
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0663
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9417
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0663
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0663
+     }
+    }
+   },
+   {
+    "id": "lq29",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8964
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5761
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8964
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5761
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5761
+     }
+    }
+   },
+   {
+    "id": "lq30",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9202
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1723
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9202
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1723
+     },
+     "без словаря": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.144
+     }
+    }
+   },
+   {
+    "id": "lq31",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9894
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2914
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9894
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1253
+     },
+     "без словаря": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2914
+     }
+    }
+   },
+   {
+    "id": "lq32",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9394
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7071
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9394
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7071
+     },
+     "без словаря": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7071
+     }
+    }
+   },
+   {
+    "id": "lq33",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7633
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1071
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7633
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1071
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1071
+     }
+    }
+   },
+   {
+    "id": "lq34",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.994
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9768
+     },
+     "А2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.994
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9768
+     },
+     "без словаря": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9768
+     }
+    }
+   },
+   {
+    "id": "lq35",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9497
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.97
+     },
+     "А2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9497
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.97
+     },
+     "без словаря": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.97
+     }
+    }
+   },
+   {
+    "id": "lq36",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9404
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4372
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9404
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4372
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4372
+     }
+    }
+   },
+   {
+    "id": "lq37",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6872
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3372
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6872
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3372
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0157
+     }
+    }
+   },
+   {
+    "id": "lq38",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8253
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1401
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8253
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1401
+     },
+     "без словаря": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1401
+     }
+    }
+   },
+   {
+    "id": "lq39",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9664
+     },
+     "А1": {
+      "rank": 10,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.6931
+     },
+     "А2": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9664
+     },
+     "А3": {
+      "rank": 9,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.6931
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.6545
+     }
+    }
+   },
+   {
+    "id": "lq40",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9868
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.778
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9868
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.778
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.778
+     }
+    }
+   },
+   {
+    "id": "lq41",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9329
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.069
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9329
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.069
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.069
+     }
+    }
+   },
+   {
+    "id": "lq42",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9984
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9973
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9984
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9973
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9973
+     }
+    }
+   },
+   {
+    "id": "lq43",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9214
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8658
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9214
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8658
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8658
+     }
+    }
+   },
+   {
+    "id": "lq44",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9717
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9464
+     },
+     "А2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9717
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9464
+     },
+     "без словаря": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9464
+     }
+    }
+   },
+   {
+    "id": "lq45",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9727
+     },
+     "А1": {
+      "rank": 6,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.8762
+     },
+     "А2": {
+      "rank": 6,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.9654
+     },
+     "А3": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8762
+     },
+     "без словаря": {
+      "rank": 4,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.7855
+     }
+    }
+   },
+   {
+    "id": "lq46",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9804
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9172
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9804
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9172
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9172
+     }
+    }
+   },
+   {
+    "id": "lq47",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8052
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0039
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8052
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0039
+     },
+     "без словаря": {
+      "rank": 4,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0023
+     }
+    }
+   },
+   {
+    "id": "lq48",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8639
+     },
+     "А1": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.166
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8639
+     },
+     "А3": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.166
+     },
+     "без словаря": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.166
+     }
+    }
+   },
+   {
+    "id": "lq49",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9696
+     },
+     "А1": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9516
+     },
+     "А2": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9696
+     },
+     "А3": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9516
+     },
+     "без словаря": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9516
+     }
+    }
+   },
+   {
+    "id": "lq50",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0034
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0034
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0034
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0034
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0034
+     }
+    }
+   },
+   {
+    "id": "lq51",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0249
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0249
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0249
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0249
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0249
+     }
+    }
+   },
+   {
+    "id": "lq52",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0036
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0036
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0036
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0036
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0036
+     }
+    }
+   },
+   {
+    "id": "lq53",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0315
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0315
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0315
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0315
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0315
+     }
+    }
+   },
+   {
+    "id": "lq54",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.055
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.055
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.055
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.055
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.055
+     }
+    }
+   },
+   {
+    "id": "lq55",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0103
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0103
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0103
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0103
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0103
+     }
+    }
+   },
+   {
+    "id": "lq56",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0016
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0016
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0016
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0016
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0016
+     }
+    }
+   },
+   {
+    "id": "lq57",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.5568
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.5568
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.5568
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.5568
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.5568
+     }
+    }
+   },
+   {
+    "id": "lq58",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.244
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.244
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.244
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.244
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.244
+     }
+    }
+   },
+   {
+    "id": "lq59",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0005
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0005
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0005
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0005
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0005
+     }
+    }
+   }
+  ],
+  "набор 100": [
+   {
+    "id": "nq001",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6316
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1647
+     },
+     "А2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6316
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1647
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1647
+     }
+    }
+   },
+   {
+    "id": "nq002",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7659
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2967
+     },
+     "А2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7659
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2967
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2967
+     }
+    }
+   },
+   {
+    "id": "nq003",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0488
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0031
+     },
+     "А2": {
+      "rank": 5,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0488
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0031
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0031
+     }
+    }
+   },
+   {
+    "id": "nq004",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4787
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1649
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4787
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1649
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1649
+     }
+    }
+   },
+   {
+    "id": "nq005",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0531
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0531
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0531
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0531
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0531
+     }
+    }
+   },
+   {
+    "id": "nq006",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0017
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0017
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0017
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0017
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0017
+     }
+    }
+   },
+   {
+    "id": "nq007",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4567
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0048
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4567
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0048
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0048
+     }
+    }
+   },
+   {
+    "id": "nq008",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9876
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8493
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9876
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8493
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8493
+     }
+    }
+   },
+   {
+    "id": "nq009",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5691
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0724
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5691
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0724
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0724
+     }
+    }
+   },
+   {
+    "id": "nq010",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2471
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1016
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2471
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1016
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1016
+     }
+    }
+   },
+   {
+    "id": "nq011",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5311
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1509
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5311
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1509
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1509
+     }
+    }
+   },
+   {
+    "id": "nq012",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0443
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0115
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0443
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0115
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0115
+     }
+    }
+   },
+   {
+    "id": "nq013",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.018
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.018
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.018
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.018
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.018
+     }
+    }
+   },
+   {
+    "id": "nq014",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9773
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0196
+     },
+     "А2": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9773
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0196
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0196
+     }
+    }
+   },
+   {
+    "id": "nq015",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 4,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.7608
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1995
+     },
+     "А2": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7608
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1995
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1995
+     }
+    }
+   },
+   {
+    "id": "nq016",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2718
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0205
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2718
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0205
+     },
+     "без словаря": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0582
+     }
+    }
+   },
+   {
+    "id": "nq017",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5382
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0054
+     },
+     "А2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5382
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0116
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0017
+     }
+    }
+   },
+   {
+    "id": "nq018",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.7687
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0976
+     },
+     "А2": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.7687
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0976
+     },
+     "без словаря": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0976
+     }
+    }
+   },
+   {
+    "id": "nq019",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8826
+     },
+     "А1": {
+      "rank": 4,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0571
+     },
+     "А2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8826
+     },
+     "А3": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0571
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0378
+     }
+    }
+   },
+   {
+    "id": "nq020",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 9,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.195
+     },
+     "А1": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.031
+     },
+     "А2": {
+      "rank": 5,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.195
+     },
+     "А3": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.031
+     },
+     "без словаря": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0225
+     }
+    }
+   },
+   {
+    "id": "nq021",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1067
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0459
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1067
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0459
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0459
+     }
+    }
+   },
+   {
+    "id": "nq022",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3121
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3127
+     },
+     "А2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3121
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3127
+     },
+     "без словаря": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3127
+     }
+    }
+   },
+   {
+    "id": "nq023",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9724
+     },
+     "А1": {
+      "rank": 5,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.004
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9724
+     },
+     "А3": {
+      "rank": 7,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.004
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.004
+     }
+    }
+   },
+   {
+    "id": "nq024",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.964
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4767
+     },
+     "А2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.964
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4767
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4767
+     }
+    }
+   },
+   {
+    "id": "nq025",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6043
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6043
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6043
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6043
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6043
+     }
+    }
+   },
+   {
+    "id": "nq026",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.645
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7549
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.645
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7549
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7549
+     }
+    }
+   },
+   {
+    "id": "nq027",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2453
+     },
+     "А1": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.229
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2453
+     },
+     "А3": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.229
+     },
+     "без словаря": {
+      "rank": 5,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.2484
+     }
+    }
+   },
+   {
+    "id": "nq028",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.5045
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3218
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.5045
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3218
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3218
+     }
+    }
+   },
+   {
+    "id": "nq029",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9264
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5827
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9264
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5827
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5827
+     }
+    }
+   },
+   {
+    "id": "nq030",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8105
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8105
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8105
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8105
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8105
+     }
+    }
+   },
+   {
+    "id": "nq031",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.042
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0242
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.042
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0242
+     },
+     "без словаря": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0234
+     }
+    }
+   },
+   {
+    "id": "nq032",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1363
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0077
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1363
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0077
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0077
+     }
+    }
+   },
+   {
+    "id": "nq033",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5483
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0112
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5483
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0112
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0112
+     }
+    }
+   },
+   {
+    "id": "nq034",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0027
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0008
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0027
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0008
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0008
+     }
+    }
+   },
+   {
+    "id": "nq035",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.2739
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3084
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.2739
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3084
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3084
+     }
+    }
+   },
+   {
+    "id": "nq036",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0479
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0018
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0479
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0001
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0034
+     }
+    }
+   },
+   {
+    "id": "nq037",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5994
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0789
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5994
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0789
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0789
+     }
+    }
+   },
+   {
+    "id": "nq038",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.641
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5264
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.641
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5264
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5264
+     }
+    }
+   },
+   {
+    "id": "nq039",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0389
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0389
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0389
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0389
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0389
+     }
+    }
+   },
+   {
+    "id": "nq040",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.916
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8176
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.916
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8176
+     },
+     "без словаря": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8176
+     }
+    }
+   },
+   {
+    "id": "nq041",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8876
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8657
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8876
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8657
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8657
+     }
+    }
+   },
+   {
+    "id": "nq042",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.6642
+     },
+     "А1": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0129
+     },
+     "А2": {
+      "rank": 4,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.6642
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0014
+     },
+     "без словаря": {
+      "rank": 4,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0129
+     }
+    }
+   },
+   {
+    "id": "nq043",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0071
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0071
+     },
+     "А2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0071
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0071
+     },
+     "без словаря": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0071
+     }
+    }
+   },
+   {
+    "id": "nq044",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6332
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6332
+     },
+     "А2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6332
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6332
+     },
+     "без словаря": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6332
+     }
+    }
+   },
+   {
+    "id": "nq045",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0374
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0374
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0374
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0374
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0374
+     }
+    }
+   },
+   {
+    "id": "nq046",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3649
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0195
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3649
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0195
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0504
+     }
+    }
+   },
+   {
+    "id": "nq047",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0071
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0071
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0071
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0071
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0071
+     }
+    }
+   },
+   {
+    "id": "nq048",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9794
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9651
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9794
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9651
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9651
+     }
+    }
+   },
+   {
+    "id": "nq049",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.223
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.223
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.223
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.223
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.223
+     }
+    }
+   },
+   {
+    "id": "nq050",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0255
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0089
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0255
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0089
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0089
+     }
+    }
+   },
+   {
+    "id": "nq051",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0072
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0072
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0072
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0072
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0072
+     }
+    }
+   },
+   {
+    "id": "nq052",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7324
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7232
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7324
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7232
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7232
+     }
+    }
+   },
+   {
+    "id": "nq053",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5981
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1158
+     },
+     "А2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5981
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1158
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1158
+     }
+    }
+   },
+   {
+    "id": "nq054",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0383
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0186
+     },
+     "А2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0383
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0186
+     },
+     "без словаря": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0186
+     }
+    }
+   },
+   {
+    "id": "nq055",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0028
+     },
+     "А1": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0028
+     },
+     "А2": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0028
+     },
+     "А3": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0028
+     },
+     "без словаря": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0028
+     }
+    }
+   },
+   {
+    "id": "nq056",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 9,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.7087
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0037
+     },
+     "А2": {
+      "rank": 5,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.7087
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0035
+     },
+     "без словаря": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0091
+     }
+    }
+   },
+   {
+    "id": "nq057",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0489
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0272
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0489
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0272
+     },
+     "без словаря": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0272
+     }
+    }
+   },
+   {
+    "id": "nq058",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.8816
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.6362
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.8816
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.6362
+     },
+     "без словаря": {
+      "rank": 4,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.6362
+     }
+    }
+   },
+   {
+    "id": "nq059",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3193
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1196
+     },
+     "А2": {
+      "rank": 6,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.1808
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.1196
+     },
+     "без словаря": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1196
+     }
+    }
+   },
+   {
+    "id": "nq060",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5498
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4107
+     },
+     "А2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5498
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4107
+     },
+     "без словаря": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4107
+     }
+    }
+   },
+   {
+    "id": "nq061",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0979
+     },
+     "А1": {
+      "rank": 6,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0344
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0979
+     },
+     "А3": {
+      "rank": 6,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0344
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0344
+     }
+    }
+   },
+   {
+    "id": "nq062",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.9247
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0126
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.9247
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0126
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0126
+     }
+    }
+   },
+   {
+    "id": "nq063",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.696
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0824
+     },
+     "А2": {
+      "rank": 6,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.696
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0824
+     },
+     "без словаря": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0824
+     }
+    }
+   },
+   {
+    "id": "nq064",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0297
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0057
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0287
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0069
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0057
+     }
+    }
+   },
+   {
+    "id": "nq065",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0096
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0096
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0096
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0096
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0096
+     }
+    }
+   },
+   {
+    "id": "nq066",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3668
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.1418
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3668
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.1418
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.1418
+     }
+    }
+   },
+   {
+    "id": "nq067",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0969
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0759
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0969
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0759
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0759
+     }
+    }
+   },
+   {
+    "id": "nq068",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5985
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5985
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5985
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5985
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5985
+     }
+    }
+   },
+   {
+    "id": "nq069",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2001
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2001
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2001
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2001
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2001
+     }
+    }
+   },
+   {
+    "id": "nq070",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.623
+     },
+     "А1": {
+      "rank": 4,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.4418
+     },
+     "А2": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.623
+     },
+     "А3": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.4418
+     },
+     "без словаря": {
+      "rank": 4,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.4418
+     }
+    }
+   },
+   {
+    "id": "nq071",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6955
+     },
+     "А1": {
+      "rank": 6,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0055
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6955
+     },
+     "А3": {
+      "rank": 5,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0055
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0055
+     }
+    }
+   },
+   {
+    "id": "nq072",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7953
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3198
+     },
+     "А2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7953
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3198
+     },
+     "без словаря": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3198
+     }
+    }
+   },
+   {
+    "id": "nq073",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9788
+     },
+     "А1": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9788
+     },
+     "А2": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9788
+     },
+     "А3": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9788
+     },
+     "без словаря": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9788
+     }
+    }
+   },
+   {
+    "id": "nq074",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.8952
+     },
+     "А1": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.2623
+     },
+     "А2": {
+      "rank": 8,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.8952
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.2623
+     },
+     "без словаря": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2623
+     }
+    }
+   },
+   {
+    "id": "nq075",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.7409
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0117
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.7409
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0103
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0117
+     }
+    }
+   },
+   {
+    "id": "nq076",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9828
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9828
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9828
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9828
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9828
+     }
+    }
+   },
+   {
+    "id": "nq077",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1474
+     },
+     "А1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1474
+     },
+     "А2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1474
+     },
+     "А3": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1474
+     },
+     "без словаря": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1474
+     }
+    }
+   },
+   {
+    "id": "nq078",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9362
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9248
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9362
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9248
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9248
+     }
+    }
+   },
+   {
+    "id": "nq079",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 4,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.3594
+     },
+     "А1": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4994
+     },
+     "А2": {
+      "rank": 4,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.3594
+     },
+     "А3": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4994
+     },
+     "без словаря": {
+      "rank": 4,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.5431
+     }
+    }
+   },
+   {
+    "id": "nq080",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8703
+     },
+     "А1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8611
+     },
+     "А2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8703
+     },
+     "А3": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8611
+     },
+     "без словаря": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8611
+     }
+    }
+   },
+   {
+    "id": "nq081",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0021
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0021
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0021
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0021
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0021
+     }
+    }
+   },
+   {
+    "id": "nq082",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0012
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.001
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0019
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0008
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.001
+     }
+    }
+   },
+   {
+    "id": "nq083",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0024
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0024
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0024
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0024
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0024
+     }
+    }
+   },
+   {
+    "id": "nq084",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0093
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0069
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0093
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0069
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0039
+     }
+    }
+   },
+   {
+    "id": "nq085",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0247
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0247
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0247
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0247
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0247
+     }
+    }
+   },
+   {
+    "id": "nq086",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0002
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0002
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0002
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0002
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0002
+     }
+    }
+   },
+   {
+    "id": "nq087",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.1164
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0131
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0401
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0078
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0131
+     }
+    }
+   },
+   {
+    "id": "nq088",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0008
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0008
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0008
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0008
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0008
+     }
+    }
+   },
+   {
+    "id": "nq089",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0103
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0063
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0103
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0063
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0063
+     }
+    }
+   },
+   {
+    "id": "nq090",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0038
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0038
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0038
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0038
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0038
+     }
+    }
+   },
+   {
+    "id": "nq091",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0041
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0041
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0041
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0041
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0041
+     }
+    }
+   },
+   {
+    "id": "nq092",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3575
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0046
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.2986
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0043
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0046
+     }
+    }
+   },
+   {
+    "id": "nq093",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3286
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0008
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3286
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0006
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0008
+     }
+    }
+   },
+   {
+    "id": "nq094",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.2702
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.2702
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.2702
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.2702
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.2702
+     }
+    }
+   },
+   {
+    "id": "nq095",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.003
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.003
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.003
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.003
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.003
+     }
+    }
+   },
+   {
+    "id": "nq096",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0045
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0013
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0045
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0013
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0013
+     }
+    }
+   },
+   {
+    "id": "nq097",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0029
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0029
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0029
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0029
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0029
+     }
+    }
+   },
+   {
+    "id": "nq098",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0029
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0029
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0029
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0029
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0029
+     }
+    }
+   },
+   {
+    "id": "nq099",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0136
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0033
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0136
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0045
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0022
+     }
+    }
+   },
+   {
+    "id": "nq100",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0003
+     },
+     "А1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0003
+     },
+     "А2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0003
+     },
+     "А3": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0003
+     },
+     "без словаря": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0003
+     }
+    }
+   }
+  ]
+ }
+}

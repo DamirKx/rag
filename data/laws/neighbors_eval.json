@@ -1,0 +1,5200 @@
+{
+ "date": "2026-11-25 21:21",
+ "pool": 20,
+ "reranker": "BAAI/bge-reranker-v2-m3",
+ "widths": {
+  "сейчас": 0,
+  "Б1": 1,
+  "Б2": 2
+ },
+ "gates_from_dev": {
+  "сейчас": 0.557,
+  "Б1": 0.557,
+  "Б2": 0.557
+ },
+ "chosen_on_dev": "сейчас",
+ "accepted_on_test": true,
+ "summary": {
+  "отладочные 50": {
+   "сейчас": {
+    "questions": 40,
+    "hit@1": 24,
+    "in_context": 32,
+    "confident_in_context": 16,
+    "outside": 10,
+    "outside_max_score": 0.1268,
+    "outside_passes_gate": 0,
+    "in_candidates": 34
+   },
+   "Б1": {
+    "questions": 40,
+    "hit@1": 24,
+    "in_context": 32,
+    "confident_in_context": 16,
+    "outside": 10,
+    "outside_max_score": 0.1268,
+    "outside_passes_gate": 0,
+    "in_candidates": 34
+   },
+   "Б2": {
+    "questions": 40,
+    "hit@1": 24,
+    "in_context": 32,
+    "confident_in_context": 16,
+    "outside": 10,
+    "outside_max_score": 0.1268,
+    "outside_passes_gate": 0,
+    "in_candidates": 35
+   }
+  },
+  "отладочные 59": {
+   "сейчас": {
+    "questions": 49,
+    "hit@1": 39,
+    "in_context": 48,
+    "confident_in_context": 46,
+    "outside": 10,
+    "outside_max_score": 0.5568,
+    "outside_passes_gate": 0,
+    "in_candidates": 49
+   },
+   "Б1": {
+    "questions": 49,
+    "hit@1": 39,
+    "in_context": 48,
+    "confident_in_context": 46,
+    "outside": 10,
+    "outside_max_score": 0.5568,
+    "outside_passes_gate": 0,
+    "in_candidates": 49
+   },
+   "Б2": {
+    "questions": 49,
+    "hit@1": 39,
+    "in_context": 48,
+    "confident_in_context": 46,
+    "outside": 10,
+    "outside_max_score": 0.5568,
+    "outside_passes_gate": 0,
+    "in_candidates": 49
+   }
+  },
+  "набор 100": {
+   "сейчас": {
+    "questions": 80,
+    "hit@1": 38,
+    "in_context": 57,
+    "confident_in_context": 29,
+    "outside": 20,
+    "outside_max_score": 0.3575,
+    "outside_passes_gate": 0,
+    "in_candidates": 63
+   },
+   "Б1": {
+    "questions": 80,
+    "hit@1": 37,
+    "in_context": 55,
+    "confident_in_context": 28,
+    "outside": 20,
+    "outside_max_score": 0.3575,
+    "outside_passes_gate": 0,
+    "in_candidates": 63
+   },
+   "Б2": {
+    "questions": 80,
+    "hit@1": 37,
+    "in_context": 54,
+    "confident_in_context": 27,
+    "outside": 20,
+    "outside_max_score": 0.3575,
+    "outside_passes_gate": 0,
+    "in_candidates": 65
+   }
+  },
+  "отладочные, вместе": {
+   "сейчас": {
+    "questions": 89,
+    "hit@1": 63,
+    "in_context": 80,
+    "confident_in_context": 62,
+    "outside": 20,
+    "outside_max_score": 0.5568,
+    "outside_passes_gate": 0,
+    "in_candidates": 83
+   },
+   "Б1": {
+    "questions": 89,
+    "hit@1": 63,
+    "in_context": 80,
+    "confident_in_context": 62,
+    "outside": 20,
+    "outside_max_score": 0.5568,
+    "outside_passes_gate": 0,
+    "in_candidates": 83
+   },
+   "Б2": {
+    "questions": 89,
+    "hit@1": 63,
+    "in_context": 80,
+    "confident_in_context": 62,
+    "outside": 20,
+    "outside_max_score": 0.5568,
+    "outside_passes_gate": 0,
+    "in_candidates": 84
+   }
+  }
+ },
+ "web_gate": {
+  "отладочные 50": {
+   "questions": 40,
+   "hit@1": 24,
+   "in_context": 32,
+   "confident_in_context": 15,
+   "outside": 10,
+   "outside_max_score": 0.1268,
+   "outside_passes_gate": 0
+  },
+  "отладочные 59": {
+   "questions": 49,
+   "hit@1": 39,
+   "in_context": 48,
+   "confident_in_context": 46,
+   "outside": 10,
+   "outside_max_score": 0.5568,
+   "outside_passes_gate": 0
+  },
+  "набор 100": {
+   "questions": 80,
+   "hit@1": 38,
+   "in_context": 57,
+   "confident_in_context": 25,
+   "outside": 20,
+   "outside_max_score": 0.3575,
+   "outside_passes_gate": 0
+  }
+ },
+ "per_question": {
+  "отладочные 50": [
+   {
+    "id": "iq01",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 5,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0991
+     },
+     "Б1": {
+      "rank": 6,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0991
+     },
+     "Б2": {
+      "rank": 6,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0991
+     }
+    }
+   },
+   {
+    "id": "iq02",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9838
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9838
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9838
+     }
+    }
+   },
+   {
+    "id": "iq03",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2714
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2714
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2714
+     }
+    }
+   },
+   {
+    "id": "iq04",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9599
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9599
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9599
+     }
+    }
+   },
+   {
+    "id": "iq05",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5286
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5286
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5286
+     }
+    }
+   },
+   {
+    "id": "iq06",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8768
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8768
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8768
+     }
+    }
+   },
+   {
+    "id": "iq07",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6757
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6757
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6757
+     }
+    }
+   },
+   {
+    "id": "iq08",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.082
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.082
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.082
+     }
+    }
+   },
+   {
+    "id": "iq09",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8409
+     },
+     "Б1": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8409
+     },
+     "Б2": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8409
+     }
+    }
+   },
+   {
+    "id": "iq10",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6857
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6857
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6857
+     }
+    }
+   },
+   {
+    "id": "iq11",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7426
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7426
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7426
+     }
+    }
+   },
+   {
+    "id": "iq12",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0991
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0991
+     },
+     "Б2": {
+      "rank": 9,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0991
+     }
+    }
+   },
+   {
+    "id": "iq13",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.02
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.02
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.02
+     }
+    }
+   },
+   {
+    "id": "iq14",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5949
+     },
+     "Б1": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5949
+     },
+     "Б2": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5949
+     }
+    }
+   },
+   {
+    "id": "iq15",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9011
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9011
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9011
+     }
+    }
+   },
+   {
+    "id": "iq16",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2399
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2399
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2399
+     }
+    }
+   },
+   {
+    "id": "iq17",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8123
+     },
+     "Б1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8123
+     },
+     "Б2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8123
+     }
+    }
+   },
+   {
+    "id": "iq18",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3805
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3805
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3805
+     }
+    }
+   },
+   {
+    "id": "iq19",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0283
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0283
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0283
+     }
+    }
+   },
+   {
+    "id": "iq20",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.872
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.872
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.872
+     }
+    }
+   },
+   {
+    "id": "iq21",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.914
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.914
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.914
+     }
+    }
+   },
+   {
+    "id": "iq22",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5018
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5018
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5018
+     }
+    }
+   },
+   {
+    "id": "iq23",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3683
+     },
+     "Б1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3683
+     },
+     "Б2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3683
+     }
+    }
+   },
+   {
+    "id": "iq24",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5193
+     },
+     "Б1": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5193
+     },
+     "Б2": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5193
+     }
+    }
+   },
+   {
+    "id": "iq25",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0007
+     },
+     "Б1": {
+      "rank": 4,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0021
+     },
+     "Б2": {
+      "rank": 5,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0021
+     }
+    }
+   },
+   {
+    "id": "iq26",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0074
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0074
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0074
+     }
+    }
+   },
+   {
+    "id": "iq27",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0172
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0172
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0172
+     }
+    }
+   },
+   {
+    "id": "iq28",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1067
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1067
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1067
+     }
+    }
+   },
+   {
+    "id": "iq29",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8571
+     },
+     "Б1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8571
+     },
+     "Б2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8571
+     }
+    }
+   },
+   {
+    "id": "iq30",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0018
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0018
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0018
+     }
+    }
+   },
+   {
+    "id": "iq31",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5242
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5242
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5242
+     }
+    }
+   },
+   {
+    "id": "iq32",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8834
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8834
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8834
+     }
+    }
+   },
+   {
+    "id": "iq33",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4388
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4388
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4388
+     }
+    }
+   },
+   {
+    "id": "iq34",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9652
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9652
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9652
+     }
+    }
+   },
+   {
+    "id": "iq35",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0339
+     },
+     "Б1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0339
+     },
+     "Б2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0339
+     }
+    }
+   },
+   {
+    "id": "iq36",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3854
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3854
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3854
+     }
+    }
+   },
+   {
+    "id": "iq37",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6583
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6583
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6583
+     }
+    }
+   },
+   {
+    "id": "iq38",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.8872
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.8872
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.8872
+     }
+    }
+   },
+   {
+    "id": "iq39",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0669
+     },
+     "Б1": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0669
+     },
+     "Б2": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0669
+     }
+    }
+   },
+   {
+    "id": "iq40",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0004
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0004
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0005
+     }
+    }
+   },
+   {
+    "id": "iq41",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0024
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0056
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0056
+     }
+    }
+   },
+   {
+    "id": "iq42",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.019
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.019
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.019
+     }
+    }
+   },
+   {
+    "id": "iq43",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0041
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0041
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0094
+     }
+    }
+   },
+   {
+    "id": "iq44",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0017
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0017
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0017
+     }
+    }
+   },
+   {
+    "id": "iq45",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.1268
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.1268
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.1268
+     }
+    }
+   },
+   {
+    "id": "iq46",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0054
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0054
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0056
+     }
+    }
+   },
+   {
+    "id": "iq47",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0021
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0021
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0021
+     }
+    }
+   },
+   {
+    "id": "iq48",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0006
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0006
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0006
+     }
+    }
+   },
+   {
+    "id": "iq49",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0042
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0042
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0042
+     }
+    }
+   },
+   {
+    "id": "iq50",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0485
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0799
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0799
+     }
+    }
+   }
+  ],
+  "отладочные 59": [
+   {
+    "id": "lq01",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9849
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9849
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9849
+     }
+    }
+   },
+   {
+    "id": "lq02",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9799
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9799
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9799
+     }
+    }
+   },
+   {
+    "id": "lq03",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9706
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9706
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9706
+     }
+    }
+   },
+   {
+    "id": "lq04",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9838
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9838
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9838
+     }
+    }
+   },
+   {
+    "id": "lq05",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8796
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8796
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8796
+     }
+    }
+   },
+   {
+    "id": "lq06",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7972
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7972
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7972
+     }
+    }
+   },
+   {
+    "id": "lq07",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9931
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9931
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9931
+     }
+    }
+   },
+   {
+    "id": "lq08",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9977
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9977
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9977
+     }
+    }
+   },
+   {
+    "id": "lq09",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.982
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.982
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.982
+     }
+    }
+   },
+   {
+    "id": "lq10",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.343
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.343
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.343
+     }
+    }
+   },
+   {
+    "id": "lq11",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9334
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9334
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9334
+     }
+    }
+   },
+   {
+    "id": "lq12",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.6767
+     },
+     "Б1": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.6767
+     },
+     "Б2": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.6767
+     }
+    }
+   },
+   {
+    "id": "lq13",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9804
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9804
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9804
+     }
+    }
+   },
+   {
+    "id": "lq14",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4701
+     },
+     "Б1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4701
+     },
+     "Б2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4701
+     }
+    }
+   },
+   {
+    "id": "lq15",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9433
+     },
+     "Б1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9433
+     },
+     "Б2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9433
+     }
+    }
+   },
+   {
+    "id": "lq16",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9706
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9706
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9706
+     }
+    }
+   },
+   {
+    "id": "lq17",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9689
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9689
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9689
+     }
+    }
+   },
+   {
+    "id": "lq18",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9982
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9982
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9982
+     }
+    }
+   },
+   {
+    "id": "lq19",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9665
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9665
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9665
+     }
+    }
+   },
+   {
+    "id": "lq20",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7783
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7783
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7783
+     }
+    }
+   },
+   {
+    "id": "lq21",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8493
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8493
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8493
+     }
+    }
+   },
+   {
+    "id": "lq22",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9916
+     },
+     "Б1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9916
+     },
+     "Б2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9916
+     }
+    }
+   },
+   {
+    "id": "lq23",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9933
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9933
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9933
+     }
+    }
+   },
+   {
+    "id": "lq24",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9706
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9706
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9706
+     }
+    }
+   },
+   {
+    "id": "lq25",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9972
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9972
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9972
+     }
+    }
+   },
+   {
+    "id": "lq26",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.903
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.903
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.903
+     }
+    }
+   },
+   {
+    "id": "lq27",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9291
+     },
+     "Б1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9291
+     },
+     "Б2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9291
+     }
+    }
+   },
+   {
+    "id": "lq28",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9417
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9417
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9417
+     }
+    }
+   },
+   {
+    "id": "lq29",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8964
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8964
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8964
+     }
+    }
+   },
+   {
+    "id": "lq30",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9202
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9202
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9202
+     }
+    }
+   },
+   {
+    "id": "lq31",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9894
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9894
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9894
+     }
+    }
+   },
+   {
+    "id": "lq32",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9394
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9394
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9394
+     }
+    }
+   },
+   {
+    "id": "lq33",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7633
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7633
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7633
+     }
+    }
+   },
+   {
+    "id": "lq34",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.994
+     },
+     "Б1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.994
+     },
+     "Б2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.994
+     }
+    }
+   },
+   {
+    "id": "lq35",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9497
+     },
+     "Б1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9497
+     },
+     "Б2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9497
+     }
+    }
+   },
+   {
+    "id": "lq36",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9404
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9404
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9404
+     }
+    }
+   },
+   {
+    "id": "lq37",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6872
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6872
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6872
+     }
+    }
+   },
+   {
+    "id": "lq38",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8253
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8253
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8253
+     }
+    }
+   },
+   {
+    "id": "lq39",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9664
+     },
+     "Б1": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9664
+     },
+     "Б2": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9664
+     }
+    }
+   },
+   {
+    "id": "lq40",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9868
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9868
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9868
+     }
+    }
+   },
+   {
+    "id": "lq41",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9329
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9329
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9329
+     }
+    }
+   },
+   {
+    "id": "lq42",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9984
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9984
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9984
+     }
+    }
+   },
+   {
+    "id": "lq43",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9214
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9214
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9214
+     }
+    }
+   },
+   {
+    "id": "lq44",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9717
+     },
+     "Б1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9717
+     },
+     "Б2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9717
+     }
+    }
+   },
+   {
+    "id": "lq45",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9727
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9727
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9727
+     }
+    }
+   },
+   {
+    "id": "lq46",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9804
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9804
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9804
+     }
+    }
+   },
+   {
+    "id": "lq47",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8052
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8052
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8052
+     }
+    }
+   },
+   {
+    "id": "lq48",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8639
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8639
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8639
+     }
+    }
+   },
+   {
+    "id": "lq49",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9696
+     },
+     "Б1": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9696
+     },
+     "Б2": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9696
+     }
+    }
+   },
+   {
+    "id": "lq50",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0034
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0034
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0034
+     }
+    }
+   },
+   {
+    "id": "lq51",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0249
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0249
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0249
+     }
+    }
+   },
+   {
+    "id": "lq52",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0036
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0036
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0036
+     }
+    }
+   },
+   {
+    "id": "lq53",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0315
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0315
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.1156
+     }
+    }
+   },
+   {
+    "id": "lq54",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.055
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.055
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.055
+     }
+    }
+   },
+   {
+    "id": "lq55",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0103
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0103
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0202
+     }
+    }
+   },
+   {
+    "id": "lq56",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0016
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0016
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0016
+     }
+    }
+   },
+   {
+    "id": "lq57",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.5568
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.5568
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.5568
+     }
+    }
+   },
+   {
+    "id": "lq58",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.244
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.244
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.244
+     }
+    }
+   },
+   {
+    "id": "lq59",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0005
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0005
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0005
+     }
+    }
+   }
+  ],
+  "набор 100": [
+   {
+    "id": "nq001",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6316
+     },
+     "Б1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6316
+     },
+     "Б2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6316
+     }
+    }
+   },
+   {
+    "id": "nq002",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7659
+     },
+     "Б1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7659
+     },
+     "Б2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7659
+     }
+    }
+   },
+   {
+    "id": "nq003",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0488
+     },
+     "Б1": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0591
+     },
+     "Б2": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0591
+     }
+    }
+   },
+   {
+    "id": "nq004",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4787
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4787
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4787
+     }
+    }
+   },
+   {
+    "id": "nq005",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0531
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0531
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0531
+     }
+    }
+   },
+   {
+    "id": "nq006",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0017
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0017
+     },
+     "Б2": {
+      "rank": 7,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0017
+     }
+    }
+   },
+   {
+    "id": "nq007",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4567
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4567
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.4567
+     }
+    }
+   },
+   {
+    "id": "nq008",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9876
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9876
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9876
+     }
+    }
+   },
+   {
+    "id": "nq009",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5691
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5691
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5691
+     }
+    }
+   },
+   {
+    "id": "nq010",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2471
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2471
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2471
+     }
+    }
+   },
+   {
+    "id": "nq011",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5311
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5311
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5311
+     }
+    }
+   },
+   {
+    "id": "nq012",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0443
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0443
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0443
+     }
+    }
+   },
+   {
+    "id": "nq013",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.018
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.018
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.018
+     }
+    }
+   },
+   {
+    "id": "nq014",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9773
+     },
+     "Б1": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9773
+     },
+     "Б2": {
+      "rank": 4,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.9773
+     }
+    }
+   },
+   {
+    "id": "nq015",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 4,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.7608
+     },
+     "Б1": {
+      "rank": 4,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.7608
+     },
+     "Б2": {
+      "rank": 4,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.7608
+     }
+    }
+   },
+   {
+    "id": "nq016",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2718
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2718
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2718
+     }
+    }
+   },
+   {
+    "id": "nq017",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5382
+     },
+     "Б1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5382
+     },
+     "Б2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5382
+     }
+    }
+   },
+   {
+    "id": "nq018",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.7687
+     },
+     "Б1": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.7687
+     },
+     "Б2": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.7687
+     }
+    }
+   },
+   {
+    "id": "nq019",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8826
+     },
+     "Б1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8826
+     },
+     "Б2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8826
+     }
+    }
+   },
+   {
+    "id": "nq020",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 9,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.195
+     },
+     "Б1": {
+      "rank": 10,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.195
+     },
+     "Б2": {
+      "rank": 10,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.195
+     }
+    }
+   },
+   {
+    "id": "nq021",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1067
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1067
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1067
+     }
+    }
+   },
+   {
+    "id": "nq022",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3121
+     },
+     "Б1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3121
+     },
+     "Б2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.3121
+     }
+    }
+   },
+   {
+    "id": "nq023",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9724
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9724
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9724
+     }
+    }
+   },
+   {
+    "id": "nq024",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.964
+     },
+     "Б1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.964
+     },
+     "Б2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.964
+     }
+    }
+   },
+   {
+    "id": "nq025",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6043
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6043
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6043
+     }
+    }
+   },
+   {
+    "id": "nq026",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.645
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.645
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.645
+     }
+    }
+   },
+   {
+    "id": "nq027",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2453
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2453
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2453
+     }
+    }
+   },
+   {
+    "id": "nq028",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.5045
+     },
+     "Б1": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.5045
+     },
+     "Б2": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.5045
+     }
+    }
+   },
+   {
+    "id": "nq029",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9264
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9264
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9264
+     }
+    }
+   },
+   {
+    "id": "nq030",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8105
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8105
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8105
+     }
+    }
+   },
+   {
+    "id": "nq031",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.042
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.042
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.042
+     }
+    }
+   },
+   {
+    "id": "nq032",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1363
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1363
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1363
+     }
+    }
+   },
+   {
+    "id": "nq033",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5483
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5483
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5483
+     }
+    }
+   },
+   {
+    "id": "nq034",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0027
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0131
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0131
+     }
+    }
+   },
+   {
+    "id": "nq035",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.2739
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.2739
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.2739
+     }
+    }
+   },
+   {
+    "id": "nq036",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0479
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0479
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0479
+     }
+    }
+   },
+   {
+    "id": "nq037",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5994
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5994
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5994
+     }
+    }
+   },
+   {
+    "id": "nq038",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.641
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.641
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.641
+     }
+    }
+   },
+   {
+    "id": "nq039",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0389
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0389
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0389
+     }
+    }
+   },
+   {
+    "id": "nq040",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.916
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.916
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.916
+     }
+    }
+   },
+   {
+    "id": "nq041",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8876
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8876
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8876
+     }
+    }
+   },
+   {
+    "id": "nq042",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.6642
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.6642
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.6642
+     }
+    }
+   },
+   {
+    "id": "nq043",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0071
+     },
+     "Б1": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.02
+     },
+     "Б2": {
+      "rank": 3,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.02
+     }
+    }
+   },
+   {
+    "id": "nq044",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6332
+     },
+     "Б1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6332
+     },
+     "Б2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6332
+     }
+    }
+   },
+   {
+    "id": "nq045",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0374
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0374
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0374
+     }
+    }
+   },
+   {
+    "id": "nq046",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3649
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3649
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3649
+     }
+    }
+   },
+   {
+    "id": "nq047",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0071
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0071
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0071
+     }
+    }
+   },
+   {
+    "id": "nq048",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9794
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9794
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9794
+     }
+    }
+   },
+   {
+    "id": "nq049",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.223
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.223
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.223
+     }
+    }
+   },
+   {
+    "id": "nq050",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0255
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0255
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0255
+     }
+    }
+   },
+   {
+    "id": "nq051",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0072
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0231
+     },
+     "Б2": {
+      "rank": 4,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.0231
+     }
+    }
+   },
+   {
+    "id": "nq052",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7324
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7324
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7324
+     }
+    }
+   },
+   {
+    "id": "nq053",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5981
+     },
+     "Б1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5981
+     },
+     "Б2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5981
+     }
+    }
+   },
+   {
+    "id": "nq054",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0383
+     },
+     "Б1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0383
+     },
+     "Б2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0383
+     }
+    }
+   },
+   {
+    "id": "nq055",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0028
+     },
+     "Б1": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0028
+     },
+     "Б2": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0028
+     }
+    }
+   },
+   {
+    "id": "nq056",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 9,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.7087
+     },
+     "Б1": {
+      "rank": 10,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.7087
+     },
+     "Б2": {
+      "rank": 10,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.7087
+     }
+    }
+   },
+   {
+    "id": "nq057",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0489
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0489
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0489
+     }
+    }
+   },
+   {
+    "id": "nq058",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.8816
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.8816
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.8816
+     }
+    }
+   },
+   {
+    "id": "nq059",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3193
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3193
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3193
+     }
+    }
+   },
+   {
+    "id": "nq060",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5498
+     },
+     "Б1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5498
+     },
+     "Б2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5498
+     }
+    }
+   },
+   {
+    "id": "nq061",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0979
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0979
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0979
+     }
+    }
+   },
+   {
+    "id": "nq062",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.9247
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.9247
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.9247
+     }
+    }
+   },
+   {
+    "id": "nq063",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.696
+     },
+     "Б1": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.696
+     },
+     "Б2": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.696
+     }
+    }
+   },
+   {
+    "id": "nq064",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0297
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0306
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0306
+     }
+    }
+   },
+   {
+    "id": "nq065",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0096
+     },
+     "Б1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0097
+     },
+     "Б2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.0097
+     }
+    }
+   },
+   {
+    "id": "nq066",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3666
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3666
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3666
+     }
+    }
+   },
+   {
+    "id": "nq067",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0969
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0969
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0969
+     }
+    }
+   },
+   {
+    "id": "nq068",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5985
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5985
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.5985
+     }
+    }
+   },
+   {
+    "id": "nq069",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2001
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2001
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.2001
+     }
+    }
+   },
+   {
+    "id": "nq070",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.623
+     },
+     "Б1": {
+      "rank": 4,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.623
+     },
+     "Б2": {
+      "rank": 4,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.623
+     }
+    }
+   },
+   {
+    "id": "nq071",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6955
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6955
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.6955
+     }
+    }
+   },
+   {
+    "id": "nq072",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7953
+     },
+     "Б1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7953
+     },
+     "Б2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.7953
+     }
+    }
+   },
+   {
+    "id": "nq073",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9788
+     },
+     "Б1": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9788
+     },
+     "Б2": {
+      "rank": 3,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9788
+     }
+    }
+   },
+   {
+    "id": "nq074",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.8952
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.8952
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.8952
+     }
+    }
+   },
+   {
+    "id": "nq075",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.7409
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.7409
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.7409
+     }
+    }
+   },
+   {
+    "id": "nq076",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9828
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9828
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9828
+     }
+    }
+   },
+   {
+    "id": "nq077",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1474
+     },
+     "Б1": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1474
+     },
+     "Б2": {
+      "rank": 2,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.1474
+     }
+    }
+   },
+   {
+    "id": "nq078",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9362
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9362
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.9362
+     }
+    }
+   },
+   {
+    "id": "nq079",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 4,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.3594
+     },
+     "Б1": {
+      "rank": 6,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.4774
+     },
+     "Б2": {
+      "rank": 7,
+      "in_context": false,
+      "in_candidates": true,
+      "top_score": 0.4774
+     }
+    }
+   },
+   {
+    "id": "nq080",
+    "outside": false,
+    "variants": {
+     "сейчас": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8703
+     },
+     "Б1": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8703
+     },
+     "Б2": {
+      "rank": 1,
+      "in_context": true,
+      "in_candidates": true,
+      "top_score": 0.8703
+     }
+    }
+   },
+   {
+    "id": "nq081",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0021
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0021
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0021
+     }
+    }
+   },
+   {
+    "id": "nq082",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0012
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0012
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0012
+     }
+    }
+   },
+   {
+    "id": "nq083",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0024
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0024
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0024
+     }
+    }
+   },
+   {
+    "id": "nq084",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0093
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0093
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0093
+     }
+    }
+   },
+   {
+    "id": "nq085",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0247
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0247
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0247
+     }
+    }
+   },
+   {
+    "id": "nq086",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0002
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0002
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0002
+     }
+    }
+   },
+   {
+    "id": "nq087",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.1164
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.1164
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.213
+     }
+    }
+   },
+   {
+    "id": "nq088",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0008
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0008
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0008
+     }
+    }
+   },
+   {
+    "id": "nq089",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0103
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0103
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0103
+     }
+    }
+   },
+   {
+    "id": "nq090",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0038
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0038
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0038
+     }
+    }
+   },
+   {
+    "id": "nq091",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0041
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.014
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.014
+     }
+    }
+   },
+   {
+    "id": "nq092",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3575
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3575
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3575
+     }
+    }
+   },
+   {
+    "id": "nq093",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3286
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3286
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.3286
+     }
+    }
+   },
+   {
+    "id": "nq094",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.2702
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.2702
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.2702
+     }
+    }
+   },
+   {
+    "id": "nq095",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.003
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.003
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.003
+     }
+    }
+   },
+   {
+    "id": "nq096",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0045
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0045
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0063
+     }
+    }
+   },
+   {
+    "id": "nq097",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0029
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0029
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0029
+     }
+    }
+   },
+   {
+    "id": "nq098",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0029
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0029
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0029
+     }
+    }
+   },
+   {
+    "id": "nq099",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0136
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0136
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0136
+     }
+    }
+   },
+   {
+    "id": "nq100",
+    "outside": true,
+    "variants": {
+     "сейчас": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0003
+     },
+     "Б1": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0003
+     },
+     "Б2": {
+      "rank": null,
+      "in_context": false,
+      "in_candidates": false,
+      "top_score": 0.0003
+     }
+    }
+   }
+  ]
+ }
+}
