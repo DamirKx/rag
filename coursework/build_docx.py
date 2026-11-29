@@ -24,7 +24,8 @@ from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor
 
 FONT = "Times New Roman"
-FIGURE_HEIGHT_CM = 8  # место под рисунок 1 (в черновике — текстовая заглушка)
+FIGURE_HEIGHT_CM = 7  # высота рисунка 1 (без файла рисунка — пустое место той же высоты)
+FIGURE = Path(__file__).with_name("fig1_architecture.png")
 
 
 def read_markdown(folder: Path) -> str:
@@ -103,7 +104,14 @@ def style_document(path: Path):
             caption = text.strip("[]")
             p.text = caption.split(":")[0]
             format_paragraph(p, indent=False, align=WD_ALIGN_PARAGRAPH.CENTER)
-            p.paragraph_format.space_before = Cm(FIGURE_HEIGHT_CM)
+            if FIGURE.exists():  # рисунок над подписью (coursework/make_figure.py)
+                pic = p.insert_paragraph_before()
+                format_paragraph(pic, indent=False, align=WD_ALIGN_PARAGRAPH.CENTER, spacing=1)
+                pic.paragraph_format.keep_with_next = True
+                pic.add_run().add_picture(str(FIGURE), height=Cm(FIGURE_HEIGHT_CM))
+                p.paragraph_format.space_before = Pt(6)
+            else:
+                p.paragraph_format.space_before = Cm(FIGURE_HEIGHT_CM)
         elif style in ("Compact", "List Paragraph") or p._p.pPr is not None and p._p.pPr.numPr is not None:
             format_paragraph(p, indent=False)
             p.paragraph_format.left_indent = Cm(1.25)
