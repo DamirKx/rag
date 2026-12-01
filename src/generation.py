@@ -360,6 +360,15 @@ class OllamaClient:
         return {**result, "cached": False}
 
 
+def make_llm_client(model: str, cache_path: Optional[str] = None, retries: int = 3):
+    """Клиент модели ответа по имени: «gemini-…» — облачный GeminiClient (ключ в .env), иначе — модель Ollama."""
+    from src.cloud_llm import GeminiClient, is_cloud_model
+
+    if is_cloud_model(model):
+        return GeminiClient(model, cache_path=cache_path)
+    return OllamaClient(model, retries=retries, cache_path=cache_path)
+
+
 def build_messages(question: str, passages: Sequence[Passage], lang: str = "rus", style: str = "default") -> List[Dict[str, str]]:
     """Сообщения чата: системные правила и пользовательское сообщение с фрагментами и вопросом."""
     blocks = [f"[{i}] {p.label}\n{p.text.strip()}" for i, p in enumerate(passages, 1)]
@@ -853,7 +862,9 @@ class GroundedAnswerer:
                     name: response[key] for name, key in (("input", "prompt_tokens"), ("output", "completion_tokens"))
                     if isinstance(response.get(key), int)
                 }
-                timings = {k: response.get(k) for k in ("latency_s", "load_s", "prompt_eval_s", "eval_s", "cached") if response.get(k) is not None}
+                # Ollama: время загрузки, чтения промпта и генерации; облачная модель: версия, рассуждение, причина остановки
+                timings = {k: response.get(k) for k in ("latency_s", "load_s", "prompt_eval_s", "eval_s", "cached", "model_version",
+                                                        "thoughts_tokens", "finish_reason") if response.get(k) is not None}
                 # Скорость по времени Ollama: чтение промпта и генерация ответа отдельно
                 for name, tokens, seconds in (("prompt_tokens_per_s", "prompt_tokens", "prompt_eval_s"),
                                               ("output_tokens_per_s", "completion_tokens", "eval_s")):
@@ -863,8 +874,9 @@ class GroundedAnswerer:
                 placement = ollama_placement(url, self.client.model) if url and not response.get("cached") else {}
                 obs.update(
                     output=response["text"], usage_details=usage or None,
-                    # Модель локальная: запрос ничего не стоит (Langfuse покажет $0 вместо пустой стоимости)
-                    cost_details={"input": 0.0, "output": 0.0, "total": 0.0},
+                    # Локальная модель: запрос ничего не стоит (Langfuse покажет $0 вместо пустой стоимости);
+                    # облачная — стоимость по тарифу, которую посчитал клиент (src/cloud_llm.py)
+                    cost_details=response.get("cost_details") or {"input": 0.0, "output": 0.0, "total": 0.0},
                     metadata={**timings, **placement, **({"retry_reason": reason} if reason else {})},
                     **({"level": "WARNING", "status_message": "часть модели считается на процессоре"}
                        if placement.get("ollama_on_gpu", 1) < 1 else {}),
