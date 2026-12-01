@@ -53,10 +53,11 @@ class CloudLLMError(RuntimeError):
     """Облачная модель недоступна: нет ключа, ключ неверный, лимит исчерпан и т. п."""
 
 
-def load_env_file(path: Path = ENV_FILE) -> Dict[str, str]:
-    """Читает KEY=VALUE из .env и добавляет в os.environ те, что ещё не заданы; возвращает прочитанное.
+def load_env_file(path: Path = ENV_FILE, prefix: str = "GEMINI_") -> Dict[str, str]:
+    """Читает из .env переменные с именем на prefix и добавляет в os.environ те, что ещё не заданы; возвращает прочитанное.
 
-    Значения из окружения важнее файла. Пустые значения («GEMINI_API_KEY=») пропускаются.
+    Значения из окружения важнее файла. Пустые значения («GEMINI_API_KEY=») пропускаются. Прочие переменные файла
+    (например, ключи Langfuse) не трогаются: иначе клиент Gemini незаметно включал бы трассировку.
     """
     values: Dict[str, str] = {}
     if not path.exists():
@@ -73,7 +74,7 @@ def load_env_file(path: Path = ENV_FILE) -> Dict[str, str]:
             value = value[1:-1]
         elif " #" in value:
             value = value.split(" #", 1)[0].rstrip()
-        if value:
+        if value and name.startswith(prefix):
             values[name] = value
             os.environ.setdefault(name, value)
     return values
@@ -136,7 +137,7 @@ class GeminiClient:
         thinking_level: Optional[str] = None,
         max_output_tokens: int = 4096,
         timeout: float = 120.0,
-        retries: int = 6,
+        retries: int = 10,
         min_interval_s: Optional[float] = None,
         cache_path: Optional[str] = None,
         url: str = GEMINI_URL,
@@ -205,7 +206,10 @@ class GeminiClient:
             self._last_request = time.time()
             try:
                 with urllib.request.urlopen(request, timeout=self.timeout) as response:
-                    return json.loads(response.read().decode("utf-8"))
+                    data = json.loads(response.read().decode("utf-8"))
+                # Время только успешного запроса, без пауз между повторами
+                self.last_latency_s = round(time.time() - self._last_request, 3)
+                return data
             except urllib.error.HTTPError as e:
                 message, delay, daily = _error_message(e.code, e.read().decode("utf-8", errors="replace"))
                 if daily:
@@ -235,9 +239,8 @@ class GeminiClient:
         if key in self._cache:
             return {**self._cache[key], "cached": True}
 
-        t0 = time.time()
         data = self._post(self.request_body(messages))
-        latency = round(time.time() - t0, 3)
+        latency = self.last_latency_s
         candidates = data.get("candidates") or []
         candidate = candidates[0] if candidates else {}
         parts = (candidate.get("content") or {}).get("parts") or []

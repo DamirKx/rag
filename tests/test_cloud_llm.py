@@ -156,7 +156,8 @@ def test_repr_hides_key(no_env):
 def test_env_file_does_not_override_environment(monkeypatch, tmp_path):
     env = tmp_path / ".env"
     env.write_text("# комментарий\nGEMINI_MODEL=gemini-x\nGEMINI_API_KEY=\nGEMINI_THINKING_LEVEL=\"medium\"  \n"
-                   "GEMINI_MIN_INTERVAL_S=4 # пауза\n", encoding="utf-8")
+                   "GEMINI_MIN_INTERVAL_S=4 # пауза\nLANGFUSE_TEST_ONLY_KEY=секрет\n", encoding="utf-8")
+    monkeypatch.delenv("LANGFUSE_TEST_ONLY_KEY", raising=False)
     monkeypatch.setenv("GEMINI_MODEL", "из-окружения")
     for name in ("GEMINI_API_KEY", "GEMINI_THINKING_LEVEL", "GEMINI_MIN_INTERVAL_S"):
         monkeypatch.delenv(name, raising=False)
@@ -164,6 +165,7 @@ def test_env_file_does_not_override_environment(monkeypatch, tmp_path):
     assert values == {"GEMINI_MODEL": "gemini-x", "GEMINI_THINKING_LEVEL": "medium", "GEMINI_MIN_INTERVAL_S": "4"}
     import os
     assert os.environ["GEMINI_MODEL"] == "из-окружения" and "GEMINI_API_KEY" not in os.environ
+    assert "LANGFUSE_TEST_ONLY_KEY" not in os.environ  # чужие переменные .env не трогаются
 
 
 def test_settings_from_environment(no_env, monkeypatch):
