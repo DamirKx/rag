@@ -46,7 +46,7 @@ def http_error(code: int, body: dict) -> urllib.error.HTTPError:
 def no_env(monkeypatch, tmp_path):
     """Без настоящего .env и переменных Gemini из окружения."""
     monkeypatch.setattr(cloud, "ENV_FILE", tmp_path / "нет.env")
-    monkeypatch.setattr(cloud.load_env_file, "__defaults__", (tmp_path / "нет.env",))
+    monkeypatch.setattr(cloud.load_env_file, "__defaults__", (tmp_path / "нет.env", "GEMINI_"))
     for name in ("GEMINI_API_KEY", "GEMINI_MODEL", "GEMINI_THINKING_LEVEL", "GEMINI_MIN_INTERVAL_S"):
         monkeypatch.delenv(name, raising=False)
     monkeypatch.setattr(cloud.time, "sleep", lambda s: None)
