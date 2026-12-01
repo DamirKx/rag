@@ -29,11 +29,13 @@
 
 ```bash
 pip install pypandoc_binary python-docx
+python coursework/make_figure.py        # рисунок 1 (fig1_architecture.png, нужен matplotlib)
 python coursework/build_docx.py coursework/v20 coursework/v25
 ```
 
-В каждой папке появляются `kursovaya.docx` (оформление по правилам ниже, формулы — объекты Word) и, если установлен
-Word, `kursovaya.pdf`; скрипт печатает число страниц. Титульный лист, содержание и рисунок 1 вставить вручную.
+В каждой папке появляются `kursovaya.docx` (оформление по правилам ниже, формулы — объекты Word, рисунок 1 —
+из `fig1_architecture.png`, 16,5 × 7 см) и, если установлен Word, `kursovaya.pdf`; скрипт печатает число страниц.
+Титульный лист и содержание вставить вручную.
 
 ## Перенос в Word
 

@@ -171,6 +171,38 @@ REFUSAL_RETRY_PROMPT = {
 }
 
 
+# Пересказ лучших пунктов закона после отказа или отклонённого ответа (GroundedAnswerer(retell_on_failure=k)).
+# Разбор чётных вопросов набора 100 (25.11.2026): модель 3B отказывается, хотя предложение с ответом лежит перед ней
+# («доверенность без срока» при пункте «…если срок не указан — в течение одного года», оценка поиска 0,98), а пункт
+# для цитаты реранкер выбирает верно. Пересказать данный пункт маленькой модели проще, чем решить, есть ли ответ, —
+# поэтому отказа в этом промпте нет; выдумку и чужой пункт по-прежнему отклоняют проверки ответа.
+RETELL_PROMPT = {
+    "rus": (
+        "Ты помощник по законодательству Республики Казахстан. Тебе даны пронумерованные пункты закона и вопрос "
+        "гражданина. Вопрос задан обычными словами, а пункты — юридическим языком: одно и то же может называться "
+        "по-разному (например, «больничный» — «временная нетрудоспособность», «сократили» — «сокращение численности "
+        "или штата работников»).\n"
+        "Правила:\n"
+        "1. Выбери пункт, который относится к вопросу, и ответь на вопрос по нему одним-двумя полными предложениями. "
+        "Пересказывай пункт близко к тексту и ничего не добавляй от себя.\n"
+        "2. Числа, сроки и суммы пиши точно так, как в пункте.\n"
+        "3. В конце каждого предложения поставь номер пункта в квадратных скобках — от 1 до {n}. Ответ не может "
+        "состоять только из ссылки.\n"
+        "4. Если пункт отвечает на вопрос не полностью, перескажи то, что в нём сказано по теме вопроса.\n"
+        "5. Отвечай на русском языке."
+    ),
+}
+
+
+def retell_messages(question: str, passages: Sequence["Passage"], lang: str = "rus") -> List[Dict[str, str]]:
+    """Сообщения для пересказа пунктов закона (RETELL_PROMPT)."""
+    blocks = [f"[{i}] {p.label}\n{p.text.strip()}" for i, p in enumerate(passages, 1)]
+    return [
+        {"role": "system", "content": RETELL_PROMPT[lang].format(n=len(passages))},
+        {"role": "user", "content": "Пункты закона:\n\n" + "\n\n".join(blocks) + f"\n\nВопрос: {question.strip()}"},
+    ]
+
+
 @dataclass
 class Passage:
     """Фрагмент закона, переданный модели."""
@@ -721,6 +753,7 @@ class GroundedAnswerer:
         max_quotes: int = 2,
         prompt: str = "default",
         focus_on_refusal: int = 0,
+        retell_on_failure: int = 0,
     ):
         """
         Args:
@@ -745,6 +778,10 @@ class GroundedAnswerer:
                     с почти дословного предложения закона.
             focus_on_refusal: после отказа модели спросить ещё раз по стольким лучшим пунктам статей (focus_passages,
                               нужен quote_scorer); 0 — без повтора.
+            retell_on_failure: если ответа всё ещё нет (отказ или ответ отклонён проверками), попросить модель
+                               пересказать столько лучших пунктов статей (RETELL_PROMPT, без варианта отказа; нужен
+                               quote_scorer, только для языков из RETELL_PROMPT); ответ проходит те же проверки;
+                               0 — без пересказа.
         """
         if prompt not in PROMPT_STYLES:
             raise ValueError(f"prompt: {prompt!r}, ожидается одно из {PROMPT_STYLES}")
@@ -764,6 +801,7 @@ class GroundedAnswerer:
         self.max_quotes = max_quotes
         self.prompt = prompt
         self.focus_on_refusal = focus_on_refusal
+        self.retell_on_failure = retell_on_failure
 
     def retry_prompt(self, answer: str, n_passages: int) -> Optional[Tuple[str, str]]:
         """Повторный запрос к модели и его причина (для трассы); None — ответ принимается как есть."""
@@ -857,6 +895,39 @@ class GroundedAnswerer:
         second.checks["first_raw"] = refused.raw
         return second
 
+    def _retell(
+        self, question: str, passages: List[Passage], query: str, source_texts: Optional[Sequence[str]], failed: Answer,
+    ) -> Answer:
+        """Ответа нет (отказ или отклонён проверками) — пересказ retell_on_failure лучших пунктов статей (RETELL_PROMPT).
+
+        Ответ проходит те же проверки по тексту пунктов; если он не принят, остаётся прежний результат.
+        """
+        with span("retell", input={"units": self.retell_on_failure, "after": failed.status}) as obs:
+            focused = focus_passages(query, passages, self.quote_scorer, self.retell_on_failure, texts=source_texts)
+            messages = retell_messages(question, focused, self.lang)
+            response = self._chat("llm-retell", messages)
+            if is_malformed(response["text"], len(focused), self.lang):
+                retry = self._chat(
+                    "llm-retell-retry",
+                    messages + [{"role": "assistant", "content": response["text"]},
+                                {"role": "user", "content": RETRY_PROMPT[self.lang].format(n=len(focused))}],
+                    reason=malformed_reason(response["text"], len(focused)),
+                )
+                for key in ("prompt_tokens", "completion_tokens", "latency_s"):
+                    retry[key] = (retry.get(key) or 0) + (response.get(key) or 0)
+                response = retry
+            usage = {k: response.get(k) for k in ("prompt_tokens", "completion_tokens", "latency_s", "cached")}
+            for key in ("prompt_tokens", "completion_tokens", "latency_s"):
+                usage[key] = (usage.get(key) or 0) + (failed.usage.get(key) or 0)
+            second = self.judge(question, response["text"], focused, usage)
+            obs.update(output={"status": second.status, "passages": [p.label for p in focused]})
+        if second.status != STATUS_ANSWERED:
+            failed.checks["retell_raw"] = second.raw
+            return failed
+        second.checks["fallback"] = "пересказ лучших пунктов статей"
+        second.checks["first_raw"] = failed.raw
+        return second
+
     def answer(
         self, question: str, passages: Sequence[Passage], search_query: Optional[str] = None,
         source_texts: Optional[Sequence[str]] = None,
@@ -888,6 +959,9 @@ class GroundedAnswerer:
                 result = self.judge(question, response["text"], passages, usage)
                 if result.status == STATUS_REFUSED and self.focus_on_refusal and self.quote_scorer is not None:
                     result = self._refusal_fallback(question, passages, search_query or question, source_texts, result)
+                if (self.retell_on_failure and self.quote_scorer is not None and self.lang in RETELL_PROMPT
+                        and result.status in (STATUS_REFUSED, STATUS_UNVERIFIED)):
+                    result = self._retell(question, passages, search_query or question, source_texts, result)
                 if self.quote_scorer is not None and result.status in (STATUS_REFUSED, STATUS_UNVERIFIED):
                     # Поиск уверен, но ответа модели нет: дословные пункты закона вместо пересказа
                     with span("quote", input={"query": search_query or question}) as quote:

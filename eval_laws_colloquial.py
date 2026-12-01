@@ -188,6 +188,7 @@ def adilet_regression() -> Dict[str, Any]:
 # перепроверить модель чаще отвечает одной ссылкой «[1]»), а каждый отказ делает дольше на запрос к модели — не включён
 PREVIOUS = "+ числа словами, повтор коротких"  # выбор 7.15: на нём сравнивались модели ответа и NLI (7.16)
 CHOSEN = "+ пункты статей после отказа"
+RETELL = "+ пересказ 2 лучших пунктов, если ответа нет"  # --retell, 25.11.2026: идея из чётных вопросов набора 100
 CONTEXT_UNITS = "выбранные, 4 лучших пункта вместо фрагментов"
 CONTEXT_TOP2 = "выбранные, 2 фрагмента"
 CONTEXT_EXTRACTIVE = "выбранные, промпт «перепиши предложение»"
@@ -275,6 +276,8 @@ def answers_stage(results: Dict[str, Any], llm: Optional[str] = None, only: Opti
         CONTEXT_UNITS_EXTRACTIVE: {**chosen, "units": 4, "prompt": "extractive"},
         # После отказа — новый запрос по 4 лучшим пунктам статей: исправил 4 отказа, остальные ответы не изменились
         CHOSEN: {**chosen, "focus_on_refusal": 4},
+        # Если ответа всё ещё нет (отказ или ответ отклонён) — пересказ 2 лучших пунктов статей без варианта отказа
+        RETELL: {**chosen, "focus_on_refusal": 4, "retell_on_failure": 2},
     })
     if only:
         configs = {k: v for k, v in configs.items() if k in only}
@@ -306,6 +309,7 @@ def answers_stage(results: Dict[str, Any], llm: Optional[str] = None, only: Opti
             # Цитата закона при отказе или отклонённом ответе (не меняет статусы и метрики ответа)
             quote_scorer=lambda query, units, r=reranker: r.score(query, units),
             prompt=cfg.get("prompt", "default"), focus_on_refusal=cfg.get("focus_on_refusal", 0),
+            retell_on_failure=cfg.get("retell_on_failure", 0),
         )
         records = []
         for q in data:
@@ -320,7 +324,9 @@ def answers_stage(results: Dict[str, Any], llm: Optional[str] = None, only: Opti
                                               texts=[by_id[p.id]["context"] for p in passages])
                 answer = answerer.answer(query if cfg.get("terms_for_model") else q["question"], passages, search_query=query,
                                          source_texts=[by_id[p.id]["context"] for p in passages])
-                cited = [passages[n - 1] for n in answer.cited if 1 <= n <= len(passages)] if answer.answered else []
+                # Номера ссылок — по фрагментам самого ответа: после повтора по пунктам статей это пункты, а не
+                # найденные фрагменты (до 25.11.2026 бралось passages — ссылка [n] могла указывать не на ту статью)
+                cited = [answer.passages[n - 1] for n in answer.cited if 1 <= n <= len(answer.passages)] if answer.answered else []
                 from_gold = any((by_id[i]["law"], a) in gold for p in cited for i in p.ids for a in article_numbers(by_id[i]))
                 root.update(output=answer.text, metadata={"status": answer.status, "search_query": query,
                                                           "gold_in_context": gold_in(passages, gold, by_id),
@@ -469,6 +475,16 @@ def main() -> None:
         results = json.loads(RESULT.read_text(encoding="utf-8"))
         out = answers_stage(results, only=[CHOSEN])
         results.setdefault("answers_other_reranker", {})[f"{OTHER_RERANKER} / порог {OTHER_GATE}"] = out
+        RESULT.write_text(json.dumps(results, ensure_ascii=False, indent=1), encoding="utf-8")
+        return
+    if "--answers" in sys.argv and "--retell" in sys.argv:
+        # Пересказ лучших пунктов, если ответа нет: выбранные настройки с ним и без — отдельный ключ
+        # (answers_retell или answers_retell_no_gate), прежние ответы и настройки веб-демо не меняются
+        if not FROZEN:
+            raise SystemExit("--retell: нужен --frozen (пороги веб-демо, а не подобранные на этих вопросах)")
+        results = json.loads(RESULT.read_text(encoding="utf-8"))
+        key = "answers_retell_no_gate" if "--no-gate" in sys.argv else "answers_retell"
+        results[key] = answers_stage(results, only=[CHOSEN, RETELL])
         RESULT.write_text(json.dumps(results, ensure_ascii=False, indent=1), encoding="utf-8")
         return
     if "--answers" in sys.argv and "--no-gate" in sys.argv:

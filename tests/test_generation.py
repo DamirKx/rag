@@ -360,6 +360,34 @@ class TestGroundedAnswerer:
         assert seen == ["аренда (срок аренды)"]
         assert answer.to_dict()["quotes"] == answer.quotes
 
+    def test_retell_after_refusal(self):
+        """Отказ → пересказ лучших пунктов (промпт без отказа); принятый ответ ссылается на пункты пересказа."""
+        scorer = lambda query, units: [1.0 if "аренды" in u else 0.1 for u in units]  # noqa: E731
+        client = SequenceClient(REFUSAL["rus"], "Срок аренды земельного участка — до 49 лет [1].")
+        answerer = GroundedAnswerer(client, min_answer_relevance=None, quote_scorer=scorer, retell_on_failure=1)
+        answer = answerer.answer("Сколько можно арендовать землю?", PASSAGES)
+        assert answer.status == STATUS_ANSWERED and answer.cited == [1]
+        assert answer.checks["fallback"] == "пересказ лучших пунктов статей" and answer.checks["first_raw"] == REFUSAL["rus"]
+        assert [p.text for p in answer.passages] == [PASSAGES[0].text]
+        system = client.calls[1][0]["content"]
+        assert "Пересказывай пункт" in system and REFUSAL["rus"] not in system
+
+    def test_retell_not_accepted_keeps_refusal(self):
+        scorer = lambda query, units: [1.0] * len(units)  # noqa: E731
+        client = SequenceClient(REFUSAL["rus"], "Хранитель вправе продать вещь за 100 тенге [1].")
+        answer = GroundedAnswerer(client, min_answer_relevance=None, quote_scorer=scorer, retell_on_failure=2,
+                                  max_quotes=1).answer("Сколько можно арендовать землю?", PASSAGES)
+        assert answer.status == STATUS_REFUSED and answer.quotes
+        assert answer.checks["retell_raw"].startswith("Хранитель")
+
+    def test_no_retell_when_off_or_answered(self):
+        scorer = lambda query, units: [1.0] * len(units)  # noqa: E731
+        off = SequenceClient(REFUSAL["rus"])
+        GroundedAnswerer(off, quote_scorer=scorer).answer("Срок?", PASSAGES)
+        shown = SequenceClient("Срок аренды земельного участка — до 49 лет [1].")
+        GroundedAnswerer(shown, min_answer_relevance=None, quote_scorer=scorer, retell_on_failure=2).answer("Срок аренды?", PASSAGES)
+        assert len(off.calls) == 1 and len(shown.calls) == 1
+
     def test_no_quote_for_shown_answer_or_low_retrieval(self):
         def scorer(query, units):
             raise AssertionError("цитата не нужна")
