@@ -1,0 +1,2773 @@
+{
+ "questions": 50,
+ "answerable": 40,
+ "outside": 10,
+ "dictionary_covered": 37,
+ "configs": {
+  "bm25 / без словаря": {
+   "hit@1": 0.1,
+   "hit@3": 0.175,
+   "mrr@10": 0.1477
+  },
+  "dense / без словаря": {
+   "hit@1": 0.375,
+   "hit@3": 0.575,
+   "mrr@10": 0.5067
+  },
+  "hybrid / без словаря": {
+   "hit@1": 0.3,
+   "hit@3": 0.5,
+   "mrr@10": 0.4315
+  },
+  "bm25 / со словарём": {
+   "hit@1": 0.3,
+   "hit@3": 0.5,
+   "mrr@10": 0.4142
+  },
+  "dense / со словарём": {
+   "hit@1": 0.45,
+   "hit@3": 0.725,
+   "mrr@10": 0.5927
+  },
+  "hybrid / со словарём": {
+   "hit@1": 0.575,
+   "hit@3": 0.725,
+   "mrr@10": 0.6613
+  },
+  "hybrid + реранкер дообученный / без словаря": {
+   "hit@1": 0.35,
+   "hit@3": 0.65,
+   "mrr@10": 0.5033
+  },
+  "hybrid + реранкер дообученный / со словарём": {
+   "hit@1": 0.5,
+   "hit@3": 0.7,
+   "mrr@10": 0.6225
+  },
+  "hybrid + реранкер исходный / без словаря": {
+   "hit@1": 0.475,
+   "hit@3": 0.725,
+   "mrr@10": 0.5917
+  },
+  "hybrid + реранкер исходный / со словарём": {
+   "hit@1": 0.6,
+   "hit@3": 0.825,
+   "mrr@10": 0.6967
+  }
+ },
+ "per_question": {
+  "bm25 / без словаря": {
+   "iq01": null,
+   "iq02": null,
+   "iq03": null,
+   "iq04": 8,
+   "iq05": null,
+   "iq06": 1,
+   "iq07": null,
+   "iq08": 5,
+   "iq09": null,
+   "iq10": null,
+   "iq11": 4,
+   "iq12": null,
+   "iq13": null,
+   "iq14": 1,
+   "iq15": null,
+   "iq16": null,
+   "iq17": null,
+   "iq18": 2,
+   "iq19": 3,
+   "iq20": null,
+   "iq21": null,
+   "iq22": null,
+   "iq23": null,
+   "iq24": null,
+   "iq25": null,
+   "iq26": null,
+   "iq27": null,
+   "iq28": 3,
+   "iq29": null,
+   "iq30": null,
+   "iq31": null,
+   "iq32": 1,
+   "iq33": null,
+   "iq34": 1,
+   "iq35": null,
+   "iq36": null,
+   "iq37": null,
+   "iq38": 6,
+   "iq39": null,
+   "iq40": null
+  },
+  "dense / без словаря": {
+   "iq01": null,
+   "iq02": 1,
+   "iq03": 1,
+   "iq04": 4,
+   "iq05": null,
+   "iq06": 1,
+   "iq07": 2,
+   "iq08": 6,
+   "iq09": 2,
+   "iq10": null,
+   "iq11": 1,
+   "iq12": 4,
+   "iq13": null,
+   "iq14": 4,
+   "iq15": 1,
+   "iq16": 4,
+   "iq17": 1,
+   "iq18": 1,
+   "iq19": 1,
+   "iq20": 1,
+   "iq21": null,
+   "iq22": null,
+   "iq23": 3,
+   "iq24": 6,
+   "iq25": 1,
+   "iq26": 8,
+   "iq27": 3,
+   "iq28": 7,
+   "iq29": 1,
+   "iq30": 2,
+   "iq31": null,
+   "iq32": 1,
+   "iq33": 1,
+   "iq34": 1,
+   "iq35": 2,
+   "iq36": null,
+   "iq37": 1,
+   "iq38": 2,
+   "iq39": 2,
+   "iq40": null
+  },
+  "hybrid / без словаря": {
+   "iq01": null,
+   "iq02": 3,
+   "iq03": 1,
+   "iq04": 4,
+   "iq05": null,
+   "iq06": 1,
+   "iq07": 2,
+   "iq08": 2,
+   "iq09": 6,
+   "iq10": 6,
+   "iq11": 2,
+   "iq12": null,
+   "iq13": null,
+   "iq14": 1,
+   "iq15": 1,
+   "iq16": 7,
+   "iq17": 2,
+   "iq18": 1,
+   "iq19": 1,
+   "iq20": 2,
+   "iq21": null,
+   "iq22": null,
+   "iq23": 1,
+   "iq24": null,
+   "iq25": 1,
+   "iq26": null,
+   "iq27": 6,
+   "iq28": 1,
+   "iq29": 3,
+   "iq30": 5,
+   "iq31": null,
+   "iq32": 1,
+   "iq33": null,
+   "iq34": 1,
+   "iq35": 4,
+   "iq36": null,
+   "iq37": 1,
+   "iq38": 2,
+   "iq39": 4,
+   "iq40": null
+  },
+  "bm25 / со словарём": {
+   "iq01": null,
+   "iq02": null,
+   "iq03": 1,
+   "iq04": 2,
+   "iq05": null,
+   "iq06": 2,
+   "iq07": 1,
+   "iq08": 2,
+   "iq09": 4,
+   "iq10": 1,
+   "iq11": 4,
+   "iq12": null,
+   "iq13": null,
+   "iq14": 2,
+   "iq15": 2,
+   "iq16": 1,
+   "iq17": 1,
+   "iq18": 5,
+   "iq19": 3,
+   "iq20": 1,
+   "iq21": 1,
+   "iq22": 1,
+   "iq23": null,
+   "iq24": 3,
+   "iq25": null,
+   "iq26": null,
+   "iq27": null,
+   "iq28": 5,
+   "iq29": 1,
+   "iq30": null,
+   "iq31": 1,
+   "iq32": 1,
+   "iq33": null,
+   "iq34": 1,
+   "iq35": null,
+   "iq36": null,
+   "iq37": 2,
+   "iq38": null,
+   "iq39": null,
+   "iq40": null
+  },
+  "dense / со словарём": {
+   "iq01": null,
+   "iq02": 1,
+   "iq03": 1,
+   "iq04": 1,
+   "iq05": null,
+   "iq06": 1,
+   "iq07": 1,
+   "iq08": 3,
+   "iq09": 2,
+   "iq10": 2,
+   "iq11": 1,
+   "iq12": 4,
+   "iq13": null,
+   "iq14": 6,
+   "iq15": 1,
+   "iq16": 2,
+   "iq17": 1,
+   "iq18": 1,
+   "iq19": 1,
+   "iq20": 1,
+   "iq21": 3,
+   "iq22": 2,
+   "iq23": null,
+   "iq24": 2,
+   "iq25": 1,
+   "iq26": 8,
+   "iq27": 3,
+   "iq28": 6,
+   "iq29": 1,
+   "iq30": 2,
+   "iq31": 1,
+   "iq32": 1,
+   "iq33": 1,
+   "iq34": 1,
+   "iq35": 2,
+   "iq36": null,
+   "iq37": 1,
+   "iq38": null,
+   "iq39": 2,
+   "iq40": null
+  },
+  "hybrid / со словарём": {
+   "iq01": 3,
+   "iq02": 3,
+   "iq03": 1,
+   "iq04": 1,
+   "iq05": 4,
+   "iq06": 1,
+   "iq07": 1,
+   "iq08": 1,
+   "iq09": 1,
+   "iq10": 1,
+   "iq11": 2,
+   "iq12": null,
+   "iq13": null,
+   "iq14": 1,
+   "iq15": 1,
+   "iq16": 1,
+   "iq17": 1,
+   "iq18": 1,
+   "iq19": 1,
+   "iq20": 1,
+   "iq21": 2,
+   "iq22": 1,
+   "iq23": null,
+   "iq24": 1,
+   "iq25": 1,
+   "iq26": null,
+   "iq27": 1,
+   "iq28": 2,
+   "iq29": 1,
+   "iq30": 5,
+   "iq31": 1,
+   "iq32": 1,
+   "iq33": 3,
+   "iq34": 1,
+   "iq35": 4,
+   "iq36": null,
+   "iq37": 1,
+   "iq38": null,
+   "iq39": 4,
+   "iq40": null
+  },
+  "hybrid + реранкер дообученный / без словаря": {
+   "iq01": null,
+   "iq02": 2,
+   "iq03": 1,
+   "iq04": 1,
+   "iq05": null,
+   "iq06": 1,
+   "iq07": 1,
+   "iq08": 2,
+   "iq09": 5,
+   "iq10": null,
+   "iq11": 1,
+   "iq12": 3,
+   "iq13": null,
+   "iq14": 1,
+   "iq15": 3,
+   "iq16": 2,
+   "iq17": 2,
+   "iq18": 1,
+   "iq19": 1,
+   "iq20": 1,
+   "iq21": null,
+   "iq22": null,
+   "iq23": 3,
+   "iq24": 5,
+   "iq25": 2,
+   "iq26": null,
+   "iq27": 5,
+   "iq28": 2,
+   "iq29": 3,
+   "iq30": 5,
+   "iq31": null,
+   "iq32": 1,
+   "iq33": 1,
+   "iq34": 1,
+   "iq35": 1,
+   "iq36": null,
+   "iq37": 2,
+   "iq38": 2,
+   "iq39": 1,
+   "iq40": null
+  },
+  "hybrid + реранкер дообученный / со словарём": {
+   "iq01": 1,
+   "iq02": 1,
+   "iq03": 1,
+   "iq04": 1,
+   "iq05": 4,
+   "iq06": 1,
+   "iq07": 1,
+   "iq08": 4,
+   "iq09": 3,
+   "iq10": 5,
+   "iq11": 1,
+   "iq12": null,
+   "iq13": null,
+   "iq14": 1,
+   "iq15": 2,
+   "iq16": 1,
+   "iq17": 1,
+   "iq18": 2,
+   "iq19": 1,
+   "iq20": 1,
+   "iq21": 1,
+   "iq22": 4,
+   "iq23": 2,
+   "iq24": 4,
+   "iq25": 2,
+   "iq26": null,
+   "iq27": 1,
+   "iq28": 2,
+   "iq29": 3,
+   "iq30": 5,
+   "iq31": 1,
+   "iq32": 1,
+   "iq33": 1,
+   "iq34": 1,
+   "iq35": 1,
+   "iq36": null,
+   "iq37": 3,
+   "iq38": null,
+   "iq39": 1,
+   "iq40": null
+  },
+  "hybrid + реранкер исходный / без словаря": {
+   "iq01": null,
+   "iq02": 1,
+   "iq03": 1,
+   "iq04": 1,
+   "iq05": null,
+   "iq06": 1,
+   "iq07": 1,
+   "iq08": 1,
+   "iq09": 3,
+   "iq10": 1,
+   "iq11": 1,
+   "iq12": 1,
+   "iq13": null,
+   "iq14": 2,
+   "iq15": 2,
+   "iq16": 2,
+   "iq17": 1,
+   "iq18": 1,
+   "iq19": 1,
+   "iq20": 1,
+   "iq21": null,
+   "iq22": null,
+   "iq23": 4,
+   "iq24": 4,
+   "iq25": 3,
+   "iq26": null,
+   "iq27": 1,
+   "iq28": 2,
+   "iq29": 3,
+   "iq30": 1,
+   "iq31": null,
+   "iq32": 1,
+   "iq33": 1,
+   "iq34": 1,
+   "iq35": 2,
+   "iq36": null,
+   "iq37": 1,
+   "iq38": 3,
+   "iq39": 3,
+   "iq40": null
+  },
+  "hybrid + реранкер исходный / со словарём": {
+   "iq01": 5,
+   "iq02": 1,
+   "iq03": 1,
+   "iq04": 1,
+   "iq05": 1,
+   "iq06": 1,
+   "iq07": 1,
+   "iq08": 1,
+   "iq09": 3,
+   "iq10": 1,
+   "iq11": 1,
+   "iq12": null,
+   "iq13": null,
+   "iq14": 3,
+   "iq15": 1,
+   "iq16": 1,
+   "iq17": 2,
+   "iq18": 1,
+   "iq19": 1,
+   "iq20": 1,
+   "iq21": 1,
+   "iq22": 1,
+   "iq23": 2,
+   "iq24": 3,
+   "iq25": 3,
+   "iq26": null,
+   "iq27": 1,
+   "iq28": 1,
+   "iq29": 2,
+   "iq30": 1,
+   "iq31": 1,
+   "iq32": 1,
+   "iq33": 1,
+   "iq34": 1,
+   "iq35": 2,
+   "iq36": null,
+   "iq37": 1,
+   "iq38": null,
+   "iq39": 3,
+   "iq40": null
+  }
+ },
+ "current_gate": 0.928,
+ "gates": {
+  "hybrid + реранкер дообученный / без словаря": {
+   "reranker": "models/reranker-bge-m3-adilet-rus",
+   "answerable_top_scores": [
+    0.6794,
+    0.0685,
+    0.7195,
+    0.9891,
+    0.0489,
+    0.0628,
+    0.8141,
+    0.0331,
+    0.4614,
+    0.0498,
+    0.0346,
+    0.4741,
+    0.3391,
+    0.0196,
+    0.0736,
+    0.0885,
+    0.0321,
+    0.1617,
+    0.2327,
+    0.4747,
+    0.0286,
+    0.3566,
+    0.1877,
+    0.0216,
+    0.6749,
+    0.0323
+   ],
+   "outside_top_scores": [
+    0.016,
+    0.0253,
+    0.0353,
+    0.0419,
+    0.0198,
+    0.0595,
+    0.0454,
+    0.0296,
+    0.2944,
+    0.0794
+   ],
+   "curve": [
+    {
+     "threshold": 0.016,
+     "answerable_passed": 1.0,
+     "outside_rejected": 0.0
+    },
+    {
+     "threshold": 0.0196,
+     "answerable_passed": 1.0,
+     "outside_rejected": 0.1
+    },
+    {
+     "threshold": 0.0198,
+     "answerable_passed": 0.9615,
+     "outside_rejected": 0.1
+    },
+    {
+     "threshold": 0.0216,
+     "answerable_passed": 0.9615,
+     "outside_rejected": 0.2
+    },
+    {
+     "threshold": 0.0253,
+     "answerable_passed": 0.9231,
+     "outside_rejected": 0.2
+    },
+    {
+     "threshold": 0.0286,
+     "answerable_passed": 0.9231,
+     "outside_rejected": 0.3
+    },
+    {
+     "threshold": 0.0296,
+     "answerable_passed": 0.8846,
+     "outside_rejected": 0.3
+    },
+    {
+     "threshold": 0.0321,
+     "answerable_passed": 0.8846,
+     "outside_rejected": 0.4
+    },
+    {
+     "threshold": 0.0323,
+     "answerable_passed": 0.8462,
+     "outside_rejected": 0.4
+    },
+    {
+     "threshold": 0.0331,
+     "answerable_passed": 0.8077,
+     "outside_rejected": 0.4
+    },
+    {
+     "threshold": 0.0346,
+     "answerable_passed": 0.7692,
+     "outside_rejected": 0.4
+    },
+    {
+     "threshold": 0.0353,
+     "answerable_passed": 0.7308,
+     "outside_rejected": 0.4
+    },
+    {
+     "threshold": 0.0419,
+     "answerable_passed": 0.7308,
+     "outside_rejected": 0.5
+    },
+    {
+     "threshold": 0.0454,
+     "answerable_passed": 0.7308,
+     "outside_rejected": 0.6
+    },
+    {
+     "threshold": 0.0489,
+     "answerable_passed": 0.7308,
+     "outside_rejected": 0.7
+    },
+    {
+     "threshold": 0.0498,
+     "answerable_passed": 0.6923,
+     "outside_rejected": 0.7
+    },
+    {
+     "threshold": 0.0595,
+     "answerable_passed": 0.6538,
+     "outside_rejected": 0.7
+    },
+    {
+     "threshold": 0.0628,
+     "answerable_passed": 0.6538,
+     "outside_rejected": 0.8
+    },
+    {
+     "threshold": 0.0685,
+     "answerable_passed": 0.6154,
+     "outside_rejected": 0.8
+    },
+    {
+     "threshold": 0.0736,
+     "answerable_passed": 0.5769,
+     "outside_rejected": 0.8
+    },
+    {
+     "threshold": 0.0794,
+     "answerable_passed": 0.5385,
+     "outside_rejected": 0.8
+    },
+    {
+     "threshold": 0.0885,
+     "answerable_passed": 0.5385,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.1617,
+     "answerable_passed": 0.5,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.1877,
+     "answerable_passed": 0.4615,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.2327,
+     "answerable_passed": 0.4231,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.2944,
+     "answerable_passed": 0.3846,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.3391,
+     "answerable_passed": 0.3846,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.3566,
+     "answerable_passed": 0.3462,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.4614,
+     "answerable_passed": 0.3077,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.4741,
+     "answerable_passed": 0.2692,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.4747,
+     "answerable_passed": 0.2308,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.6749,
+     "answerable_passed": 0.1923,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.6794,
+     "answerable_passed": 0.1538,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.7195,
+     "answerable_passed": 0.1154,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.8141,
+     "answerable_passed": 0.0769,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.9891,
+     "answerable_passed": 0.0385,
+     "outside_rejected": 1.0
+    }
+   ]
+  },
+  "hybrid + реранкер дообученный / со словарём": {
+   "reranker": "models/reranker-bge-m3-adilet-rus",
+   "answerable_top_scores": [
+    0.1002,
+    0.8862,
+    0.3691,
+    0.9764,
+    0.9747,
+    0.4281,
+    0.7696,
+    0.8141,
+    0.4403,
+    0.3165,
+    0.1028,
+    0.3065,
+    0.5564,
+    0.0196,
+    0.3471,
+    0.7362,
+    0.1381,
+    0.0321,
+    0.0346,
+    0.1314,
+    0.739,
+    0.1626,
+    0.4376,
+    0.027,
+    0.6925,
+    0.1877,
+    0.1777,
+    0.0323
+   ],
+   "outside_top_scores": [
+    0.0151,
+    0.0327,
+    0.0353,
+    0.0419,
+    0.1345,
+    0.0496,
+    0.0454,
+    0.0296,
+    0.6745,
+    0.0794
+   ],
+   "curve": [
+    {
+     "threshold": 0.0151,
+     "answerable_passed": 1.0,
+     "outside_rejected": 0.0
+    },
+    {
+     "threshold": 0.0196,
+     "answerable_passed": 1.0,
+     "outside_rejected": 0.1
+    },
+    {
+     "threshold": 0.027,
+     "answerable_passed": 0.9643,
+     "outside_rejected": 0.1
+    },
+    {
+     "threshold": 0.0296,
+     "answerable_passed": 0.9286,
+     "outside_rejected": 0.1
+    },
+    {
+     "threshold": 0.0321,
+     "answerable_passed": 0.9286,
+     "outside_rejected": 0.2
+    },
+    {
+     "threshold": 0.0323,
+     "answerable_passed": 0.8929,
+     "outside_rejected": 0.2
+    },
+    {
+     "threshold": 0.0327,
+     "answerable_passed": 0.8571,
+     "outside_rejected": 0.2
+    },
+    {
+     "threshold": 0.0346,
+     "answerable_passed": 0.8571,
+     "outside_rejected": 0.3
+    },
+    {
+     "threshold": 0.0353,
+     "answerable_passed": 0.8214,
+     "outside_rejected": 0.3
+    },
+    {
+     "threshold": 0.0419,
+     "answerable_passed": 0.8214,
+     "outside_rejected": 0.4
+    },
+    {
+     "threshold": 0.0454,
+     "answerable_passed": 0.8214,
+     "outside_rejected": 0.5
+    },
+    {
+     "threshold": 0.0496,
+     "answerable_passed": 0.8214,
+     "outside_rejected": 0.6
+    },
+    {
+     "threshold": 0.0794,
+     "answerable_passed": 0.8214,
+     "outside_rejected": 0.7
+    },
+    {
+     "threshold": 0.1002,
+     "answerable_passed": 0.8214,
+     "outside_rejected": 0.8
+    },
+    {
+     "threshold": 0.1028,
+     "answerable_passed": 0.7857,
+     "outside_rejected": 0.8
+    },
+    {
+     "threshold": 0.1314,
+     "answerable_passed": 0.75,
+     "outside_rejected": 0.8
+    },
+    {
+     "threshold": 0.1345,
+     "answerable_passed": 0.7143,
+     "outside_rejected": 0.8
+    },
+    {
+     "threshold": 0.1381,
+     "answerable_passed": 0.7143,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.1626,
+     "answerable_passed": 0.6786,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.1777,
+     "answerable_passed": 0.6429,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.1877,
+     "answerable_passed": 0.6071,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.3065,
+     "answerable_passed": 0.5714,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.3165,
+     "answerable_passed": 0.5357,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.3471,
+     "answerable_passed": 0.5,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.3691,
+     "answerable_passed": 0.4643,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.4281,
+     "answerable_passed": 0.4286,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.4376,
+     "answerable_passed": 0.3929,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.4403,
+     "answerable_passed": 0.3571,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.5564,
+     "answerable_passed": 0.3214,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.6745,
+     "answerable_passed": 0.2857,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.6925,
+     "answerable_passed": 0.2857,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.7362,
+     "answerable_passed": 0.25,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.739,
+     "answerable_passed": 0.2143,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.7696,
+     "answerable_passed": 0.1786,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.8141,
+     "answerable_passed": 0.1429,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.8862,
+     "answerable_passed": 0.1071,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.9747,
+     "answerable_passed": 0.0714,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.9764,
+     "answerable_passed": 0.0357,
+     "outside_rejected": 1.0
+    }
+   ]
+  },
+  "hybrid + реранкер исходный / без словаря": {
+   "reranker": "BAAI/bge-reranker-v2-m3",
+   "answerable_top_scores": [
+    0.7567,
+    0.0759,
+    0.5516,
+    0.7999,
+    0.0171,
+    0.0333,
+    0.1595,
+    0.0278,
+    0.7426,
+    0.0094,
+    0.3404,
+    0.3705,
+    0.0131,
+    0.3936,
+    0.3661,
+    0.0283,
+    0.0937,
+    0.0007,
+    0.0047,
+    0.0541,
+    0.2918,
+    0.0018,
+    0.7848,
+    0.3107,
+    0.8706,
+    0.0339,
+    0.2132,
+    0.5136,
+    0.0669
+   ],
+   "outside_top_scores": [
+    0.0012,
+    0.0002,
+    0.0041,
+    0.0017,
+    0.0001,
+    0.0023,
+    0.0021,
+    0.0006,
+    0.0049,
+    0.0485
+   ],
+   "curve": [
+    {
+     "threshold": 0.0001,
+     "answerable_passed": 1.0,
+     "outside_rejected": 0.0
+    },
+    {
+     "threshold": 0.0002,
+     "answerable_passed": 1.0,
+     "outside_rejected": 0.1
+    },
+    {
+     "threshold": 0.0006,
+     "answerable_passed": 1.0,
+     "outside_rejected": 0.2
+    },
+    {
+     "threshold": 0.0007,
+     "answerable_passed": 1.0,
+     "outside_rejected": 0.3
+    },
+    {
+     "threshold": 0.0012,
+     "answerable_passed": 0.9655,
+     "outside_rejected": 0.3
+    },
+    {
+     "threshold": 0.0017,
+     "answerable_passed": 0.9655,
+     "outside_rejected": 0.4
+    },
+    {
+     "threshold": 0.0018,
+     "answerable_passed": 0.9655,
+     "outside_rejected": 0.5
+    },
+    {
+     "threshold": 0.0021,
+     "answerable_passed": 0.931,
+     "outside_rejected": 0.5
+    },
+    {
+     "threshold": 0.0023,
+     "answerable_passed": 0.931,
+     "outside_rejected": 0.6
+    },
+    {
+     "threshold": 0.0041,
+     "answerable_passed": 0.931,
+     "outside_rejected": 0.7
+    },
+    {
+     "threshold": 0.0047,
+     "answerable_passed": 0.931,
+     "outside_rejected": 0.8
+    },
+    {
+     "threshold": 0.0049,
+     "answerable_passed": 0.8966,
+     "outside_rejected": 0.8
+    },
+    {
+     "threshold": 0.0094,
+     "answerable_passed": 0.8966,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.0131,
+     "answerable_passed": 0.8621,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.0171,
+     "answerable_passed": 0.8276,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.0278,
+     "answerable_passed": 0.7931,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.0283,
+     "answerable_passed": 0.7586,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.0333,
+     "answerable_passed": 0.7241,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.0339,
+     "answerable_passed": 0.6897,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.0485,
+     "answerable_passed": 0.6552,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.0541,
+     "answerable_passed": 0.6552,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.0669,
+     "answerable_passed": 0.6207,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.0759,
+     "answerable_passed": 0.5862,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.0937,
+     "answerable_passed": 0.5517,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.1595,
+     "answerable_passed": 0.5172,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.2132,
+     "answerable_passed": 0.4828,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.2918,
+     "answerable_passed": 0.4483,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.3107,
+     "answerable_passed": 0.4138,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.3404,
+     "answerable_passed": 0.3793,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.3661,
+     "answerable_passed": 0.3448,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.3705,
+     "answerable_passed": 0.3103,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.3936,
+     "answerable_passed": 0.2759,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.5136,
+     "answerable_passed": 0.2414,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.5516,
+     "answerable_passed": 0.2069,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.7426,
+     "answerable_passed": 0.1724,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.7567,
+     "answerable_passed": 0.1379,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.7848,
+     "answerable_passed": 0.1034,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.7999,
+     "answerable_passed": 0.069,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.8706,
+     "answerable_passed": 0.0345,
+     "outside_rejected": 1.0
+    }
+   ]
+  },
+  "hybrid + реранкер исходный / со словарём": {
+   "reranker": "BAAI/bge-reranker-v2-m3",
+   "answerable_top_scores": [
+    0.9838,
+    0.2714,
+    0.9599,
+    0.5286,
+    0.8768,
+    0.6757,
+    0.082,
+    0.8409,
+    0.6857,
+    0.7426,
+    0.5949,
+    0.9011,
+    0.2399,
+    0.8123,
+    0.3805,
+    0.0283,
+    0.872,
+    0.914,
+    0.5018,
+    0.3683,
+    0.5193,
+    0.0007,
+    0.0172,
+    0.1067,
+    0.8571,
+    0.0018,
+    0.5242,
+    0.8834,
+    0.4388,
+    0.9652,
+    0.0339,
+    0.6583,
+    0.0669
+   ],
+   "outside_top_scores": [
+    0.0024,
+    0.019,
+    0.0041,
+    0.0017,
+    0.1268,
+    0.0054,
+    0.0021,
+    0.0006,
+    0.0042,
+    0.0485
+   ],
+   "curve": [
+    {
+     "threshold": 0.0006,
+     "answerable_passed": 1.0,
+     "outside_rejected": 0.0
+    },
+    {
+     "threshold": 0.0007,
+     "answerable_passed": 1.0,
+     "outside_rejected": 0.1
+    },
+    {
+     "threshold": 0.0017,
+     "answerable_passed": 0.9697,
+     "outside_rejected": 0.1
+    },
+    {
+     "threshold": 0.0018,
+     "answerable_passed": 0.9697,
+     "outside_rejected": 0.2
+    },
+    {
+     "threshold": 0.0021,
+     "answerable_passed": 0.9394,
+     "outside_rejected": 0.2
+    },
+    {
+     "threshold": 0.0024,
+     "answerable_passed": 0.9394,
+     "outside_rejected": 0.3
+    },
+    {
+     "threshold": 0.0041,
+     "answerable_passed": 0.9394,
+     "outside_rejected": 0.4
+    },
+    {
+     "threshold": 0.0042,
+     "answerable_passed": 0.9394,
+     "outside_rejected": 0.5
+    },
+    {
+     "threshold": 0.0054,
+     "answerable_passed": 0.9394,
+     "outside_rejected": 0.6
+    },
+    {
+     "threshold": 0.0172,
+     "answerable_passed": 0.9394,
+     "outside_rejected": 0.7
+    },
+    {
+     "threshold": 0.019,
+     "answerable_passed": 0.9091,
+     "outside_rejected": 0.7
+    },
+    {
+     "threshold": 0.0283,
+     "answerable_passed": 0.9091,
+     "outside_rejected": 0.8
+    },
+    {
+     "threshold": 0.0339,
+     "answerable_passed": 0.8788,
+     "outside_rejected": 0.8
+    },
+    {
+     "threshold": 0.0485,
+     "answerable_passed": 0.8485,
+     "outside_rejected": 0.8
+    },
+    {
+     "threshold": 0.0669,
+     "answerable_passed": 0.8485,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.082,
+     "answerable_passed": 0.8182,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.1067,
+     "answerable_passed": 0.7879,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.1268,
+     "answerable_passed": 0.7576,
+     "outside_rejected": 0.9
+    },
+    {
+     "threshold": 0.2399,
+     "answerable_passed": 0.7576,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.2714,
+     "answerable_passed": 0.7273,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.3683,
+     "answerable_passed": 0.697,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.3805,
+     "answerable_passed": 0.6667,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.4388,
+     "answerable_passed": 0.6364,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.5018,
+     "answerable_passed": 0.6061,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.5193,
+     "answerable_passed": 0.5758,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.5242,
+     "answerable_passed": 0.5455,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.5286,
+     "answerable_passed": 0.5152,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.5949,
+     "answerable_passed": 0.4848,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.6583,
+     "answerable_passed": 0.4545,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.6757,
+     "answerable_passed": 0.4242,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.6857,
+     "answerable_passed": 0.3939,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.7426,
+     "answerable_passed": 0.3636,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.8123,
+     "answerable_passed": 0.3333,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.8409,
+     "answerable_passed": 0.303,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.8571,
+     "answerable_passed": 0.2727,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.872,
+     "answerable_passed": 0.2424,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.8768,
+     "answerable_passed": 0.2121,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.8834,
+     "answerable_passed": 0.1818,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.9011,
+     "answerable_passed": 0.1515,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.914,
+     "answerable_passed": 0.1212,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.9599,
+     "answerable_passed": 0.0909,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.9652,
+     "answerable_passed": 0.0606,
+     "outside_rejected": 1.0
+    },
+    {
+     "threshold": 0.9838,
+     "answerable_passed": 0.0303,
+     "outside_rejected": 1.0
+    }
+   ]
+  }
+ },
+ "answers_cloud_no_gate": {
+  "gemini-3.5-flash-lite": {
+   "+ пункты статей после отказа": {
+    "params": {
+     "reranker": "BAAI/bge-reranker-v2-m3",
+     "dictionary": true,
+     "number_words": true,
+     "retry_short": true,
+     "min_retrieval_score": null,
+     "min_answer_relevance": 0.039,
+     "focus_on_refusal": 4,
+     "llm": "gemini-3.5-flash-lite"
+    },
+    "summary": {
+     "answered": 0.55,
+     "answered_from_gold": 0.525,
+     "outside_answered": 0.0,
+     "statuses": {
+      "answered": 22,
+      "refused": 11,
+      "unverified": 7
+     },
+     "quotes": {
+      "shown": 18,
+      "first_from_gold": 9,
+      "any_from_gold": 10,
+      "outside": 10
+     },
+     "llm_usage": {
+      "questions_with_llm": 50,
+      "prompt_tokens": 41112,
+      "completion_tokens": 1870,
+      "latency_s": 44.254
+     }
+    },
+    "records": [
+     {
+      "id": "iq01",
+      "status": "refused",
+      "from_gold": false,
+      "has_gold": true,
+      "top_score": 0.0991,
+      "gold_in_context": false,
+      "relevance": null,
+      "answer": "В найденных фрагментах закона ответа нет.",
+      "raw": "В найденных фрагментах закона ответа нет.",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 855,
+       "completion_tokens": 11,
+       "latency_s": 0.933
+      },
+      "quotes": [
+       {
+        "passage": 3,
+        "text": "1. Трудовой договор может быть расторгнут по соглашению сторон.",
+        "score": 0.2568,
+        "from_gold": false
+       },
+       {
+        "passage": 1,
+        "text": "Расторжение трудового договора по данному основанию возможно при одновременном соблюдении следующих условий:\n1) закрытие структурного подразделения (цеха, участка);\n2) отсутствие возможности перевода работника на другую работу;\n3) уведомление не менее чем за один месяц представителей работников с указанием причин, послуживших основанием для расторжения трудового договора (наличие непосредственной связи между экономическими изменениями у работодателя и необходимостью расторжения трудового договора).",
+        "score": 0.0989,
+        "from_gold": false
+       }
+      ]
+     },
+     {
+      "id": "iq02",
+      "status": "answered",
+      "from_gold": true,
+      "has_gold": true,
+      "top_score": 0.9838,
+      "gold_in_context": true,
+      "relevance": 0.8492,
+      "answer": "Основной оплачиваемый ежегодный трудовой отпуск работникам предоставляется продолжительностью двадцать четыре календарных дня, если большее количество дней не предусмотрено Трудовым кодексом, иными нормативными правовыми актами Республики Казахстан, трудовым, коллективным договорами и актами работодателя [1].",
+      "raw": "Основной оплачиваемый ежегодный трудовой отпуск работникам предоставляется продолжительностью двадцать четыре календарных дня, если большее количество дней не предусмотрено Трудовым кодексом, иными нормативными правовыми актами Республики Казахстан, трудовым, коллективным договорами и актами работодателя [1].",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 638,
+       "completion_tokens": 66,
+       "latency_s": 0.881
+      },
+      "quotes": []
+     },
+     {
+      "id": "iq03",
+      "status": "answered",
+      "from_gold": true,
+      "has_gold": true,
+      "top_score": 0.2714,
+      "gold_in_context": true,
+      "relevance": 0.2285,
+      "answer": "Работодатель выплачивает работнику задолженность и пеню за период задержки платежа, размер которой рассчитывается исходя из 1,25-кратной базовой ставки Национального Банка Республики Казахстан на день исполнения обязательств по выплате заработной платы и начисляется за каждый просроченный календарный день, начиная со следующего дня, когда выплаты должны быть произведены, и заканчивая днем выплаты [2].",
+      "raw": "Работодатель выплачивает работнику задолженность и пеню за период задержки платежа, размер которой рассчитывается исходя из 1,25-кратной базовой ставки Национального Банка Республики Казахстан на день исполнения обязательств по выплате заработной платы и начисляется за каждый просроченный календарный день, начиная со следующего дня, когда выплаты должны быть произведены, и заканчивая днем выплаты [2].",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 815,
+       "completion_tokens": 94,
+       "latency_s": 0.875
+      },
+      "quotes": []
+     },
+     {
+      "id": "iq04",
+      "status": "answered",
+      "from_gold": true,
+      "has_gold": true,
+      "top_score": 0.9599,
+      "gold_in_context": true,
+      "relevance": 0.7022,
+      "answer": "Нормальная продолжительность рабочего времени не должна превышать 40 часов в неделю [1].",
+      "raw": "Нормальная продолжительность рабочего времени не должна превышать 40 часов в неделю [1].",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 674,
+       "completion_tokens": 20,
+       "latency_s": 0.659
+      },
+      "quotes": []
+     },
+     {
+      "id": "iq05",
+      "status": "unverified",
+      "from_gold": false,
+      "has_gold": true,
+      "top_score": 0.5286,
+      "gold_in_context": true,
+      "relevance": 0.0176,
+      "answer": "Не удалось сформировать ответ, полностью подтверждённый текстом закона. Ниже — наиболее подходящий фрагмент.",
+      "raw": "Не допускается расторжение трудового договора по инициативе работодателя в период временной нетрудоспособности и пребывания работника в отпуске, за исключением случаев, предусмотренных подпунктами 1), 18), 20) и 23) пункта 1, пунктом 1-1статьи 52 настоящего Кодекса [1].",
+      "problems": [
+       "ответ не относится к заданному вопросу"
+      ],
+      "usage": {
+       "prompt_tokens": 881,
+       "completion_tokens": 83,
+       "latency_s": 1.063
+      },
+      "quotes": [
+       {
+        "passage": 1,
+        "text": "1. Не допускается расторжение трудового договора по инициативе работодателя в период временной нетрудоспособности и пребывания работника в отпуске, за исключением случаев, предусмотренных подпунктами 1), 18), 20) и 23) пункта 1, пунктом 1-1статьи 52 настоящего Кодекса.",
+        "score": 0.7308,
+        "from_gold": true
+       },
+       {
+        "passage": 3,
+        "text": "3. Не допускается прекращение трудового договора по основаниям, указанным в пункте 1 настоящей статьи, в период временной нетрудоспособности работника (в том числе по беременности и родам) и отпуска.",
+        "score": 0.3171,
+        "from_gold": false
+       }
+      ]
+     },
+     {
+      "id": "iq06",
+      "status": "answered",
+      "from_gold": true,
+      "has_gold": true,
+      "top_score": 0.8768,
+      "gold_in_context": true,
+      "relevance": 0.9911,
+      "answer": "Максимальный испытательный срок не может превышать три месяца, а для руководителей организаций и их заместителей, главных бухгалтеров и их заместителей, руководителей филиалов, представительств организаций он может быть увеличен до шести месяцев [1].",
+      "raw": "Максимальный испытательный срок не может превышать три месяца, а для руководителей организаций и их заместителей, главных бухгалтеров и их заместителей, руководителей филиалов, представительств организаций он может быть увеличен до шести месяцев [1].",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 585,
+       "completion_tokens": 51,
+       "latency_s": 0.961
+      },
+      "quotes": []
+     },
+     {
+      "id": "iq07",
+      "status": "unverified",
+      "from_gold": false,
+      "has_gold": true,
+      "top_score": 0.6757,
+      "gold_in_context": true,
+      "relevance": 0.0378,
+      "answer": "Не удалось сформировать ответ, полностью подтверждённый текстом закона. Ниже — наиболее подходящий фрагмент.",
+      "raw": "Сверхурочные работы не должны превышать для каждого работника в течение суток два часа, а на тяжелых работах, работах с вредными и (или) опасными условиями труда – один час [1].",
+      "problems": [
+       "ответ не относится к заданному вопросу"
+      ],
+      "usage": {
+       "prompt_tokens": 659,
+       "completion_tokens": 48,
+       "latency_s": 0.808
+      },
+      "quotes": [
+       {
+        "passage": 1,
+        "text": "1. Сверхурочные работы не должны превышать для каждого работника в течение суток два часа, а на тяжелых работах, работах с вредными и (или) опасными условиями труда – один час.",
+        "score": 0.6824,
+        "from_gold": true
+       },
+       {
+        "passage": 1,
+        "text": "2. Общая продолжительность сверхурочных работ не должна превышать двенадцать часов в месяц при четырехдневной, пятидневной и шестидневной рабочей неделе и сто двадцать часов в год – при установлении суммированного учета рабочего времени.",
+        "score": 0.4285,
+        "from_gold": true
+       }
+      ]
+     },
+     {
+      "id": "iq08",
+      "status": "answered",
+      "from_gold": true,
+      "has_gold": true,
+      "top_score": 0.082,
+      "gold_in_context": true,
+      "relevance": 0.2185,
+      "answer": "Работодатель обязан продлить срок трудового договора по день окончания отпуска по уходу за ребенком, если беременная женщина представит справку о беременности сроком двенадцать и более недель на день истечения срока трудового договора, заключенного на определенный срок не менее одного года, кроме случаев замещения временно отсутствующего работника или выполнения сезонной работы [1].",
+      "raw": "Работодатель обязан продлить срок трудового договора по день окончания отпуска по уходу за ребенком, если беременная женщина представит справку о беременности сроком двенадцать и более недель на день истечения срока трудового договора, заключенного на определенный срок не менее одного года, кроме случаев замещения временно отсутствующего работника или выполнения сезонной работы [1].",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 719,
+       "completion_tokens": 80,
+       "latency_s": 1.152
+      },
+      "quotes": []
+     },
+     {
+      "id": "iq09",
+      "status": "answered",
+      "from_gold": true,
+      "has_gold": true,
+      "top_score": 0.8409,
+      "gold_in_context": true,
+      "relevance": 0.5618,
+      "answer": "Работник вправе по своей инициативе расторгнуть трудовой договор, уведомив об этом работодателя не менее чем за один месяц, если в трудовом договоре не установлен более длительный срок уведомления [3].",
+      "raw": "Работник вправе по своей инициативе расторгнуть трудовой договор, уведомив об этом работодателя не менее чем за один месяц, если в трудовом договоре не установлен более длительный срок уведомления [3].",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 953,
+       "completion_tokens": 50,
+       "latency_s": 0.943
+      },
+      "quotes": []
+     },
+     {
+      "id": "iq10",
+      "status": "answered",
+      "from_gold": true,
+      "has_gold": true,
+      "top_score": 0.6857,
+      "gold_in_context": true,
+      "relevance": 0.0947,
+      "answer": "При прекращении трудового договора работнику, который не использовал или использовал не полностью оплачиваемый ежегодный трудовой отпуск, производится компенсационная выплата за неиспользованные им дни оплачиваемого ежегодного трудового отпуска. [1]",
+      "raw": "При прекращении трудового договора работнику, который не использовал или использовал не полностью оплачиваемый ежегодный трудовой отпуск, производится компенсационная выплата за неиспользованные им дни оплачиваемого ежегодного трудового отпуска. [1]",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 746,
+       "completion_tokens": 57,
+       "latency_s": 1.055
+      },
+      "quotes": []
+     },
+     {
+      "id": "iq11",
+      "status": "answered",
+      "from_gold": true,
+      "has_gold": true,
+      "top_score": 0.7426,
+      "gold_in_context": true,
+      "relevance": 0.7884,
+      "answer": "Оплата работы в праздничные и выходные дни производится в повышенном размере согласно условиям трудового или коллективного договоров и (или) акта работодателя, но не ниже чем в полуторном размере исходя из дневной (часовой) ставки работника [1].",
+      "raw": "Оплата работы в праздничные и выходные дни производится в повышенном размере согласно условиям трудового или коллективного договоров и (или) акта работодателя, но не ниже чем в полуторном размере исходя из дневной (часовой) ставки работника [1].",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 739,
+       "completion_tokens": 58,
+       "latency_s": 1.536
+      },
+      "quotes": []
+     },
+     {
+      "id": "iq12",
+      "status": "refused",
+      "from_gold": false,
+      "has_gold": true,
+      "top_score": 0.0991,
+      "gold_in_context": false,
+      "relevance": null,
+      "answer": "В найденных фрагментах закона ответа нет.",
+      "raw": "В найденных фрагментах закона ответа нет.",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 702,
+       "completion_tokens": 11,
+       "latency_s": 0.692
+      },
+      "quotes": [
+       {
+        "passage": 3,
+        "text": "3. По соглашению между работником и работодателем оплачиваемый ежегодный трудовой отпуск может быть разделен на части. При этом одна из частей оплачиваемого ежегодного трудового отпуска должна быть не менее четырнадцати календарных дней.",
+        "score": 0.2926,
+        "from_gold": false
+       },
+       {
+        "passage": 3,
+        "text": "1. Оплачиваемый ежегодный трудовой отпуск работнику за первый и последующие годы работы по соглашению сторон предоставляется в любое время рабочего года.",
+        "score": 0.2251,
+        "from_gold": false
+       }
+      ]
+     },
+     {
+      "id": "iq13",
+      "status": "refused",
+      "from_gold": false,
+      "has_gold": true,
+      "top_score": 0.02,
+      "gold_in_context": false,
+      "relevance": null,
+      "answer": "В найденных фрагментах закона ответа нет.",
+      "raw": "В найденных фрагментах закона ответа нет.",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 680,
+       "completion_tokens": 11,
+       "latency_s": 0.731
+      },
+      "quotes": [
+       {
+        "passage": 1,
+        "text": "Максимальный размер социальной выплаты по уходу не должен превышать 40 процентов от 7-кратного минимального размера заработной платы, установленного законом о республиканском бюджете на дату возникновения права на социальную выплату по уходу.",
+        "score": 0.0224,
+        "from_gold": false
+       },
+       {
+        "passage": 3,
+        "text": "1. Размер ежемесячной социальной выплаты по случаю потери кормильца определяется путем умножения среднемесячного размера дохода, учтенного в качестве объекта исчисления социальных отчислений, за минусом 50 процентов от минимального размера заработной платы, установленного законом о республиканском бюджете на дату возникновения права на социальную выплату, на соответствующие коэффициенты замещения дохода, количества иждивенцев и стажа участия в порядке, определяемом уполномоченным государственным органом.",
+        "score": 0.0091,
+        "from_gold": false
+       }
+      ]
+     },
+     {
+      "id": "iq14",
+      "status": "answered",
+      "from_gold": true,
+      "has_gold": true,
+      "top_score": 0.5949,
+      "gold_in_context": true,
+      "relevance": 0.1056,
+      "answer": "Для лиц, отбывающих наказание в местах лишения свободы, если должник в этот период не работал, задолженность по алиментам определяется в размере одного месячного расчетного показателя [3].",
+      "raw": "Для лиц, отбывающих наказание в местах лишения свободы, если должник в этот период не работал, задолженность по алиментам определяется в размере одного месячного расчетного показателя [3].",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 839,
+       "completion_tokens": 44,
+       "latency_s": 0.765
+      },
+      "quotes": []
+     },
+     {
+      "id": "iq15",
+      "status": "answered",
+      "from_gold": true,
+      "has_gold": true,
+      "top_score": 0.9011,
+      "gold_in_context": true,
+      "relevance": 0.5137,
+      "answer": "Независимо от наличия у супругов общих несовершеннолетних детей брак может быть расторгнут в регистрирующих органах по заявлению одного из супругов, если другой супруг признан судом безвестно отсутствующим, недееспособным, ограниченно дееспособным либо осужден за совершение преступления к лишению свободы на срок не менее трех лет [1].",
+      "raw": "Независимо от наличия у супругов общих несовершеннолетних детей брак может быть расторгнут в регистрирующих органах по заявлению одного из супругов, если другой супруг признан судом безвестно отсутствующим, недееспособным, ограниченно дееспособным либо осужден за совершение преступления к лишению свободы на срок не менее трех лет [1].",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 992,
+       "completion_tokens": 85,
+       "latency_s": 1.021
+      },
+      "quotes": []
+     },
+     {
+      "id": "iq16",
+      "status": "unverified",
+      "from_gold": false,
+      "has_gold": true,
+      "top_score": 0.2399,
+      "gold_in_context": true,
+      "relevance": 0.027,
+      "answer": "Не удалось сформировать ответ, полностью подтверждённый текстом закона. Ниже — наиболее подходящий фрагмент.",
+      "raw": "Имущество, нажитое супругами во время брака, является их совместной собственностью, если договором между ними не предусмотрено иное [2]. Раздел общего имущества супругов может быть произведен как в период брака (супружества), так и после его расторжения по требованию любого из супругов [1].",
+      "problems": [
+       "ответ не относится к заданному вопросу"
+      ],
+      "usage": {
+       "prompt_tokens": 778,
+       "completion_tokens": 72,
+       "latency_s": 0.944
+      },
+      "quotes": [
+       {
+        "passage": 1,
+        "text": "1. Раздел общего имущества супругов может быть произведен как в период брака (супружества), так и после его расторжения по требованию любого из супругов, а также в случае заявления кредитором требования о разделе общего имущества супругов для обращения взыскания на долю одного из супругов в общем имуществе супругов.",
+        "score": 0.6632,
+        "from_gold": true
+       },
+       {
+        "passage": 1,
+        "text": "2. Общее имущество супругов может быть разделено между супругами по их соглашению. Соглашение о разделе общего имущества супругов должно быть нотариально удостоверено.",
+        "score": 0.3364,
+        "from_gold": true
+       }
+      ]
+     },
+     {
+      "id": "iq17",
+      "status": "answered",
+      "from_gold": true,
+      "has_gold": true,
+      "top_score": 0.8123,
+      "gold_in_context": true,
+      "relevance": 0.7861,
+      "answer": "Брачный (супружеский) возраст устанавливается для мужчин и женщин в восемнадцать лет [2].",
+      "raw": "Брачный (супружеский) возраст устанавливается для мужчин и женщин в восемнадцать лет [2].",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 788,
+       "completion_tokens": 23,
+       "latency_s": 0.891
+      },
+      "quotes": []
+     },
+     {
+      "id": "iq18",
+      "status": "answered",
+      "from_gold": true,
+      "has_gold": true,
+      "top_score": 0.3805,
+      "gold_in_context": true,
+      "relevance": 0.4323,
+      "answer": "Разница в возрасте между усыновителем и усыновляемым ребенком должна быть не менее шестнадцати лет, но по причинам, признанным судом уважительными, разница в возрасте может быть сокращена, кроме того, при усыновлении ребенка отчимом (мачехой) наличия такой разницы в возрасте не требуется [3].",
+      "raw": "Разница в возрасте между усыновителем и усыновляемым ребенком должна быть не менее шестнадцати лет, но по причинам, признанным судом уважительными, разница в возрасте может быть сокращена, кроме того, при усыновлении ребенка отчимом (мачехой) наличия такой разницы в возрасте не требуется [3].",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 878,
+       "completion_tokens": 76,
+       "latency_s": 1.069
+      },
+      "quotes": []
+     },
+     {
+      "id": "iq19",
+      "status": "answered",
+      "from_gold": true,
+      "has_gold": true,
+      "top_score": 0.0283,
+      "gold_in_context": true,
+      "relevance": 0.146,
+      "answer": "Брачный договор может быть заключен в любое время в период брака (супружества) [1].",
+      "raw": "Брачный договор может быть заключен в любое время в период брака (супружества) [1].",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 766,
+       "completion_tokens": 24,
+       "latency_s": 0.846
+      },
+      "quotes": []
+     },
+     {
+      "id": "iq20",
+      "status": "answered",
+      "from_gold": true,
+      "has_gold": true,
+      "top_score": 0.872,
+      "gold_in_context": true,
+      "relevance": 0.4854,
+      "answer": "Расторжение брака (супружества) невозможно без согласия супруги в период ее беременности и течение первого года жизни ребенка. [1]",
+      "raw": "Расторжение брака (супружества) невозможно без согласия супруги в период ее беременности и течение первого года жизни ребенка. [1]",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 840,
+       "completion_tokens": 31,
+       "latency_s": 0.734
+      },
+      "quotes": []
+     },
+     {
+      "id": "iq21",
+      "status": "unverified",
+      "from_gold": false,
+      "has_gold": true,
+      "top_score": 0.914,
+      "gold_in_context": true,
+      "relevance": 0.0008,
+      "answer": "Не удалось сформировать ответ, полностью подтверждённый текстом закона. Ниже — наиболее подходящий фрагмент.",
+      "raw": "Родитель, проживающий отдельно от ребенка, имеет права на общение с ребенком, участие в его воспитании и решении вопросов получения ребенком образования и других важных для ребенка вопросов, а родитель, с которым проживает ребенок, не должен препятствовать такому общению, если оно не причиняет вреда физическому и психическому здоровью ребенка, его нравственному развитию [1].",
+      "problems": [
+       "ответ не относится к заданному вопросу"
+      ],
+      "usage": {
+       "prompt_tokens": 815,
+       "completion_tokens": 81,
+       "latency_s": 1.241
+      },
+      "quotes": [
+       {
+        "passage": 1,
+        "text": "1. Родитель, проживающий отдельно от ребенка, имеет права на общение с ребенком, участие в его воспитании и решении вопросов получения ребенком образования и других важных для ребенка вопросов.",
+        "score": 0.9802,
+        "from_gold": true
+       },
+       {
+        "passage": 2,
+        "text": "1. Ребенок имеет право на общение с обоими родителями, дедушками, бабушками, братьями, сестрами и другими родственниками. Расторжение брака (супружества) родителей, признание его недействительным или раздельное проживание родителей не должны влиять на права ребенка.",
+        "score": 0.8418,
+        "from_gold": false
+       }
+      ]
+     },
+     {
+      "id": "iq22",
+      "status": "unverified",
+      "from_gold": false,
+      "has_gold": true,
+      "top_score": 0.5018,
+      "gold_in_context": true,
+      "relevance": 0.0086,
+      "answer": "Не удалось сформировать ответ, полностью подтверждённый текстом закона. Ниже — наиболее подходящий фрагмент.",
+      "raw": "Продавец обязан обеспечить обмен или возврат непродовольственного товара надлежащего качества, если он не был в употреблении, сохранены его товарный вид, потребительские свойства, пломбы, ярлыки, а также документ, подтверждающий факт приобретения товара, в течение четырнадцати календарных дней, если более длительный срок не установлен договором, со дня приобретения товара [3].",
+      "problems": [
+       "ответ не относится к заданному вопросу"
+      ],
+      "usage": {
+       "prompt_tokens": 839,
+       "completion_tokens": 86,
+       "latency_s": 0.891
+      },
+      "quotes": [
+       {
+        "passage": 1,
+        "text": "1. Покупатель вправе в течение четырнадцати дней с момента передачи ему непродовольственного товара, если более длительный срок не объявлен продавцом (изготовителем), обменять купленный товар в месте покупки или иных местах, объявленных продавцом (изготовителем), на аналогичный товар другого размера, формы, габарита, фасона, расцветки, комплектации и тому подобное либо на другой товар по соглашению сторон, произведя в случае разницы в цене необходимый перерасчет с продавцом.",
+        "score": 0.3786,
+        "from_gold": true
+       },
+       {
+        "passage": 2,
+        "text": "1. Покупатель вправе в течение четырнадцати дней с момента передачи ему непродовольственного товара, если более длительный срок не объявлен продавцом, обменять купленный товар в месте покупки или иных местах, объявленных продавцом, на аналогичный товар другого размера, формы, габарита, фасона, расцветки, комплектации и т.п., произведя, в случае разницы в цене, необходимый перерасчет с продавцом.",
+        "score": 0.3726,
+        "from_gold": false
+       }
+      ]
+     },
+     {
+      "id": "iq23",
+      "status": "refused",
+      "from_gold": false,
+      "has_gold": true,
+      "top_score": 0.3683,
+      "gold_in_context": true,
+      "relevance": null,
+      "answer": "В найденных фрагментах закона ответа нет.",
+      "raw": "В найденных фрагментах закона ответа нет.",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 934,
+       "completion_tokens": 11,
+       "latency_s": 1.164
+      },
+      "quotes": [
+       {
+        "passage": 1,
+        "text": "1. Потребитель при обнаружении недостатков в выполненной работе (оказанной услуге) вправе по своему выбору потребовать:\n1) безвозмездного устранения недостатков в выполненной работе (оказанной услуге);\n2) соответствующего уменьшения вознаграждения за выполненную работу (оказанную услугу);\n3) безвозмездного изготовления другой вещи из однородного материала такого же качества или повторного выполнения работы (оказания услуги);\n4) возмещения своих расходов на устранение недостатков, когда право потребителя устранять их предусмотрено в договоре.",
+        "score": 0.4194,
+        "from_gold": false
+       },
+       {
+        "passage": 2,
+        "text": "4. Недостатки работы (услуги), обнаруженные в ходе ее выполнения (оказания), и недостатки выполненной работы (оказанной услуги) должны быть устранены в течение десяти календарных дней с момента предъявления соответствующего требования, если иной срок не установлен договором.",
+        "score": 0.3656,
+        "from_gold": false
+       }
+      ]
+     },
+     {
+      "id": "iq24",
+      "status": "answered",
+      "from_gold": true,
+      "has_gold": true,
+      "top_score": 0.5193,
+      "gold_in_context": true,
+      "relevance": 0.202,
+      "answer": "При отсутствии необходимого для обмена товара у продавца покупатель вправе возвратить приобретенный товар продавцу и получить уплаченную за него денежную сумму [3].",
+      "raw": "При отсутствии необходимого для обмена товара у продавца покупатель вправе возвратить приобретенный товар продавцу и получить уплаченную за него денежную сумму [3].",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 893,
+       "completion_tokens": 38,
+       "latency_s": 0.804
+      },
+      "quotes": []
+     },
+     {
+      "id": "iq25",
+      "status": "refused",
+      "from_gold": false,
+      "has_gold": true,
+      "top_score": 0.0007,
+      "gold_in_context": false,
+      "relevance": null,
+      "answer": "В найденных фрагментах закона ответа нет.",
+      "raw": "В найденных фрагментах закона ответа нет.",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 747,
+       "completion_tokens": 11,
+       "latency_s": 1.087
+      },
+      "quotes": [
+       {
+        "passage": 2,
+        "text": "2. Наймодатель, извещенный о требованиях нанимателя или о его намерении устранить недостатки имущества за счет наймодателя, может без промедления произвести замену предоставленного внаем имущества с согласия нанимателя другим аналогичным имуществом, находящимся в надлежащем состоянии либо безвозмездно устранить недостатки имущества.",
+        "score": 0.0043,
+        "from_gold": false
+       },
+       {
+        "passage": 1,
+        "text": "Если недостатки сданного внаем имущества явились следствием нарушения нанимателем правил эксплуатации и содержания имущества, наниматель оплачивает наймодателю стоимость ремонта и транспортировки имущества.",
+        "score": 0.0007,
+        "from_gold": false
+       }
+      ]
+     },
+     {
+      "id": "iq26",
+      "status": "refused",
+      "from_gold": false,
+      "has_gold": true,
+      "top_score": 0.0074,
+      "gold_in_context": false,
+      "relevance": null,
+      "answer": "В найденных фрагментах закона ответа нет.",
+      "raw": "В найденных фрагментах закона ответа нет.",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 801,
+       "completion_tokens": 11,
+       "latency_s": 0.756
+      },
+      "quotes": [
+       {
+        "passage": 1,
+        "text": "1. При передаче продавцом предусмотренных договором товаров в ассортименте, не соответствующем договору, покупатель вправе отказаться от их принятия и оплаты, а если они уже оплачены, потребовать возврата уплаченной денежной суммы.",
+        "score": 0.0489,
+        "from_gold": false
+       },
+       {
+        "passage": 1,
+        "text": "3. При отказе от товаров, ассортимент которых не соответствует условиям договора, или предъявлении требования о замене товаров, не соответствующих условиям договора об ассортименте, покупатель вправе также отказаться от оплаты этих товаров, а если они уже оплачены, потребовать возврата уплаченной суммы.",
+        "score": 0.0204,
+        "from_gold": false
+       }
+      ]
+     },
+     {
+      "id": "iq27",
+      "status": "unverified",
+      "from_gold": false,
+      "has_gold": true,
+      "top_score": 0.0172,
+      "gold_in_context": true,
+      "relevance": 0.0144,
+      "answer": "Не удалось сформировать ответ, полностью подтверждённый текстом закона. Ниже — наиболее подходящий фрагмент.",
+      "raw": "Действие договора найма прекращается по истечении установленного сторонами срока либо наступлении указанного в договоре обстоятельства [2].",
+      "problems": [
+       "ответ не относится к заданному вопросу"
+      ],
+      "usage": {
+       "prompt_tokens": 998,
+       "completion_tokens": 28,
+       "latency_s": 1.039
+      },
+      "quotes": [
+       {
+        "passage": 2,
+        "text": "4. Наниматель вправе выезжать из нанятого жилища на срок до шести месяцев, если иное не предусмотрено договором.",
+        "score": 0.0854,
+        "from_gold": true
+       },
+       {
+        "passage": 2,
+        "text": "При более длительном отсутствии договор сохраняет силу лишь с согласия на это наймодателя.",
+        "score": 0.0351,
+        "from_gold": true
+       }
+      ]
+     },
+     {
+      "id": "iq28",
+      "status": "refused",
+      "from_gold": false,
+      "has_gold": true,
+      "top_score": 0.1067,
+      "gold_in_context": true,
+      "relevance": null,
+      "answer": "В найденных фрагментах закона ответа нет.",
+      "raw": "В найденных фрагментах закона ответа нет.",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 863,
+       "completion_tokens": 11,
+       "latency_s": 0.921
+      },
+      "quotes": [
+       {
+        "passage": 2,
+        "text": "В противном случае они могут быть выселены на основании решения суда.",
+        "score": 0.2344,
+        "from_gold": false
+       },
+       {
+        "passage": 1,
+        "text": "В случае неосвобождения жилища по основаниям, предусмотренным частью первой настоящей статьи, граждане могут быть выселены по решению суда.",
+        "score": 0.2309,
+        "from_gold": true
+       }
+      ]
+     },
+     {
+      "id": "iq29",
+      "status": "answered",
+      "from_gold": true,
+      "has_gold": true,
+      "top_score": 0.8571,
+      "gold_in_context": true,
+      "relevance": 0.2365,
+      "answer": "Граждане Республики Казахстан не могут приватизировать жилище из государственного жилищного фонда, если они имеют иное жилище на праве собственности на территории Республики Казахстан (при этом наличие доли менее пятидесяти процентов в жилище не учитывается), имеют обязательство по договору ипотечного жилищного займа на территории Республики Казахстан, произвели отчуждение жилища, принадлежавшего им на праве собственности, в течение последних пяти лет до момента обращения на приватизацию, либо получили единовременные жилищные выплаты, денежную компенсацию или исполнили обязательства на приобретение жилища в собственность путем использования жилищных выплат [2].",
+      "raw": "Граждане Республики Казахстан не могут приватизировать жилище из государственного жилищного фонда, если они имеют иное жилище на праве собственности на территории Республики Казахстан (при этом наличие доли менее пятидесяти процентов в жилище не учитывается), имеют обязательство по договору ипотечного жилищного займа на территории Республики Казахстан, произвели отчуждение жилища, принадлежавшего им на праве собственности, в течение последних пяти лет до момента обращения на приватизацию, либо получили единовременные жилищные выплаты, денежную компенсацию или исполнили обязательства на приобретение жилища в собственность путем использования жилищных выплат [2].",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 875,
+       "completion_tokens": 136,
+       "latency_s": 0.876
+      },
+      "quotes": []
+     },
+     {
+      "id": "iq30",
+      "status": "unverified",
+      "from_gold": false,
+      "has_gold": true,
+      "top_score": 0.0018,
+      "gold_in_context": true,
+      "relevance": 0.0018,
+      "answer": "Не удалось сформировать ответ, полностью подтверждённый текстом закона. Ниже — наиболее подходящий фрагмент.",
+      "raw": "Лица, обучавшиеся в учебных заведениях и выбывшие из них, должны освободить общежитие государственного жилищного фонда, которое им было предоставлено в связи с учебой, вместе с проживающими с ними членами их семей [1].",
+      "problems": [
+       "ответ не относится к заданному вопросу"
+      ],
+      "usage": {
+       "prompt_tokens": 692,
+       "completion_tokens": 56,
+       "latency_s": 0.973
+      },
+      "quotes": [
+       {
+        "passage": 1,
+        "text": "2. Освобождение общежитий, выселение из них без предоставления другого жилого помещения возможны также по основаниям, предусмотренным статьей 107 настоящего Закона.",
+        "score": 0.0006,
+        "from_gold": true
+       },
+       {
+        "passage": 1,
+        "text": "1. Лица, работавшие по трудовому договору и прекратившие эти трудовые отношения, а также лица, обучавшиеся в учебных заведениях и выбывшие из них, должны освободить общежитие государственного жилищного фонда, которое им было предоставлено в связи с работой или учебой, вместе с проживающими с ними членами их семей.",
+        "score": 0.0004,
+        "from_gold": true
+       }
+      ]
+     },
+     {
+      "id": "iq31",
+      "status": "refused",
+      "from_gold": false,
+      "has_gold": true,
+      "top_score": 0.5242,
+      "gold_in_context": true,
+      "relevance": null,
+      "answer": "В найденных фрагментах закона ответа нет.",
+      "raw": "В найденных фрагментах закона ответа нет.",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 812,
+       "completion_tokens": 11,
+       "latency_s": 0.932
+      },
+      "quotes": [
+       {
+        "passage": 1,
+        "text": "2. Договор займа признается заключенным в надлежащей письменной форме также при наличии облигации, расписки заемщика или иного документа, удостоверяющего передачу ему займодателем определенной суммы или определенного количества вещей.",
+        "score": 0.6475,
+        "from_gold": true
+       },
+       {
+        "passage": 3,
+        "text": "Расписка может быть заменена надписью на долговом документе, возвращенном должнику.",
+        "score": 0.3554,
+        "from_gold": false
+       }
+      ]
+     },
+     {
+      "id": "iq32",
+      "status": "answered",
+      "from_gold": true,
+      "has_gold": true,
+      "top_score": 0.8834,
+      "gold_in_context": true,
+      "relevance": 0.9019,
+      "answer": "Даритель вправе отменить дарение, если одаряемый совершил покушение на его жизнь, жизнь кого-либо из членов его семьи или близких родственников либо умышленно причинил дарителю телесные повреждения [1].",
+      "raw": "Даритель вправе отменить дарение, если одаряемый совершил покушение на его жизнь, жизнь кого-либо из членов его семьи или близких родственников либо умышленно причинил дарителю телесные повреждения [1].",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 823,
+       "completion_tokens": 52,
+       "latency_s": 0.798
+      },
+      "quotes": []
+     },
+     {
+      "id": "iq33",
+      "status": "answered",
+      "from_gold": true,
+      "has_gold": true,
+      "top_score": 0.4388,
+      "gold_in_context": true,
+      "relevance": 0.4095,
+      "answer": "Наследство может быть принято в течение шести месяцев со дня открытия наследства [1].",
+      "raw": "Наследство может быть принято в течение шести месяцев со дня открытия наследства [1].",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 685,
+       "completion_tokens": 18,
+       "latency_s": 0.726
+      },
+      "quotes": []
+     },
+     {
+      "id": "iq34",
+      "status": "answered",
+      "from_gold": true,
+      "has_gold": true,
+      "top_score": 0.9652,
+      "gold_in_context": true,
+      "relevance": 0.9353,
+      "answer": "Доверенность может быть выдана на срок не более трех лет [1].",
+      "raw": "Доверенность может быть выдана на срок не более трех лет [1].",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 735,
+       "completion_tokens": 17,
+       "latency_s": 0.78
+      },
+      "quotes": []
+     },
+     {
+      "id": "iq35",
+      "status": "answered",
+      "from_gold": true,
+      "has_gold": true,
+      "top_score": 0.0339,
+      "gold_in_context": true,
+      "relevance": 0.117,
+      "answer": "Несовершеннолетние в возрасте от четырнадцати до восемнадцати лет вправе самостоятельно распоряжаться своим заработком, стипендией, иными доходами и созданными ими объектами права интеллектуальной собственности, а также совершать мелкие бытовые сделки [2].",
+      "raw": "Несовершеннолетние в возрасте от четырнадцати до восемнадцати лет вправе самостоятельно распоряжаться своим заработком, стипендией, иными доходами и созданными ими объектами права интеллектуальной собственности, а также совершать мелкие бытовые сделки [2].",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 875,
+       "completion_tokens": 59,
+       "latency_s": 0.826
+      },
+      "quotes": []
+     },
+     {
+      "id": "iq36",
+      "status": "refused",
+      "from_gold": false,
+      "has_gold": true,
+      "top_score": 0.3854,
+      "gold_in_context": false,
+      "relevance": null,
+      "answer": "В найденных фрагментах закона ответа нет.",
+      "raw": "В найденных фрагментах закона ответа нет.",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 940,
+       "completion_tokens": 11,
+       "latency_s": 0.886
+      },
+      "quotes": [
+       {
+        "passage": 1,
+        "text": "1. По договору займа одна сторона (займодатель) передает, а в случаях, предусмотренных настоящим Кодексом или договором, обязуется передать в собственность (хозяйственное ведение, оперативное управление) другой стороне (заемщику) деньги или вещи, определенные родовыми признаками, а заемщик обязуется своевременно возвратить займодателю такую же сумму денег или равное количество вещей того же рода и качества.",
+        "score": 0.4039,
+        "from_gold": false
+       },
+       {
+        "passage": 2,
+        "text": "1. Заемщик обязан возвратить предмет займа в порядке и сроки, предусмотренные договором.",
+        "score": 0.311,
+        "from_gold": false
+       }
+      ]
+     },
+     {
+      "id": "iq37",
+      "status": "answered",
+      "from_gold": true,
+      "has_gold": true,
+      "top_score": 0.6583,
+      "gold_in_context": true,
+      "relevance": 0.5043,
+      "answer": "Пособие на рождение выплачивается в следующих размерах: на первого, второго, третьего ребенка – 38,0 месячного расчетного показателя; на четвертого и более ребенка – 63,0 месячного расчетного показателя [1].",
+      "raw": "Пособие на рождение выплачивается в следующих размерах: на первого, второго, третьего ребенка – 38,0 месячного расчетного показателя; на четвертого и более ребенка – 63,0 месячного расчетного показателя [1].",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 600,
+       "completion_tokens": 56,
+       "latency_s": 0.833
+      },
+      "quotes": []
+     },
+     {
+      "id": "iq38",
+      "status": "answered",
+      "from_gold": false,
+      "has_gold": true,
+      "top_score": 0.8872,
+      "gold_in_context": false,
+      "relevance": 0.7424,
+      "answer": "Работодатель производит компенсационные выплаты в связи с потерей работы в размере средней заработной платы за месяц в случае расторжения трудового договора по инициативе работодателя при сокращении численности или штата работников [1].",
+      "raw": "Работодатель производит компенсационные выплаты в связи с потерей работы в размере средней заработной платы за месяц в случае расторжения трудового договора по инициативе работодателя при сокращении численности или штата работников [1].",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 737,
+       "completion_tokens": 50,
+       "latency_s": 0.782
+      },
+      "quotes": []
+     },
+     {
+      "id": "iq39",
+      "status": "refused",
+      "from_gold": false,
+      "has_gold": true,
+      "top_score": 0.0669,
+      "gold_in_context": true,
+      "relevance": null,
+      "answer": "В найденных фрагментах закона ответа нет.",
+      "raw": "В найденных фрагментах закона ответа нет.",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 1041,
+       "completion_tokens": 11,
+       "latency_s": 0.915
+      },
+      "quotes": [
+       {
+        "passage": 3,
+        "text": "7. В зависимости от степени нарушения функций организма, ограничений жизнедеятельности, реабилитационного прогноза и потенциала устанавливаются следующие категории:\n1) лицу при определении инвалидности: до семилетнего возраста – категория \"ребенок с инвалидностью\" на 6 месяцев, 1 год, 2 года, 5 лет или до достижения семилетнего возраста; с семилетнего до восемнадцатилетнего возраста – категории \"ребенок с инвалидностью первой группы\", \"ребенок с инвалидностью второй группы\", \"ребенок с инвалидностью третьей группы\" на 6 месяцев, 1 год, 2 года, 5 лет или до достижения восемнадцатилетнего …",
+        "score": 0.0857,
+        "from_gold": true
+       },
+       {
+        "passage": 2,
+        "text": "110) ребенок с инвалидностью – лицо в возрасте до восемнадцати лет, имеющее нарушение здоровья со стойким расстройством функций организма, обусловленное заболеваниями, увечьями (ранениями, травмами, контузиями), их последствиями, нарушениями, которое приводит к ограничению жизнедеятельности и необходимости его социальной защиты;",
+        "score": 0.0429,
+        "from_gold": false
+       }
+      ]
+     },
+     {
+      "id": "iq40",
+      "status": "refused",
+      "from_gold": false,
+      "has_gold": true,
+      "top_score": 0.0004,
+      "gold_in_context": false,
+      "relevance": null,
+      "answer": "В найденных фрагментах закона ответа нет.",
+      "raw": "В найденных фрагментах закона ответа нет.",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 958,
+       "completion_tokens": 11,
+       "latency_s": 0.687
+      },
+      "quotes": [
+       {
+        "passage": 1,
+        "text": "2. Если лицо, имеющее право получить найденную вещь, или его местопребывание неизвестно, нашедший вещь обязан заявить о находке в органы внутренних дел или местные исполнительные органы столицы, городов республиканского значения, районов, городов областного значения.",
+        "score": 0.0005,
+        "from_gold": false
+       },
+       {
+        "passage": 1,
+        "text": "3. Нашедший вещь вправе хранить ее у себя либо сдать на хранение в органы внутренних дел, местные исполнительные органы столицы, городов республиканского значения, районов, городов областного значения или указанному ими лицу. Скоропортящаяся вещь или вещь, издержки по хранению которой несоизмеримы с ее стоимостью, может быть реализована нашедшим вещь с получением письменных доказательств, удостоверяющих сумму выручки.",
+        "score": 0.0002,
+        "from_gold": false
+       }
+      ]
+     },
+     {
+      "id": "iq41",
+      "status": "refused",
+      "from_gold": false,
+      "has_gold": false,
+      "top_score": 0.0024,
+      "gold_in_context": false,
+      "relevance": null,
+      "answer": "В найденных фрагментах закона ответа нет.",
+      "raw": "В найденных фрагментах закона ответа нет.",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 879,
+       "completion_tokens": 11,
+       "latency_s": 0.819
+      },
+      "quotes": [
+       {
+        "passage": 1,
+        "text": "6. За просрочку выполнения требований потребителя об обмене, возврате товаров надлежащего качества, а также требований потребителя в случае продажи товара ненадлежащего качества продавец (изготовитель), допустивший неисполнение требования потребителя, выплачивает потребителю неустойку (штраф, пеню) в размере не менее одного процента от стоимости товара за каждый день просрочки со дня предъявления претензии до дня удовлетворения требований, если иное не установлено договором, законами Республики Казахстан.",
+        "score": 0.0012,
+        "from_gold": false
+       },
+       {
+        "passage": 1,
+        "text": "Требования потребителя об уплате неустойки (штрафа, пени), предусмотренной договором, законами Республики Казахстан, подлежат удовлетворению продавцом (изготовителем) в добровольном порядке в срок с момента предъявления претензии до момента удовлетворения требований.",
+        "score": 0.0012,
+        "from_gold": false
+       }
+      ]
+     },
+     {
+      "id": "iq42",
+      "status": "refused",
+      "from_gold": false,
+      "has_gold": false,
+      "top_score": 0.019,
+      "gold_in_context": false,
+      "relevance": null,
+      "answer": "В найденных фрагментах закона ответа нет.",
+      "raw": "В найденных фрагментах закона ответа нет.",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 907,
+       "completion_tokens": 11,
+       "latency_s": 0.814
+      },
+      "quotes": [
+       {
+        "passage": 2,
+        "text": "3. Требование покупателя об обмене либо возврате товара подлежит удовлетворению, если товар не был в употреблении, сохранены его потребительские свойства и имеются доказательства приобретения его у данного продавца.",
+        "score": 0.0114,
+        "from_gold": false
+       },
+       {
+        "passage": 1,
+        "text": "3. Местом обмена или возврата товара является место покупки товара, если иное не предусмотрено договором.",
+        "score": 0.0112,
+        "from_gold": false
+       }
+      ]
+     },
+     {
+      "id": "iq43",
+      "status": "refused",
+      "from_gold": false,
+      "has_gold": false,
+      "top_score": 0.0041,
+      "gold_in_context": false,
+      "relevance": null,
+      "answer": "В найденных фрагментах закона ответа нет.",
+      "raw": "В найденных фрагментах закона ответа нет.",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 627,
+       "completion_tokens": 11,
+       "latency_s": 0.552
+      },
+      "quotes": [
+       {
+        "passage": 2,
+        "text": "1. Родители лишаются родительских прав, если они:\n1) уклоняются от выполнения обязанностей родителей, в том числе злостно уклоняются от уплаты алиментов;\n2) отказываются без уважительных причин взять своего ребенка из родильного дома (отделения), из организаций для детей-сирот, детей, оставшихся без попечения родителей, и иных организаций;\n3) злоупотребляют своими родительскими правами;\n4) жестоко обращаются с ребенком, в том числе осуществляют физическое или психическое насилие над ним, покушаются на его половую неприкосновенность;\n5) злоупотребляют азартными играми, пари, спиртными …",
+        "score": 0.0017,
+        "from_gold": false
+       },
+       {
+        "passage": 2,
+        "text": "2. Родители лишаются родительских прав при совершении ими умышленного уголовного правонарушения против жизни или здоровья своего ребенка, супруга либо других членов семьи.",
+        "score": 0.0008,
+        "from_gold": false
+       }
+      ]
+     },
+     {
+      "id": "iq44",
+      "status": "refused",
+      "from_gold": false,
+      "has_gold": false,
+      "top_score": 0.0017,
+      "gold_in_context": false,
+      "relevance": null,
+      "answer": "В найденных фрагментах закона ответа нет.",
+      "raw": "В найденных фрагментах закона ответа нет.",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 1039,
+       "completion_tokens": 11,
+       "latency_s": 0.794
+      },
+      "quotes": [
+       {
+        "passage": 3,
+        "text": "6) дети-сироты и дети, оставшиеся без попечения родителей, не достигшие двадцати девяти лет, потерявшие родителей до совершеннолетия. При призыве таких лиц на воинскую службу возраст продлевается на срок прохождения срочной воинской службы;",
+        "score": 0.0008,
+        "from_gold": false
+       },
+       {
+        "passage": 2,
+        "text": "3) детям, обучающимся в интернатных организациях, кроме находящихся на полном государственном обеспечении, а также обучающимся по очной форме обучения в организациях технического и профессионального, послесреднего, высшего и (или) послевузовского образования Республики Казахстан, после достижения ими восемнадцатилетнего возраста до времени окончания организаций образования (но не более чем до достижения двадцатитрехлетнего возраста).",
+        "score": 0.0004,
+        "from_gold": false
+       }
+      ]
+     },
+     {
+      "id": "iq45",
+      "status": "refused",
+      "from_gold": false,
+      "has_gold": false,
+      "top_score": 0.1268,
+      "gold_in_context": false,
+      "relevance": null,
+      "answer": "В найденных фрагментах закона ответа нет.",
+      "raw": "В найденных фрагментах закона ответа нет.",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 633,
+       "completion_tokens": 11,
+       "latency_s": 1.148
+      },
+      "quotes": [
+       {
+        "passage": 1,
+        "text": "1. Оплачиваемый ежегодный трудовой отпуск работнику за первый и последующие годы работы по соглашению сторон предоставляется в любое время рабочего года.",
+        "score": 0.3982,
+        "from_gold": false
+       },
+       {
+        "passage": 3,
+        "text": "Основной оплачиваемый ежегодный трудовой отпуск работникам предоставляется продолжительностью двадцать четыре календарных дня, если большее количество дней не предусмотрено настоящим Кодексом, иными нормативными правовыми актами Республики Казахстан, трудовым, коллективным договорами и актами работодателя.",
+        "score": 0.1757,
+        "from_gold": false
+       }
+      ]
+     },
+     {
+      "id": "iq46",
+      "status": "refused",
+      "from_gold": false,
+      "has_gold": false,
+      "top_score": 0.0054,
+      "gold_in_context": false,
+      "relevance": null,
+      "answer": "В найденных фрагментах закона ответа нет.",
+      "raw": "В найденных фрагментах закона ответа нет.",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 1017,
+       "completion_tokens": 11,
+       "latency_s": 0.786
+      },
+      "quotes": [
+       {
+        "passage": 1,
+        "text": "2. Права собственников жилища на земельный участок, закрепленный за жилым домом (жилым зданием), определяются земельным законодательством Республики Казахстан.",
+        "score": 0.0061,
+        "from_gold": false
+       },
+       {
+        "passage": 1,
+        "text": "1. Продажа, дарение, переход по наследству, реализация залога жилого дома, а также недостроенного жилого дома, влекут за собой переход права собственности (землепользования) на земельный участок к новому собственнику жилого дома в таком же объеме правомочий, каким обладал прежний собственник жилого дома.",
+        "score": 0.0036,
+        "from_gold": false
+       }
+      ]
+     },
+     {
+      "id": "iq47",
+      "status": "refused",
+      "from_gold": false,
+      "has_gold": false,
+      "top_score": 0.0021,
+      "gold_in_context": false,
+      "relevance": null,
+      "answer": "В найденных фрагментах закона ответа нет.",
+      "raw": "В найденных фрагментах закона ответа нет.",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 965,
+       "completion_tokens": 11,
+       "latency_s": 0.679
+      },
+      "quotes": [
+       {
+        "passage": 1,
+        "text": "2. Возврату не подлежат:\n1) суммы социальных отчислений и пени, подлежащие обязательной уплате в Фонд;\n2) суммы излишне (ошибочно) уплаченных социальных отчислений, исчисленные за период, который был учтен для назначения социальной выплаты, за исключением сумм излишне (ошибочно) уплаченных социальных отчислений, не учтенных при исчислении размеров социальных выплат в соответствии с пунктом 4 статьи 78, пунктом",
+        "score": 0.0076,
+        "from_gold": false
+       },
+       {
+        "passage": 2,
+        "text": "6-1. Правила настоящей статьи не распространяются на вклады, являющиеся предметом залога, вклады, возврат которых ограничен требованиями Закона Республики Казахстан \"О жилищных отношениях\", а также на вклады, накопленные за счет использования выплат целевых накоплений из единого накопительного пенсионного фонда в целях улучшения жилищных условий и (или) оплаты образования, за исключением возврата их в случаях, предусмотренных законодательством Республики Казахстан.",
+        "score": 0.004,
+        "from_gold": false
+       }
+      ]
+     },
+     {
+      "id": "iq48",
+      "status": "refused",
+      "from_gold": false,
+      "has_gold": false,
+      "top_score": 0.0006,
+      "gold_in_context": false,
+      "relevance": null,
+      "answer": "В найденных фрагментах закона ответа нет.",
+      "raw": "В найденных фрагментах закона ответа нет.",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 706,
+       "completion_tokens": 11,
+       "latency_s": 0.676
+      },
+      "quotes": [
+       {
+        "passage": 1,
+        "text": "2. Государственная регистрация индивидуальных предпринимателей заключается в постановке на учет в качестве индивидуального предпринимателя.",
+        "score": 0.001,
+        "from_gold": false
+       },
+       {
+        "passage": 1,
+        "text": "1. Граждане вправе заниматься предпринимательской деятельностью без образования юридического лица, за исключением случаев, предусмотренных настоящим Кодексом и иными законами.",
+        "score": 0.0006,
+        "from_gold": false
+       }
+      ]
+     },
+     {
+      "id": "iq49",
+      "status": "refused",
+      "from_gold": false,
+      "has_gold": false,
+      "top_score": 0.0042,
+      "gold_in_context": false,
+      "relevance": null,
+      "answer": "В найденных фрагментах закона ответа нет.",
+      "raw": "В найденных фрагментах закона ответа нет.",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 1110,
+       "completion_tokens": 11,
+       "latency_s": 0.7
+      },
+      "quotes": [
+       {
+        "passage": 3,
+        "text": "Указанный срок продлевается на время, прошедшее со дня подачи заявки на выдачу патента на изобретение до дня получения первого разрешения на применение изобретения за вычетом пяти лет;",
+        "score": 0.0077,
+        "from_gold": false
+       },
+       {
+        "passage": 3,
+        "text": "3) патент на промышленный образец – в течение десяти лет. Срок действия патента может быть продлен каждый раз экспертной организацией по ходатайству патентообладателя на пять лет.",
+        "score": 0.0027,
+        "from_gold": false
+       }
+      ]
+     },
+     {
+      "id": "iq50",
+      "status": "refused",
+      "from_gold": false,
+      "has_gold": false,
+      "top_score": 0.0485,
+      "gold_in_context": false,
+      "relevance": null,
+      "answer": "В найденных фрагментах закона ответа нет.",
+      "raw": "В найденных фрагментах закона ответа нет.",
+      "problems": [],
+      "usage": {
+       "prompt_tokens": 1039,
+       "completion_tokens": 11,
+       "latency_s": 0.81
+      },
+      "quotes": [
+       {
+        "passage": 1,
+        "text": "Иностранец, временно пребывающий в Республике Казахстан предъявляет документ, выданный органом внутренних дел Республики Казахстан, разрешающий временное проживание в Республике Казахстан; лицо без гражданства, постоянно проживающее в Республике Казахстан, предъявляет удостоверение лица без гражданства с отметкой органов внутренних дел Республики Казахстан о регистрации по месту жительства. Лицо без гражданства, временно пребывающее в Республике Казахстан, предъявляет документ, удостоверяющий его личность, выданный компетентными органами страны его проживания и зарегистрированный в …",
+        "score": 0.0492,
+        "from_gold": false
+       },
+       {
+        "passage": 3,
+        "text": "4) с иностранными гражданами и лицами без гражданства, временно пребывающими на территории Республики Казахстан, до получения работодателем разрешения местного исполнительного органа на привлечение иностранной рабочей силы либо до получения иностранным работником справки о соответствии квалификации для самостоятельного трудоустройства или разрешения трудовому иммигранту, выданных в порядке, определяемом уполномоченным органом по вопросам миграции населения, за исключением иностранных граждан и лиц без гражданства, включенных в перечень лиц, определяемый Правительством Республики Казахстан, …",
+        "score": 0.0316,
+        "from_gold": false
+       }
+      ]
+     }
+    ]
+   }
+  }
+ }
+}
