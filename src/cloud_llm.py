@@ -48,6 +48,26 @@ GEMINI_PRICES: Dict[str, List[Tuple[Optional[str], float, float]]] = {
 # Временные ошибки, после которых запрос повторяется: лимит запросов, перегрузка и сбои сервера
 RETRY_CODES = {429, 500, 502, 503, 504}
 
+# Запросов в день на бесплатном уровне (AI Studio → Rate Limit, проект пользователя, 01.12.2026). Google считает
+# и неудачные попытки (503, таймаут), поэтому клиент считает каждую попытку сам и останавливается на DAILY_SHARE
+# лимита: запас на запросы из чата AI Studio и на расхождение счётчиков. GEMINI_DAILY_BUDGET в .env — свой предел.
+GEMINI_RPD = {"gemini-3.5-flash-lite": 500, "gemini-3.1-flash-lite": 500, "gemini-3.8-flash": 20, "gemini-3.6-flash": 20}
+DAILY_SHARE = 0.9
+# Счётчик попыток по дням (сутки Google — по тихоокеанскому времени); папка кэша в .gitignore
+USAGE_FILE = Path(__file__).resolve().parent.parent / "data" / "adilet" / "cache" / "gemini_requests.json"
+
+
+def pacific_day() -> str:
+    """Текущие сутки квот Gemini API: дневной лимит сбрасывается в полночь по тихоокеанскому времени."""
+    from datetime import datetime, timedelta, timezone
+
+    try:
+        from zoneinfo import ZoneInfo
+
+        return datetime.now(ZoneInfo("America/Los_Angeles")).date().isoformat()
+    except Exception:  # нет базы часовых поясов (Windows без tzdata) — зимнее время UTC−8
+        return datetime.now(timezone(timedelta(hours=-8))).date().isoformat()
+
 
 class CloudLLMError(RuntimeError):
     """Облачная модель недоступна: нет ключа, ключ неверный, лимит исчерпан и т. п."""
@@ -157,6 +177,10 @@ class GeminiClient:
         self.retries = retries
         interval = min_interval_s if min_interval_s is not None else os.environ.get("GEMINI_MIN_INTERVAL_S", "1")
         self.min_interval_s = float(interval)
+        budget = os.environ.get("GEMINI_DAILY_BUDGET")
+        rpd = GEMINI_RPD.get(re.sub(r"-\d{3}$", "", self.model))
+        # Предел попыток в сутки: свой из .env или 90 % дневного лимита; None — лимит модели неизвестен, не считаем
+        self.daily_budget = int(budget) if budget else (int(rpd * DAILY_SHARE) if rpd else None)
         self._last_request = 0.0
         self.cache_path = Path(cache_path) if cache_path else None
         self._cache: Dict[str, Dict[str, Any]] = {}
@@ -193,6 +217,32 @@ class GeminiClient:
             },
         }
 
+    def requests_today(self) -> int:
+        """Сколько попыток к этой модели клиент уже сделал за текущие сутки квот (по счётчику USAGE_FILE)."""
+        try:
+            usage = json.loads(USAGE_FILE.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            return 0
+        return int(usage.get(pacific_day(), {}).get(self.model, 0))
+
+    def _count_attempt(self) -> None:
+        """Перед каждой попыткой: остановиться на дневном пределе, иначе прибавить 1 к счётчику."""
+        day = pacific_day()
+        try:
+            usage = json.loads(USAGE_FILE.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            usage = {}
+        used = int(usage.get(day, {}).get(self.model, 0))
+        if self.daily_budget is not None and used >= self.daily_budget:
+            raise CloudLLMError(
+                f"Gemini ({self.model}): сегодня уже {used} попыток — это предел {self.daily_budget} "
+                f"({int(DAILY_SHARE * 100)} % дневного лимита бесплатного уровня), дальше не иду. Полученные ответы в кэше: "
+                "запустите ту же команду после сброса лимита (13:00 по Астане, летом 12:00) — продолжит с места."
+            )
+        usage.setdefault(day, {})[self.model] = used + 1
+        USAGE_FILE.parent.mkdir(parents=True, exist_ok=True)
+        USAGE_FILE.write_text(json.dumps(usage, ensure_ascii=False, indent=1), encoding="utf-8")
+
     def _post(self, body: Dict[str, Any]) -> Dict[str, Any]:
         request = urllib.request.Request(
             f"{self.endpoint}/models/{self.model}:generateContent",
@@ -203,6 +253,7 @@ class GeminiClient:
             wait = self.min_interval_s - (time.time() - self._last_request)
             if wait > 0:
                 time.sleep(wait)
+            self._count_attempt()
             self._last_request = time.time()
             try:
                 with urllib.request.urlopen(request, timeout=self.timeout) as response:

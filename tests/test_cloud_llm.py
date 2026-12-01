@@ -47,7 +47,8 @@ def no_env(monkeypatch, tmp_path):
     """Без настоящего .env и переменных Gemini из окружения."""
     monkeypatch.setattr(cloud, "ENV_FILE", tmp_path / "нет.env")
     monkeypatch.setattr(cloud.load_env_file, "__defaults__", (tmp_path / "нет.env", "GEMINI_"))
-    for name in ("GEMINI_API_KEY", "GEMINI_MODEL", "GEMINI_THINKING_LEVEL", "GEMINI_MIN_INTERVAL_S"):
+    monkeypatch.setattr(cloud, "USAGE_FILE", tmp_path / "gemini_requests.json")
+    for name in ("GEMINI_API_KEY", "GEMINI_MODEL", "GEMINI_THINKING_LEVEL", "GEMINI_MIN_INTERVAL_S", "GEMINI_DAILY_BUDGET"):
         monkeypatch.delenv(name, raising=False)
     monkeypatch.setattr(cloud.time, "sleep", lambda s: None)
 
@@ -138,6 +139,28 @@ def test_daily_quota_stops_without_retries(no_env, monkeypatch):
     with pytest.raises(CloudLLMError, match="дневной лимит"):
         GeminiClient(api_key=KEY, min_interval_s=0).chat(MESSAGES)
     assert len(calls) == 1
+
+
+def test_daily_budget_counts_every_attempt_and_stops(no_env, monkeypatch):
+    monkeypatch.setenv("GEMINI_DAILY_BUDGET", "3")
+    busy = http_error(503, {"error": {"status": "UNAVAILABLE"}})
+    calls = fake_urlopen(monkeypatch, busy, RESPONSE, RESPONSE)
+    client = GeminiClient(api_key=KEY, min_interval_s=0)
+    client.chat(MESSAGES)                       # 2 попытки: 503 и успех — обе считаются
+    assert client.requests_today() == 2
+    client.chat(MESSAGES + [{"role": "user", "content": "ещё"}])
+    assert client.requests_today() == 3
+    with pytest.raises(CloudLLMError, match="предел 3"):
+        client.chat(MESSAGES + [{"role": "user", "content": "и ещё"}])
+    assert len(calls) == 3                      # четвёртой попытки к API не было
+    # Ответ из кэша предел не тратит
+    assert client.chat(MESSAGES)["cached"] is True
+
+
+def test_default_budget_is_share_of_free_limit(no_env):
+    assert GeminiClient("gemini-3.5-flash-lite").daily_budget == 450
+    assert GeminiClient("gemini-3.8-flash").daily_budget == 18
+    assert GeminiClient("gemini-unknown").daily_budget is None
 
 
 def test_bad_key_error_has_no_key_and_no_retry(no_env, monkeypatch):
