@@ -129,6 +129,17 @@ def test_retry_on_rate_limit_uses_server_delay(no_env, monkeypatch):
     assert 17.0 in waits and 10.0 in waits  # пауза из RetryInfo, затем 5 · 2¹
 
 
+def test_daily_quota_stops_without_retries(no_env, monkeypatch):
+    daily = http_error(429, {"error": {"code": 429, "status": "RESOURCE_EXHAUSTED", "message": "Quota exceeded", "details": [
+        {"@type": "type.googleapis.com/google.rpc.QuotaFailure",
+         "violations": [{"quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier"}]},
+        {"@type": "type.googleapis.com/google.rpc.RetryInfo", "retryDelay": "40s"}]}})
+    calls = fake_urlopen(monkeypatch, daily)
+    with pytest.raises(CloudLLMError, match="дневной лимит"):
+        GeminiClient(api_key=KEY, min_interval_s=0).chat(MESSAGES)
+    assert len(calls) == 1
+
+
 def test_bad_key_error_has_no_key_and_no_retry(no_env, monkeypatch):
     calls = fake_urlopen(monkeypatch, http_error(400, {"error": {"code": 400, "status": "INVALID_ARGUMENT",
                                                                  "message": "API key not valid."}}))

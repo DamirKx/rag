@@ -102,18 +102,22 @@ def to_gemini(messages: Sequence[Dict[str, str]]) -> Dict[str, Any]:
     return body
 
 
-def _error_message(code: int, detail: str) -> Tuple[str, Optional[float]]:
-    """Текст ошибки из ответа API и пауза из RetryInfo (retryDelay «30s»), если она есть."""
+def _error_message(code: int, detail: str) -> Tuple[str, Optional[float], bool]:
+    """Текст ошибки из ответа API, пауза из RetryInfo (retryDelay «30s») и признак исчерпанного ДНЕВНОГО лимита
+    (QuotaFailure с quotaId «…PerDay…»): его повторы через минуту не помогут."""
     try:
         error = json.loads(detail).get("error", {})
     except (json.JSONDecodeError, AttributeError):
-        return f"HTTP {code}: {detail[:300]}", None
-    delay = None
+        return f"HTTP {code}: {detail[:300]}", None, False
+    delay, daily = None, False
     for item in error.get("details", []) or []:
         match = re.fullmatch(r"([\d.]+)s", str(item.get("retryDelay", "")))
         if match:
             delay = float(match.group(1))
-    return f"HTTP {code} {error.get('status', '')}: {error.get('message', '')}".strip(), delay
+        for violation in item.get("violations", []) or []:
+            if "perday" in str(violation.get("quotaId", "")).lower():
+                daily = True
+    return f"HTTP {code} {error.get('status', '')}: {error.get('message', '')}".strip(), delay, daily
 
 
 class GeminiClient:
@@ -203,7 +207,13 @@ class GeminiClient:
                 with urllib.request.urlopen(request, timeout=self.timeout) as response:
                     return json.loads(response.read().decode("utf-8"))
             except urllib.error.HTTPError as e:
-                message, delay = _error_message(e.code, e.read().decode("utf-8", errors="replace"))
+                message, delay, daily = _error_message(e.code, e.read().decode("utf-8", errors="replace"))
+                if daily:
+                    raise CloudLLMError(
+                        f"Gemini ({self.model}): исчерпан дневной лимит запросов бесплатного уровня ({message}). "
+                        "Полученные ответы сохранены в кэше: запустите ту же команду после сброса лимита "
+                        "(полночь по тихоокеанскому времени — 13:00 по Астане, летом 12:00), уже полученные ответы повторно не запрашиваются."
+                    ) from None
                 if e.code not in RETRY_CODES or attempt == self.retries:
                     raise CloudLLMError(f"Gemini ({self.model}): {message}") from None
             except (urllib.error.URLError, ConnectionError, TimeoutError) as e:
