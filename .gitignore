@@ -135,3 +135,7 @@ hf_cache/
 # Сборка курсовой (coursework/build_docx.py)
 coursework/**/kursovaya.docx
 coursework/**/kursovaya.pdf
+
+# Markdown-файлы (отчёты, планы, текст курсовой) в репозиторий не попадают — только README.md в корне
+*.md
+!/README.md
