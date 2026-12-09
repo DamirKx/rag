@@ -14,6 +14,7 @@
 Запуск (видеокарта не нужна):
     python eval_gate_cv.py                                        # data/laws/colloquial_eval_100.json
     python eval_gate_cv.py --result data/laws/colloquial_eval.json
+    python eval_gate_cv.py --cloud gemini-3.5-flash-lite          # облачная модель: подбор на 50 + 59, проверка на 100
 """
 
 import json
@@ -77,5 +78,43 @@ def main() -> None:
     print(f"\nПорог по всему набору: {fit_threshold(records):.3f}")
 
 
+DEV_RESULTS = (Path("data/laws/colloquial_eval_50.json"), Path("data/laws/colloquial_eval.json"))
+TEST_RESULT = Path("data/laws/colloquial_eval_100.json")
+
+
+def cloud_main(model: str) -> None:
+    """Порог для облачной модели ответа (диплом): подбор на отладочных наборах (50 + 59), проверка на наборе 100.
+
+    Порог 0,6 веб-демо подобран под Qwen2.5-3B; сильная модель сама отказывается, когда в статье нет ответа, поэтому
+    ей может подойти порог ниже. Записи — ответы без порога (answers_cloud_no_gate → model); на наборе 100 порог
+    только проверяется, не подбирается.
+    """
+    def records(path: Path) -> List[Dict[str, Any]]:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        try:
+            return data["answers_cloud_no_gate"][model][VARIANT]["records"]
+        except KeyError:
+            sys.exit(f"{path}: нет ответов {model} без порога — eval_laws_colloquial.py --answers --llm {model} --frozen --no-gate")
+
+    dev = [r for p in DEV_RESULTS for r in records(p)]
+    test = records(TEST_RESULT)
+    t = fit_threshold(dev)
+    print(f"{model}: подбор на отладочных ({len(dev)} вопросов), проверка на наборе 100\n")
+    print(f"{'набор':12s} {'порог':>6s} {'показано':>9s} {'по эталону':>11s} {'вне корпуса':>12s}")
+    for name, rs in (("отладочные", dev), ("набор 100", test)):
+        inside = [r for r in rs if r["has_gold"]]
+        outside = [r for r in rs if not r["has_gold"]]
+        for th in sorted(set(THRESHOLDS) | {t}):
+            s, g = shown_at(th, inside)
+            mark = " ← подобран на отладочных" if th == t else (" ← веб-демо (Qwen)" if th == 0.6 else "")
+            print(f"{name:12s} {th:6.3f} {s:5d}/{len(inside):<3d} {g:11d} {shown_at(th, outside)[0]:7d}/{len(outside):<4d}{mark}")
+        print()
+    print(f"Порог для {model}: {t:.3f} (правило 7.15: не больше 5 % хороших ответов ниже порога, "
+          "выше оценки любого показанного ответа вне корпуса).")
+
+
 if __name__ == "__main__":
-    main()
+    if "--cloud" in sys.argv:
+        cloud_main(sys.argv[sys.argv.index("--cloud") + 1])
+    else:
+        main()

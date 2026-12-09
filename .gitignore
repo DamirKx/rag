@@ -96,6 +96,17 @@ Desktop.ini
 # Streamlit: локальные секреты
 .streamlit/secrets.toml
 
+# Ключи и учётные данные (Gemini / Google Cloud и прочие): ключ Gemini — только в .env
+*.pem
+*.key
+*.p12
+credentials*.json
+client_secret*.json
+service-account*.json
+*-service-account.json
+application_default_credentials.json
+.gcloud/
+
 # Временные файлы Word / Excel (появляются, пока документ открыт)
 ~$*
 
@@ -124,3 +135,7 @@ hf_cache/
 # Сборка курсовой (coursework/build_docx.py)
 coursework/**/kursovaya.docx
 coursework/**/kursovaya.pdf
+
+# Markdown-файлы (отчёты, планы, текст курсовой) в репозиторий не попадают — только README.md в корне
+*.md
+!/README.md

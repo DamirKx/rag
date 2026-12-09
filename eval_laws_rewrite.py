@@ -14,6 +14,11 @@
     python eval_laws_rewrite.py             # только поиск (Ollama не нужна) → data/laws/rewrite_eval.json
 Ответы LLM кэшируются (data/laws/rewrite_cache.jsonl): повторный --rewrite модель не вызывает.
 
+Облачная модель (диплом, этап 2; ключ в .env, см. src/cloud_llm.py) — те же подсказка и правило выбора, свои файлы
+rewrites_<модель>.json, rewrite_cache_<модель>.jsonl, rewrite_eval_<модель>.json:
+    python eval_laws_rewrite.py --rewrite --llm gemini-3.5-flash-lite   # 209 запросов, видеокарта не нужна
+    python eval_laws_rewrite.py --llm gemini-3.5-flash-lite             # поиск по переписанным
+
 Варианты (реранкер bge, пул 20; «вопрос» — исходный вопрос со словарём, как в веб-демо; «переписанный» — без словаря):
 - «сейчас» — кандидаты и реранкер по вопросу;
 - «П1»     — кандидаты и реранкер по переписанному;
@@ -47,6 +52,14 @@ from eval_laws_rerankers import CONTEXT, DEV, SETS, TEST, WEB_GATE, gate_above, 
 REWRITES = Path("data/laws/rewrites.json")
 CACHE = Path("data/laws/rewrite_cache.jsonl")
 RESULT = Path("data/laws/rewrite_eval.json")
+# --llm gemini-…: переписывает облачная модель (src/cloud_llm.py, ключ в .env; диплом, этап 2) — свои файлы
+# переписанных вопросов, кэша и результата, прежние (Qwen2.5-3B) не меняются
+LLM = sys.argv[sys.argv.index("--llm") + 1] if "--llm" in sys.argv else None
+if LLM:
+    _slug = re.sub(r"[^\w.-]", "_", LLM)
+    REWRITES = Path(f"data/laws/rewrites_{_slug}.json")
+    CACHE = Path(f"data/laws/rewrite_cache_{_slug}.jsonl")
+    RESULT = Path(f"data/laws/rewrite_eval_{_slug}.json")
 VARIANTS = ["сейчас", "П1", "П2", "П3", "П4"]
 MAX_LEN = 400  # длиннее — значит, модель начала отвечать; берём исходный вопрос
 CJK = re.compile(r"[　-〿㐀-䶿一-鿿＀-￯]")
@@ -102,9 +115,16 @@ def unload(client) -> None:
 
 
 def rewrite_stage() -> None:
+    from src.cloud_llm import CloudLLMError, GeminiClient, is_cloud_model
     from src.generation import DEFAULT_LLM, OllamaClient, OllamaError
 
-    client = OllamaClient(model=DEFAULT_LLM, temperature=0.0, num_ctx=2048, num_predict=120, cache_path=str(CACHE))
+    cloud = is_cloud_model(LLM)
+    if LLM and not cloud:
+        sys.exit(f"--llm {LLM}: поддерживаются облачные модели gemini-…; локальная — без --llm ({DEFAULT_LLM})")
+    if cloud:
+        client = GeminiClient(LLM, cache_path=str(CACHE))
+    else:
+        client = OllamaClient(model=DEFAULT_LLM, temperature=0.0, num_ctx=2048, num_predict=120, cache_path=str(CACHE))
     out: Dict[str, Dict[str, Any]] = {}
     t0 = time.perf_counter()
     fallback = 0
@@ -112,6 +132,10 @@ def rewrite_stage() -> None:
         for q in json.loads(path.read_text(encoding="utf-8"))["questions"]:
             try:
                 r = client.chat(messages(q["question"]))
+            except CloudLLMError as e:
+                # Лимит или недоступность облачной модели: не подставлять исходный вопрос молча, а остановиться;
+                # полученные ответы уже в кэше — повторный запуск продолжит с этого вопроса
+                sys.exit(f"{q['id']}: {e}\nПереписано до остановки: {len(out)}; файл {REWRITES} не записан.")
             except OllamaError as e:  # например, «token repeat limit reached» — модель зациклилась
                 r = {"text": f"ОШИБКА: {e}", "latency_s": 0.0, "cached": False}
                 r["text_clean"] = q["question"]
@@ -120,8 +144,9 @@ def rewrite_stage() -> None:
             out[q["id"]] = {"question": q["question"], "rewrite": text, "raw": r["text"], "latency_s": r["latency_s"],
                             "cached": r["cached"]}
             print(f"{q['id']:6s} {q['question']}\n       → {text}", flush=True)
-    unload(client)
-    REWRITES.write_text(json.dumps({"date": time.strftime("%Y-%m-%d %H:%M"), "model": DEFAULT_LLM, "system": SYSTEM,
+    if not cloud:
+        unload(client)
+    REWRITES.write_text(json.dumps({"date": time.strftime("%Y-%m-%d %H:%M"), "model": client.model, "system": SYSTEM,
                                     "examples": EXAMPLES, "rewrites": out}, ensure_ascii=False, indent=1), encoding="utf-8")
     lat = [v["latency_s"] for v in out.values() if not v["cached"]]
     print(f"\nПереписано {len(out)} вопросов за {time.perf_counter() - t0:.0f} с"
@@ -141,7 +166,7 @@ def search_stage() -> None:
     from src.reranker import DEFAULT_RERANKER, CrossEncoderReranker
 
     if not REWRITES.exists():
-        sys.exit(f"Нет {REWRITES}: сначала python eval_laws_rewrite.py --rewrite (нужна Ollama)")
+        sys.exit(f"Нет {REWRITES}: сначала python eval_laws_rewrite.py --rewrite" + (f" --llm {LLM}" if LLM else " (нужна Ollama)"))
     rewrites = json.loads(REWRITES.read_text(encoding="utf-8"))["rewrites"]
     device = "cuda" if torch.cuda.is_available() else "cpu"
     corpus = build_chunk_corpus(load_laws(), {})

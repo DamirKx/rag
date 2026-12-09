@@ -32,6 +32,14 @@ MRR@10. Правильный ответ — любая из статей gold в
 поиска (вектор вопроса, FAISS, BM25, RRF, реранкер) и ответа; в метаданных — эталонные статьи и их чанки, чтобы по
 трассе видеть, на каком этапе теряется правильная статья. Файл результата только читается (нужны gates), не пишется:
     python eval_laws_colloquial.py --answers --langfuse --frozen --questions data/laws/colloquial_questions_100.json --result data/laws/colloquial_eval_100.json
+
+Облачная модель ответа (диплом, сравнение с облачными LLM; ключ и модель — в .env, см. src/cloud_llm.py): выбранные
+настройки веб-демо с порогами из data/laws/colloquial_eval.json, меняется только модель ответа. Результат — ключ
+answers_cloud (или answers_cloud_no_gate) → имя модели; прежние ответы и настройки веб-демо не меняются:
+    python -m src.cloud_llm                                   # проверка ключа одним запросом
+    python eval_laws_colloquial.py --answers --llm gemini-3.8-flash --frozen --questions data/laws/colloquial_questions_100.json --result data/laws/colloquial_eval_100.json
+    python eval_laws_colloquial.py --answers --llm gemini-3.8-flash --frozen --no-gate --questions ... --result ...
+    python eval_laws_colloquial.py --answers --llm gemini-3.8-flash --frozen     # 59 прежних вопросов
 """
 
 import gc
@@ -53,6 +61,7 @@ import numpy as np
 
 from ask import LegalSearchEngine, default_model, load_bm25_params, load_hybrid_params, load_rerank_pool
 from run_adilet_eval import model_cache_name
+from src.cloud_llm import is_cloud_model
 from src.corpus import CHUNK_OVERLAP, CHUNK_SIZE, LAWS_INDEX_HEADING, build_chunk_corpus, search_texts
 from src.embeddings import EmbeddingModel
 from src.generation import load_generation_params
@@ -219,13 +228,15 @@ def answers_stage(results: Dict[str, Any], llm: Optional[str] = None, only: Opti
     исходный вопрос), порог уверенности поиска и порог соответствия ответа вопросу — по правилу eval_generation.py:
     каждый отбраковывает не больше 5% хороших случаев.
 
-    llm — модель Ollama (по умолчанию DEFAULT_LLM), only — какие варианты настроек прогнать (по умолчанию все).
+    llm — модель Ollama или облачная «gemini-…» (по умолчанию DEFAULT_LLM), only — какие варианты настроек прогнать
+    (по умолчанию все).
     """
     import torch
     from ask import build_passages
     from eval_generation import threshold_for
+    from src.cloud_llm import gemini_price
     from src.generation import (
-        DEFAULT_LLM, STATUS_ANSWERED, STATUS_UNVERIFIED, GroundedAnswerer, OllamaClient, best_quotes, focus_passages,
+        DEFAULT_LLM, STATUS_ANSWERED, STATUS_UNVERIFIED, GroundedAnswerer, best_quotes, focus_passages, make_llm_client,
         reranker_relevance,
     )
     from src.nli import load_entailment_scorer
@@ -244,8 +255,9 @@ def answers_stage(results: Dict[str, Any], llm: Optional[str] = None, only: Opti
         new_gate, frozen_relevance = frozen["min_retrieval_score"], frozen["min_answer_relevance"]
         print(f"Пороги из {FROZEN_SETTINGS}: уверенность поиска {new_gate}, соответствие вопросу {frozen_relevance}")
     llm = llm or DEFAULT_LLM
-    # Имя файла кэша из имени модели: «qwen2.5:3b» → llm_qwen2.5_3b.jsonl, «hf.co/автор/модель:Q4_K_M» — без «/»
-    client = OllamaClient(llm, retries=3, cache_path=f"{CACHE_DIR}/llm_{re.sub(r'[^\w.-]', '_', llm)}.jsonl")
+    # Имя файла кэша из имени модели: «qwen2.5:3b» → llm_qwen2.5_3b.jsonl, «hf.co/автор/модель:Q4_K_M» — без «/»;
+    # «gemini-…» — облачная модель (src/cloud_llm.py, ключ в .env)
+    client = make_llm_client(llm, retries=3, cache_path=f"{CACHE_DIR}/llm_{re.sub(r'[^\w.-]', '_', llm)}.jsonl")
     entailment = load_entailment_scorer(adilet["min_entailment"])
     configs = {
         "как сейчас": {"reranker": default_reranker(LANG), "dictionary": False,
@@ -337,6 +349,9 @@ def answers_stage(results: Dict[str, Any], llm: Optional[str] = None, only: Opti
                             "gold_in_context": gold_in(passages, gold, by_id),
                             "relevance": answer.checks.get("answer_relevance"), "answer": answer.text, "raw": answer.raw,
                             "problems": list(answer.checks.get("problems", [])),
+                            # Токены и время всех запросов к модели по вопросу (с повторами); пусто — модель не вызывалась
+                            "usage": {k: answer.usage.get(k) for k in ("prompt_tokens", "completion_tokens", "latency_s")
+                                      if answer.usage.get(k) is not None},
                             "quotes": [{**x, "from_gold": quote_from_gold(x, passages, gold, by_id)} for x in answer.quotes]})
             if answer.status == STATUS_ANSWERED:
                 # Цитата на случай, если ответ отклонит порог соответствия вопросу, подобранный ниже (в веб-демо он известен заранее)
@@ -368,7 +383,15 @@ def answers_stage(results: Dict[str, Any], llm: Optional[str] = None, only: Opti
                        "first_from_gold": sum(bool(r.get("quotes")) and r["quotes"][0]["from_gold"] for r in inside),
                        "any_from_gold": sum(any(x["from_gold"] for x in r.get("quotes", [])) for r in inside),
                        "outside": sum(bool(r.get("quotes")) for r in outside)},
+            # Все вопросы набора: сколько раз вызывалась модель, токены и время (из кэша время — первого прогона)
+            "llm_usage": {"questions_with_llm": sum(bool(r["usage"]) for r in records),
+                          **{k: round(sum(r["usage"].get(k) or 0 for r in records), 3)
+                             for k in ("prompt_tokens", "completion_tokens", "latency_s")}},
         }
+        price = gemini_price(client.model) if is_cloud_model(client.model) else None
+        if price:
+            usage = summary["llm_usage"]
+            usage["cost_usd_paid_tier"] = round((usage["prompt_tokens"] * price[0] + usage["completion_tokens"] * price[1]) / 1e6, 4)
         out[label] = {"params": {k: v for k, v in cfg.items()}, "summary": summary, "records": records}
         del reranker, relevance_model
         engine.reranker = None
@@ -460,6 +483,18 @@ def main() -> None:
         answers_stage(json.loads(RESULT.read_text(encoding="utf-8")), only=[CHOSEN])
         client.flush()
         print(f"\nТрассы отправлены в Langfuse: сессия «{TRACE_SESSION}», тег {QUESTIONS.stem}. Файл {RESULT} не изменён.")
+        return
+    if "--answers" in sys.argv and "--llm" in sys.argv and is_cloud_model(sys.argv[sys.argv.index("--llm") + 1]):
+        # Облачная модель ответа на выбранных настройках веб-демо (CHOSEN) с порогами веб-демо — для сравнения с Qwen
+        if not FROZEN:
+            raise SystemExit("облачная модель: нужен --frozen (пороги веб-демо, а не подобранные на этих вопросах)")
+        llm = sys.argv[sys.argv.index("--llm") + 1]
+        results = json.loads(RESULT.read_text(encoding="utf-8"))
+        out = answers_stage(results, llm, only=[CHOSEN])
+        out[CHOSEN]["params"]["llm"] = llm
+        key = "answers_cloud_no_gate" if "--no-gate" in sys.argv else "answers_cloud"
+        results.setdefault(key, {})[llm] = out
+        RESULT.write_text(json.dumps(results, ensure_ascii=False, indent=1), encoding="utf-8")
         return
     if "--answers" in sys.argv and "--llm" in sys.argv:
         # Другая модель ответа — на выбранных настройках; настройки веб-демо (params) не меняются
