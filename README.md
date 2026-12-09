@@ -143,10 +143,13 @@ python -m venv .venv
 .venv\Scripts\activate          # Windows; Linux / macOS: source .venv/bin/activate
 pip install -r requirements.txt
 python prepare_adilet_data.py --lang all --test-size 200
+python prepare_laws.py
 ```
 
 `prepare_adilet_data.py` скачивает датасет `olzhasAl/adilet-legal-qa-kz` с Hugging Face, очищает тексты
-и формирует файлы вопросов и корпусов в `data/adilet/`.
+и формирует файлы вопросов и корпусов в `data/adilet/`. `prepare_laws.py` собирает корпус «Законы для граждан»
+из PDF в `data/laws/` (`laws_rus.parquet` в git не хранится; без него веб-демо открывает только датасет Adilet).
+Ключи Langfuse и Gemini не обязательны: скопируйте `.env.example` в `.env` и впишите их, если нужны.
 
 ## Поиск
 
